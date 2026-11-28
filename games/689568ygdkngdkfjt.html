@@ -23,6 +23,7 @@ html{height:100%;font-size:clamp(12px,min(1.22vw,2.08vh),18px);background:var(--
 body{margin:0;min-height:100%;overflow:hidden;color:var(--fg);background:var(--bg);font-size:14px;-webkit-font-smoothing:antialiased;font-family:Bricolage,system-ui,sans-serif}
 html:has(body[data-skin="rc"]){background:#14050a}
 html:has(body[data-skin="y90"]){background:#008080}
+html:has(body[data-skin="gen"]){background:#13070b}
 button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .ui-icon{display:inline-block;width:1em;height:1em;vertical-align:middle;flex:none}
 @media (max-width:820px){html{font-size:15px}}
@@ -179,6 +180,8 @@ body.is-tr .hw .gl{visibility:visible}
 [data-skin="rc"] .photo{justify-self:center;align-self:center;width:12.5rem;padding:0 0 1.9rem}
 [data-skin="rc"] .frame{height:15.5rem;border-radius:50%;box-shadow:0 0 0 2px var(--acc),0 0 0 7px #1f0c15,0 0 0 8px rgba(217,178,106,.55),0 1.6rem 2.6rem -1rem rgba(0,0,0,.85)}
 [data-skin="rc"] .pic{background:radial-gradient(70% 55% at 50% 38%,#f2d7c4,#8e2a3b 60%,#2a0a12)}
+[data-skin="rc"] .pic>*{filter:contrast(1.08) saturate(1.06) brightness(.96) sepia(.14)}
+[data-skin="rc"] .pic::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(75% 75% at 50% 42%,rgba(255,215,160,.08) 0%,transparent 55%,rgba(20,5,10,.52) 100%)}
 [data-skin="rc"] .scr{transition:opacity .9s ease;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Ccircle cx='15' cy='15' r='11' fill='rgba(255,255,255,.15)' stroke='%23fff' stroke-width='1.6'/%3E%3C/svg%3E") 15 15,pointer}
 [data-skin="rc"] .cap{bottom:.1rem;font:600 italic 1.15rem/1 "Cormorant Garamond",Georgia,serif;color:var(--acc)}
 [data-skin="rc"] .qbox{align-self:end;margin-top:.6rem;padding:1rem .2rem 0;border-top:1px solid var(--line)}
@@ -248,8 +251,9 @@ body.is-tr .hw .gl{visibility:visible}
 [data-skin="y90"] .photo{padding:.35rem .35rem 2.2rem;background:var(--w);box-shadow:inset -1px -1px #0a0a0a,inset 1px 1px #fff,inset -2px -2px #808080,inset 2px 2px #dfdfdf}
 [data-skin="y90"] .frame{box-shadow:inset 1px 1px #808080,inset -1px -1px #fff}
 [data-skin="y90"] .pic{background:linear-gradient(180deg,#2b1055 0%,#d53f8c 58%,#ffb347 100%)}
+[data-skin="y90"] .pic>*{filter:contrast(1.12) saturate(1.18) brightness(.98) hue-rotate(-3deg)}
 [data-skin="y90"] .pic::before{content:"";position:absolute;left:-20%;right:-20%;bottom:-6%;height:42%;background:repeating-linear-gradient(90deg,rgba(0,255,255,.55) 0 2px,transparent 2px 2.2rem),repeating-linear-gradient(0deg,rgba(0,255,255,.55) 0 2px,transparent 2px 1.4rem);transform:perspective(10rem) rotateX(55deg);transform-origin:bottom}
-[data-skin="y90"] .pic::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px)}
+[data-skin="y90"] .pic::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px)}
 [data-skin="y90"] .scr{transition:opacity .45s steps(4);cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Crect x='1.5' y='1.5' width='23' height='23' fill='%23fff' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E") 13 13,crosshair}
 [data-skin="y90"] .cap{bottom:.6rem;font:400 .92rem/1.1 var(--ui);text-align:left;padding-left:.6rem}
 [data-skin="y90"] .cap::before{content:"\25B6  ";font-size:.7rem}
@@ -276,6 +280,92 @@ body.is-tr .hw .gl{visibility:visible}
 [data-skin="y90"] .notes{margin-top:1.2rem;padding-top:.8rem;border-top:2px dashed #000}
 [data-skin="y90"] .notes>b{font-weight:600}
 [data-skin="y90"] .nm-hid{background:#000;color:#fff;padding:0 .3rem}
+
+/* ======================================================
+   SKIN: THE 00s — Old Theater Premiere: velvet playbill + cream lobby card + admit-one ticket
+   ====================================================== */
+[data-skin="gen"]{--bg:#13070b;--crimson:#881337;--gold:#d9b060;--ticket:#e8d8bc;--ink:#231318;color:#f3e7d8;font-family:Bricolage,system-ui,sans-serif}
+[data-skin="gen"] .desk{
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cpath d='M36 6l30 30-30 30L6 36z' fill='none' stroke='%23d9b060' stroke-opacity='.045' stroke-width='1'/%3E%3Ccircle cx='36' cy='36' r='2.5' fill='%23d9b060' fill-opacity='.045'/%3E%3C/svg%3E") 0 0/72px 72px,
+    radial-gradient(65% 55% at 50% 10%,rgba(217,176,96,.12),transparent 65%),
+    radial-gradient(100% 90% at 50% 50%,#290b15,#0d0307 82%);
+}
+[data-skin="gen"] .desk::after{background:radial-gradient(140% 120% at 50% 45%,transparent 48%,rgba(0,0,0,.6) 100%),linear-gradient(var(--shade),var(--shade))}
+[data-skin="gen"] .folder{gap:1.3rem;will-change:opacity,transform}
+[data-skin="gen"] .folder.is-out{opacity:0;transform:translateY(.8rem) scale(.98);transition:transform .38s ease,opacity .38s ease}
+[data-skin="gen"] .folder.is-in{animation:genin .5s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes genin{0%{opacity:0;transform:translateY(-.6rem)}100%{opacity:1;transform:none}}
+/* Left pane = Deep Burgundy Velvet Theater Playbill Cover (mirrors the ticket's Art-Deco double border) */
+[data-skin="gen"] .pane.l{border-radius:.85rem;background:radial-gradient(120% 90% at 30% 20%,#2e0c18,#19060d 72%,#120409);box-shadow:0 2.2rem 3.4rem -1rem rgba(0,0,0,.92)}
+[data-skin="gen"] .pane.l::before{content:"";position:absolute;inset:.65rem;border:1px solid rgba(217,176,96,.38);outline:1px solid rgba(217,176,96,.16);outline-offset:3px;border-radius:.45rem;pointer-events:none}
+[data-skin="gen"] .pane.l .bar{display:none}
+[data-skin="gen"] .pane.l>.in{padding:1.65rem 1.75rem 1.55rem;gap:1.35rem}
+[data-skin="gen"] .badge{display:inline-flex;align-items:center;gap:.65rem;padding:.35rem .95rem;border-radius:999px;background:rgba(18,5,10,.72);border:1px solid rgba(217,176,96,.48);color:#f3dfb6;font:700 .74rem/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+[data-skin="gen"] .badge b{color:var(--gold);font:700 italic 1.15rem/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.02em}
+[data-skin="gen"] .badge small{color:#e6cfa0;text-transform:uppercase;letter-spacing:.1em;font-weight:600;font-size:.7rem;opacity:.88}
+/* Photo = Vintage Cream Lobby-Card Portrait matching the Ticket stock */
+[data-skin="gen"] .photo{padding:.55rem .55rem 2.25rem;background:linear-gradient(180deg,#f5ead4,var(--ticket));border-radius:.35rem;box-shadow:0 1.3rem 2.4rem -.7rem rgba(0,0,0,.85),inset 0 0 0 1px rgba(136,19,55,.22);transform:rotate(-1.5deg)}
+[data-skin="gen"] .photo::before{content:"";position:absolute;inset:.28rem;border:1px solid rgba(136,19,55,.28);border-radius:.22rem;pointer-events:none}
+[data-skin="gen"] .photo::after{display:none}
+[data-skin="gen"] .frame{height:18.2rem;border-radius:.18rem;border:1.5px solid #6b142c;box-shadow:inset 0 0 18px rgba(0,0,0,.65)}
+[data-skin="gen"] .pic{background:radial-gradient(circle at 50% 35%,rgba(217,176,96,.22),#3a0e1d 55%,#18050b 92%)}
+[data-skin="gen"] .pic>*{filter:contrast(1.1) saturate(.92) sepia(.16) brightness(.97)}
+[data-skin="gen"] .pic::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(85% 85% at 50% 45%,rgba(244,197,106,.06) 0%,transparent 50%,rgba(14,4,8,.48) 100%)}
+[data-skin="gen"] .scr{transition:opacity .6s ease;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Ccircle cx='15' cy='15' r='11' fill='rgba(217,176,96,.22)' stroke='%23d9b060' stroke-width='1.8'/%3E%3C/svg%3E") 15 15,pointer}
+[data-skin="gen"] .cap{left:.45rem;right:.45rem;bottom:.42rem;font:italic 700 1.2rem/1 "Cormorant Garamond",Georgia,serif;color:#7f1d32}
+/* How to play = Vintage Playbill Program Notes */
+[data-skin="gen"] .qbox{padding:.85rem .95rem;border-radius:.45rem;background:rgba(16,4,9,.52);border:1px solid rgba(217,176,96,.28);max-height:100%;overflow:auto}
+[data-skin="gen"] .qbox h2{font:italic 700 1.35rem/1 "Cormorant Garamond",Georgia,serif;color:var(--gold);padding-bottom:.42rem;margin-bottom:.75rem;border-bottom:1px solid rgba(217,176,96,.25)}
+[data-skin="gen"] .steps{gap:.72rem;font:500 .96rem/1.35 Bricolage,sans-serif;color:#efe3d8}
+[data-skin="gen"] .steps .n{border-radius:50%;background:rgba(217,176,96,.16);border:1px solid rgba(217,176,96,.48);color:var(--gold);font:700 .76rem/1 "IBM Plex Mono",monospace}
+[data-skin="gen"] .steps b{color:#f5dfb4;font-weight:700}
+[data-skin="gen"] .qa-a{font:italic 600 1.06rem/1.2 "Cormorant Garamond",Georgia,serif;color:#f5dfb4;padding:.02rem .22rem}
+[data-skin="gen"] .qa-a::after{background:linear-gradient(90deg,#5e1127,#881337 50%,#5e1127);border:1px solid rgba(217,176,96,.42);border-radius:.2rem}
+[data-skin="gen"] .said{margin-top:.7rem;font:italic 600 1.06rem/1.25 "Cormorant Garamond",Georgia,serif;color:#f5dfb4}
+[data-skin="gen"] .said .ok{font-style:normal;color:var(--gold)}
+[data-skin="gen"] .score{margin-top:.85rem;padding-top:.55rem;border-top:1px dashed rgba(217,176,96,.26);font:600 .8rem/1 "IBM Plex Mono",monospace;color:rgba(243,231,216,.76)}
+[data-skin="gen"] .score b{color:var(--gold)}
+/* Right pane = Collectible Perforated "ADMIT ONE" Ticket (clean masked cutouts) */
+[data-skin="gen"] .pane.r{border-radius:.85rem;background:
+  repeating-linear-gradient(180deg,rgba(136,19,55,.025) 0 2px,transparent 2px 4px),
+  linear-gradient(180deg,#f5ead4,var(--ticket));
+  -webkit-mask:
+    radial-gradient(circle at 0 84%,transparent 10px,#000 10.5px) left/50% 100% no-repeat,
+    radial-gradient(circle at 100% 84%,transparent 10px,#000 10.5px) right/50% 100% no-repeat;
+  mask:
+    radial-gradient(circle at 0 84%,transparent 10px,#000 10.5px) left/50% 100% no-repeat,
+    radial-gradient(circle at 100% 84%,transparent 10px,#000 10.5px) right/50% 100% no-repeat;
+  color:var(--ink);filter:drop-shadow(0 1.4rem 2.2rem rgba(0,0,0,.85))}
+[data-skin="gen"] .pane.r::before{content:"";position:absolute;inset:.65rem 1.05rem;border:1.5px solid rgba(136,19,55,.32);outline:1px solid rgba(184,139,58,.45);outline-offset:3px;border-radius:.4rem;pointer-events:none}
+[data-skin="gen"] .pane.r>.in{padding:1.25rem 1.9rem;overflow:auto;scrollbar-width:thin}
+[data-skin="gen"] .sheet{color:var(--ink);font:500 1rem/1.4 Bricolage,sans-serif;display:flex;flex-direction:column;min-height:100%;height:auto}
+[data-skin="gen"] .sheet .hd{display:flex;justify-content:space-between;align-items:center;padding:.35rem .55rem;margin-bottom:.35rem;background:linear-gradient(90deg,rgba(159,18,57,.1),rgba(244,197,106,.18),rgba(159,18,57,.1));border-top:2px solid #9f1239;border-bottom:2px solid #9f1239;color:#9f1239;font:800 .78rem/1 "IBM Plex Mono",monospace;letter-spacing:.1em}
+[data-skin="gen"] .sheet .nm{font-weight:800;font-size:1.08em;color:#881337}
+[data-skin="gen"] .nm-hid{padding:.05rem .55rem;background:#231318;color:var(--gold);font:700 .92em/1.2 "IBM Plex Mono",monospace;letter-spacing:.16em;border-radius:.2rem;box-shadow:inset 0 0 0 1px rgba(244,197,106,.45)}
+[data-skin="gen"] .row>b{font:700 .78rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#9f1239}
+[data-skin="gen"] .vals{row-gap:.45em}
+[data-skin="gen"] button.clue{padding:.22rem .68rem;border-radius:.3rem;background:linear-gradient(180deg,#f9eccd,#edd8a7);border:1px solid #b88b3a;box-shadow:0 2px 0 rgba(120,70,20,.25);color:#3b180e;font:600 .92em/1.25 Bricolage,sans-serif;transition:transform .1s,background .15s,border-color .15s}
+[data-skin="gen"] button.clue:hover{background:#fde68a;border-color:#9f1239;transform:translateY(-1px)}
+[data-skin="gen"] button.clue:active{transform:translateY(1px);box-shadow:none}
+[data-skin="gen"] button.clue.gapq{background:none;border:0;box-shadow:none;padding:0;font:inherit;color:var(--ink)}
+[data-skin="gen"] button.clue.gapq:hover{transform:none}
+[data-skin="gen"] .gap{background:#231318;border-bottom:2px solid #9f1239;border-radius:.2rem;box-shadow:inset 0 0 0 1px rgba(244,197,106,.35)}
+[data-skin="gen"] .gapq:hover .gap{background:#881337}
+[data-skin="gen"] .fill{background:rgba(245,158,11,.34);color:#451a03;padding:0 .2em;border-radius:.15rem;font-weight:700}
+[data-skin="gen"] .notes{margin-top:.85rem;padding:.65rem 0 0;border-top:2px dashed rgba(185,28,59,.35)}
+[data-skin="gen"] .notes>b{font:700 .78rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#9f1239}
+[data-skin="gen"] .tfoot{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-top:auto;padding-top:.65rem;border-top:1.5px dotted rgba(159,18,57,.35);color:#7c2d3d;font:600 .72em/1.2 "IBM Plex Mono",monospace;letter-spacing:.08em}
+[data-skin="gen"] .tbar{width:6.8em;height:1.9em;background:repeating-linear-gradient(90deg,#231318 0 2px,transparent 2px 4px,#231318 4px 5px,transparent 5px 8px,#231318 8px 11px,transparent 11px 13px);opacity:.85}
+[data-skin="gen"] .tstub{display:flex;flex-direction:column;gap:.2em}
+[data-skin="gen"] .tstub b{color:#9f1239;font-size:1.08em}
+[data-skin="gen"] .pic .ph{fill:rgba(244,197,106,.32)}
+[data-skin="gen"] .sheet:is(.lv-a,.lv-b) .a1-term{line-height:.96}
+[data-skin="gen"] .sheet:is(.lv-a,.lv-b) .a1-term .gl{background:rgba(241,229,205,.96);color:#881337;font:700 max(10px,.61em)/1 Bricolage,sans-serif;padding:0 .18em;margin:0;border-radius:.18em}
+[data-skin="gen"] .sheet:is(.lv-a,.lv-b) .clue.is-open,[data-skin="gen"] .sheet:is(.lv-a,.lv-b) button.clue.gapq{line-height:1.72}
+[data-skin="gen"] .dock{background:rgba(24,10,16,.95);box-shadow:0 1.2rem 2.6rem -.6rem rgba(0,0,0,.75),inset 0 0 0 1px rgba(244,197,106,.35)}
+[data-skin="gen"] .d-next,[data-skin="gen"] .dock.is-done .d-next{background:linear-gradient(135deg,#f4c56a,#e5a93c);color:#231318}
+[data-skin="gen"] .dock.is-done .d-next::after{box-shadow:0 0 0 .5rem rgba(244,197,106,.5)}
 
 /* ---------- dock ---------- */
 .dock{position:fixed;left:50%;bottom:max(1.1rem,env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:.25rem;height:3.5rem;padding:.38rem .38rem .38rem .5rem;border-radius:2rem;background:rgba(20,18,16,.88);color:#f4efe6;box-shadow:0 1.2rem 2.6rem -0.6rem rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.08);font:600 .92rem/1 Bricolage,"Segoe UI",system-ui,sans-serif;white-space:nowrap}
@@ -320,12 +410,12 @@ body.is-tr .hw .gl{visibility:visible}
 [data-skin="y90"] .dock.is-done .d-next{background:#ffff80;outline:2px dotted #000;outline-offset:-6px}
 
 /* ---------- picker ---------- */
-.pk{position:fixed;left:50%;bottom:calc(max(1.1rem,env(safe-area-inset-bottom,0px)) + 4.3rem);transform:translateX(-50%);z-index:40;width:min(34rem,calc(100vw - 1.6rem));padding:1.1rem 1.1rem 1.2rem;border-radius:1.4rem;background:#191715;color:#f4efe6;box-shadow:0 1.6rem 3rem -.8rem rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.1);font-family:Bricolage,system-ui,sans-serif;animation:pkin .18s ease-out}
+.pk{position:fixed;left:50%;bottom:calc(max(1.1rem,env(safe-area-inset-bottom,0px)) + 4.3rem);transform:translateX(-50%);z-index:40;width:min(44rem,calc(100vw - 1.6rem));padding:1.1rem 1.1rem 1.2rem;border-radius:1.4rem;background:#191715;color:#f4efe6;box-shadow:0 1.6rem 3rem -.8rem rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.1);font-family:Bricolage,system-ui,sans-serif;animation:pkin .18s ease-out}
 @keyframes pkin{0%{opacity:0;transform:translate(-50%,.5rem)}100%{opacity:1;transform:translate(-50%,0)}}
 .pk-h{margin:.1rem .2rem .55rem;font:700 .7rem/1 Bricolage,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,239,230,.55)}
 .pk-h+.pk-row{margin-bottom:1rem}
 .pk-row{display:grid;gap:.5rem}
-.pk-skins{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pk-skins{grid-template-columns:repeat(4,minmax(0,1fr))}
 .pk-lvs{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pk-b{display:grid;gap:.3rem;align-content:start;padding:.5rem .55rem .65rem;border:0;border-radius:.9rem;background:rgba(255,255,255,.05);color:#f4efe6;text-align:left;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);transition:background .2s,box-shadow .2s}
 .pk-b:hover{background:rgba(255,255,255,.1)}
@@ -342,6 +432,9 @@ body.is-tr .hw .gl{visibility:visible}
 .sw-y90{background:#008080}
 .sw-y90::before{content:"";position:absolute;left:14%;right:14%;top:18%;bottom:14%;background:#c0c0c0;box-shadow:inset -1px -1px #0a0a0a,inset 1px 1px #fff;border-top:.45rem solid #000080}
 .sw-y90::after{content:"VHS";position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);font:700 .7rem/1 monospace;color:#000080}
+.sw-gen{background:radial-gradient(circle at 50% 0,rgba(244,197,106,.35),transparent 70%),#1b0810}
+.sw-gen::before{content:"";position:absolute;left:16%;right:16%;top:22%;bottom:16%;background:#fbf4e4;border-radius:.25rem;border:1.5px dashed #9f1239}
+.sw-gen::after{content:"ADMIT";position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);font:800 .58rem/1 "IBM Plex Mono",monospace;color:#9f1239}
 [data-skin="y90"] .pk{border-radius:0;background:var(--w);color:#000;font-family:var(--ui);box-shadow:inset -1px -1px #0a0a0a,inset 1px 1px #fff,inset -2px -2px #808080,inset 2px 2px #dfdfdf,.5rem .5rem 0 rgba(0,0,0,.3)}
 [data-skin="y90"] .pk-h{color:#000;opacity:.7}
 [data-skin="y90"] .pk-b{border-radius:0;background:#fff;color:#000;box-shadow:inset 1px 1px #808080,inset -1px -1px #fff}
@@ -350,6 +443,8 @@ body.is-tr .hw .gl{visibility:visible}
 [data-skin="y90"] .pk-b[aria-pressed="true"] small{color:#dfe3ff}
 [data-skin="rc"] .pk{background:#1b0a11;box-shadow:0 1.6rem 3rem -.8rem rgba(0,0,0,.7),inset 0 0 0 1px rgba(217,178,106,.3)}
 [data-skin="rc"] .pk-b[aria-pressed="true"]{background:rgba(217,178,106,.12);box-shadow:inset 0 0 0 2px #d9b26a}
+[data-skin="gen"] .pk{background:#1b0810;box-shadow:0 1.6rem 3rem -.8rem rgba(0,0,0,.75),inset 0 0 0 1px rgba(217,176,96,.35)}
+[data-skin="gen"] .pk-b[aria-pressed="true"]{background:rgba(217,176,96,.14);box-shadow:inset 0 0 0 2px #d9b060}
 
 /* ---------- small screens ---------- */
 @media (max-width:820px){
@@ -372,10 +467,10 @@ body.is-tr .hw .gl{visibility:visible}
  [data-skin="dossier"] .tab{right:1rem;padding:0 1rem}
  [data-skin="dossier"] .sheet .hd{flex-wrap:wrap;gap:.3rem 1rem}
  [data-skin="dossier"] .sign i{min-width:7rem}
- [data-skin="rc"] .pane.l>.in,[data-skin="rc"] .pane.r>.in{padding:1.4rem 1.2rem}
- [data-skin="rc"] .sheet,[data-skin="y90"] .sheet{min-height:0}
+ [data-skin="rc"] .pane.l>.in,[data-skin="rc"] .pane.r>.in,[data-skin="gen"] .pane.l>.in,[data-skin="gen"] .pane.r>.in{padding:1.4rem 1.2rem}
+ [data-skin="rc"] .sheet,[data-skin="y90"] .sheet,[data-skin="gen"] .sheet{min-height:0}
  [data-skin="y90"] .desk .icons{display:none}
- [data-skin="y90"] .qbox{max-height:none}
+ [data-skin="y90"] .qbox,[data-skin="gen"] .qbox{max-height:none}
  .dock{left:max(.6rem,env(safe-area-inset-left,0px));right:max(.6rem,env(safe-area-inset-right,0px));transform:none;justify-content:space-between}
  .d-brand{padding:0 .4rem}.d-brand span{display:none}.d-sep{margin:0 .1rem}
  .d-pick{padding:0 .7rem}.d-pick em{display:none}
@@ -420,9 +515,9 @@ body.is-tr .hw .gl{visibility:visible}
  .sheet:is(.lv-a,.lv-b) button.clue{justify-self:start;font-size:1em;padding:.15em .5em;line-height:1.35}
  .sheet:is(.lv-a,.lv-b) .notes{font-size:1em;margin-top:1em;padding-top:.7em;line-height:1.4}
  .sheet:is(.lv-a,.lv-b) .notes>.clue,.sheet:is(.lv-a,.lv-b) .notes>.a1-measure{margin-top:.3em}
- [data-skin="dossier"] .sheet:is(.lv-a,.lv-b) .notes,[data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes{display:grid;grid-template-columns:7.8em minmax(0,1fr);align-items:baseline;gap:.6em;font-size:1em}
- [data-skin="dossier"] .sheet:is(.lv-a,.lv-b) .notes>b,[data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes>b{font-size:.9em;line-height:1.5}
- [data-skin="dossier"] .sheet:is(.lv-a,.lv-b) .notes>.clue,[data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes>.clue,[data-skin="dossier"] .sheet:is(.lv-a,.lv-b) .notes>.a1-measure,[data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes>.a1-measure{margin:0}
+ [data-skin="dossier"] .sheet:is(.lv-a,.lv-b) .notes,[data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes,[data-skin="gen"] .sheet:is(.lv-a,.lv-b) .notes{display:grid;grid-template-columns:7.8em minmax(0,1fr);align-items:baseline;gap:.6em;font-size:1em}
+ [data-skin="dossier"] .sheet:is(.lv-a,.lv-b) .notes>b,[data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes>b,[data-skin="gen"] .sheet:is(.lv-a,.lv-b) .notes>b{font-size:.9em;line-height:1.5}
+ [data-skin="dossier"] .sheet:is(.lv-a,.lv-b) .notes>.clue,[data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes>.clue,[data-skin="gen"] .sheet:is(.lv-a,.lv-b) .notes>.clue,[data-skin="dossier"] .sheet:is(.lv-a,.lv-b) .notes>.a1-measure,[data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes>.a1-measure,[data-skin="gen"] .sheet:is(.lv-a,.lv-b) .notes>.a1-measure{margin:0}
  .sheet:is(.lv-a,.lv-b) .dfoot{font-size:.9em;padding-top:.8em}
  .sheet:is(.lv-a,.lv-b) .sign{font-size:1em;gap:.6em}
  .sheet:is(.lv-a,.lv-b) .sign i{font-size:1.7em;min-width:8em;padding:0 .3em .1em}
@@ -432,8 +527,9 @@ body.is-tr .hw .gl{visibility:visible}
  [data-skin="rc"] .sheet:is(.lv-a,.lv-b) .row>b{padding:0;font-size:.82em;line-height:1.5}
  [data-skin="rc"] .sheet:is(.lv-a,.lv-b) .vals .clue.is-open,[data-skin="rc"] .sheet:is(.lv-a,.lv-b) .vals .v{padding:0}
  [data-skin="rc"] .sheet:is(.lv-a,.lv-b) .price{font-size:.9em;padding:.15em .35em;margin-left:.5em}
- [data-skin="y90"] .sheet:is(.lv-a,.lv-b) .row{grid-template-columns:7.4em minmax(0,1fr)}
- [data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes{grid-template-columns:7.4em minmax(0,1fr)}
+ [data-skin="y90"] .sheet:is(.lv-a,.lv-b) .row,[data-skin="gen"] .sheet:is(.lv-a,.lv-b) .row{grid-template-columns:7.4em minmax(0,1fr)}
+ [data-skin="y90"] .sheet:is(.lv-a,.lv-b) .notes,[data-skin="gen"] .sheet:is(.lv-a,.lv-b) .notes{grid-template-columns:7.4em minmax(0,1fr)}
+ [data-skin="gen"] .sheet:is(.lv-a,.lv-b){padding:1em 1.25em 1.5em}
 }
 
 @media(min-width:821px){
@@ -524,6 +620,7 @@ button.clue.gapq{display:block;width:100%;max-width:none;margin:0;padding:0;bord
     <button class="pk-b" type="button" data-skin="dossier" aria-pressed="false"><span class="pk-sw sw-dossier" aria-hidden="true"></span><b>Dossier</b><small>Department of Strange People</small></button>
     <button class="pk-b" type="button" data-skin="rc" aria-pressed="false"><span class="pk-sw sw-rc" aria-hidden="true"></span><b>Romance Club</b><small>Characters from the stories</small></button>
     <button class="pk-b" type="button" data-skin="y90" aria-pressed="false"><span class="pk-sw sw-y90" aria-hidden="true"></span><b>The 90s</b><small>Heroes from VHS tapes</small></button>
+    <button class="pk-b" type="button" data-skin="gen" aria-pressed="false"><span class="pk-sw sw-gen" aria-hidden="true"></span><b>The 00s</b><small>Playbill &amp; premiere ticket</small></button>
   </div>
   <p class="pk-h">Level</p>
   <div class="pk-row pk-lvs">
@@ -565,6 +662,18 @@ y90:[
 {"pr": "she", "src": "Sailor Moon", "year": "1992", "name": "Usagi (Sailor Moon)", "age": "14", "a": {"clues": [{"row": "lead", "t": "She lives in Tokyo. {Getting up|вставать} is a {battle|битва}.", "open": true}, {"row": "life", "q": ["she / always / on time / for school?", "Is she always on time for school?"], "t": "No. Even {secret heroes|тайные герои} can {oversleep|проспать}."}, {"row": "life", "q": ["what / she / hate / eating?", "What does she hate eating?"], "t": "{Carrots|Морковь}. Sweets are a much better idea."}, {"row": "details", "q": ["her cat / can / talk?", "Can her cat talk?"], "t": "Yes. A talking cat makes {secrets|секреты} {harder to keep|труднее хранить}."}, {"row": "details", "q": ["what / she / wear / to {fight|сражаться с} {evil|зло}?", "What does she wear to {fight|сражаться с} {evil|зло}?"], "t": "A {sailor uniform|матроска}. School is only {half her life|половина её жизни}."}, {"row": "notes", "q": ["what / her boyfriend / wear?", "What does her boyfriend wear?"], "t": "“A {tuxedo|смокинг} and a mask. Nice clothes for a {date|свидание}!”"}]}, "b": {"age": "14", "clues": [{"row": "lead", "t": "Late for school again. Her second job makes her {timetable|расписание} difficult.", "open": true}, {"row": "life", "g": "She got her magic {brooch|брошь} from [[a talking cat]].", "ask": "Who did she get her magic brooch from?"}, {"row": "life", "g": "After school, she [[fights {evil|зло} in a {sailor uniform|матроска}]].", "ask": "What does she do after school?", "t": "Homework must wait."}, {"row": "details", "g": "She was crying because of [[a bad test]].", "ask": "Why was she crying?", "t": "Saving the world doesn’t help with marks."}, {"row": "details", "g": "Her hair is [[long and blonde, in two {buns|пучки}]].", "ask": "What does her hair look like?"}, {"row": "notes", "g": "“Her boyfriend wears [[a {tuxedo|смокинг} and a mask]].”", "ask": "What does her boyfriend wear?"}]}, "img": "whosthis/90Usagi.jpg"},
 {"pr": "he", "src": "Titanic", "year": "1997", "name": "Jack Dawson", "age": "20", "a": {"clues": [{"row": "lead", "t": "Very little money. {Plenty of|Много} ideas.", "open": true}, {"row": "life", "q": ["what / he / {good at|хорошо умеет}?", "What is he {good at|хорошо умеет}?"], "t": "Drawing {portraits|портреты}. He is {an artist|художник}."}, {"row": "life", "q": ["where / he / from?", "Where is he from?"], "t": "Wisconsin, USA. He loves travelling."}, {"row": "details", "q": ["how / he / {get|получать} / his {ship ticket|билет на корабль}?", "How does he {get|получать} his {ship ticket|билет на корабль}?"], "t": "He wins it in a card game. {Lucky|Повезло}!"}, {"row": "details", "q": ["he / like / {rich snobs|богатые снобы}?", "Does he like {rich snobs|богатые снобы}?"], "t": "No. Money does not make you interesting."}, {"row": "notes", "q": ["where / he / stand / with his {arms open|раскинув руки}?", "Where does he stand with his {arms open|раскинув руки}?"], "t": "“{At the front|в передней части} of a {huge ship|огромный корабль}. King of the world!”"}]}, "b": {"age": "20", "clues": [{"row": "lead", "t": "He won his ship ticket in a card game. Luck matters.", "open": true}, {"row": "life", "g": "In Paris, he earned money [[by drawing {portraits|портреты}]].", "ask": "How did he earn money in Paris?"}, {"row": "life", "g": "He [[has never been]] rich.", "ask": "Has he ever been rich?", "t": "He travels anyway."}, {"row": "details", "g": "He got on the famous ship [[in April 1912]].", "ask": "When did he get on the famous ship?"}, {"row": "details", "g": "He was standing [[at the front of the ship]] with his arms wide open.", "ask": "Where was he standing with his arms wide open?"}, {"row": "notes", "g": "“He doesn’t like [[{snobs|снобы} and rules]].”", "ask": "What doesn’t he like?", "t": "Money doesn’t {impress|впечатляет} him."}]}, "img": "whosthis/90Jack.jpg"},
 {"pr": "it", "src": "Tamagotchi", "year": "1996", "name": "Tamagotchi", "age": "3 days", "a": {"clues": [{"row": "lead", "t": "Only a few days old. {Already|Уже} wants all your {attention|внимание}.", "open": true}, {"row": "life", "q": ["where / it / live?", "Where does it live?"], "t": "Inside an {egg-shaped|в форме яйца} {toy|игрушка}. It {fits|помещается} in a school bag."}, {"row": "life", "q": ["when / it / {beep|пищать}?", "When does it {beep|пищать}?"], "t": "When {hungry|голодный}. Even in a maths lesson."}, {"row": "details", "q": ["it / have / a real {body|тело}?", "Does it have a real {body|тело}?"], "t": "No. Its food is {digital|цифровой} too."}, {"row": "details", "q": ["what / {happen|случаться} / when you {leave it alone|оставлять его одного}?", "What {happens|случается} when you {leave it alone|оставлять его одного}?"], "t": "It {gets unhappy|становится грустно}. {Tiny|крошечный} pet, big job."}, {"row": "notes", "q": ["how often / it / need / attention?", "How often does it {need attention|нуждаться во внимании}?"], "t": "“{All day|весь день}! Even my teacher knows when it is {hungry|голодный}.”"}]}, "b": {"age": "a few days", "clues": [{"row": "lead", "t": "Japan, 1996. A tiny digital pet becomes a big {responsibility|ответственность}.", "open": true}, {"row": "life", "g": "It has {beeped|пищал} [[in the middle of a maths lesson]].", "ask": "When has it beeped?"}, {"row": "life", "g": "It [[has never had]] a real body.", "ask": "Has it ever had a real body?"}, {"row": "details", "g": "It was last seen [[inside a school bag]], on a {keyring|брелок}.", "ask": "Where was it last seen?"}, {"row": "details", "g": "When it gets hungry, it needs [[food and attention]] immediately.", "ask": "What does it need when it gets hungry?"}, {"row": "notes", "g": "“[[Millions of]] children looked after one.”", "ask": "How many children looked after one?"}]}, "img": "whosthis/90Tamagotchi.jpg"}
+]
+,
+
+gen:[
+{"pr": "he", "src": "Shrek", "year": "2001", "name": "Shrek", "age": "about 30", "a": {"clues": [{"row": "lead", "t": "He lives alone. His {swamp|болото} is his {castle|замок}.", "open": true}, {"row": "life", "q": ["what / he / eat / for breakfast?", "What does he eat for breakfast?"], "t": "{Eyeball soup|суп из глазных яблок}. It is {an acquired taste|на любителя}."}, {"row": "life", "q": ["who / his best friend?", "Who is his best friend?"], "t": "A {donkey|осёл}. He never stops talking."}, {"row": "details", "q": ["what colour / his skin?", "What colour is his skin?"], "t": "Green. He says {ogres|огры} are like onions — they have {layers|слои}."}, {"row": "details", "q": ["he / like / visitors?", "Does he like visitors?"], "t": "No. ‘{Get out of my swamp|Убирайся из моего болота}!’ is his {favourite phrase|любимая фраза}."}, {"row": "notes", "q": ["who / he / marry?", "Who does he marry?"], "t": "“He married a {princess|принцесса}. She is green too now!”"}]}, "b": {"age": "about 30 in ogre years", "clues": [{"row": "lead", "t": "He has rescued a princess from a {tower|башня} guarded by a {dragon|дракон}.", "open": true}, {"row": "life", "g": "He has lived [[in a {swamp|болото}]] for years.", "ask": "Where has he lived for years?", "t": "It used to be {peaceful|тихо}."}, {"row": "life", "g": "His best friend [[has never stopped talking]].", "ask": "Has his best friend ever stopped talking?", "t": "Silence is not in a {donkey|осёл}’s {vocabulary|словарный запас}."}, {"row": "details", "g": "He says ogres are [[like onions]].", "ask": "What does he compare ogres to?", "t": "They have {layers|слои}."}, {"row": "details", "g": "He was last seen [[at a royal {wedding|свадьба}]].", "ask": "Where was he last seen?", "t": "The {groom|жених} was green."}, {"row": "notes", "g": "“The {princess|принцесса} chose [[a green {ogre|огр}]] over a prince.”", "ask": "Who did the princess choose?", "t": "True love is {unexpected|неожиданная}."}]}, "img": "whosthis/genShrek.jpg"},
+{"pr": "he", "src": "Twilight", "year": "2008", "name": "Edward Cullen", "age": "17 (born 1901)", "a": {"clues": [{"row": "lead", "t": "He looks seventeen. He has looked seventeen for a {very long time|очень долго}.", "open": true}, {"row": "life", "q": ["where / he / go / to school?", "Where does he go to school?"], "t": "Forks High School. It {rains|идёт дождь} a lot there. {Perfect|идеально}."}, {"row": "life", "q": ["what / he / eat?", "What does he eat?"], "t": "Nothing from the {cafeteria|столовая}. His {diet|диета} is very {specific|особая}."}, {"row": "details", "q": ["what / {happen|случиться} / to his skin / in the sun?", "What happens to his skin in the sun?"], "t": "It {sparkles|сверкает}. Like {diamonds|бриллианты}. Really."}, {"row": "details", "q": ["he / sleep?", "Does he sleep?"], "t": "No. He {watches|наблюдает за} his girlfriend sleep {instead|вместо этого}."}, {"row": "notes", "q": ["how fast / he / run?", "How fast does he run?"], "t": "“He runs faster than any car. The {forest|лес} is his {highway|шоссе}.”"}]}, "b": {"age": "over 100; looks 17", "clues": [{"row": "lead", "t": "He has attended high school many times. He never {graduates|выпускается} for good.", "open": true}, {"row": "life", "g": "He has lived [[with a family of {vegetarian|вегетарианские} vampires]].", "ask": "Who has he lived with?", "t": "They only drink animal blood."}, {"row": "life", "g": "He [[has never eaten]] school lunch.", "ask": "Has he ever eaten school lunch?", "t": "He sits with the food, but it is not for him."}, {"row": "details", "g": "In sunlight, his skin [[sparkles like diamonds]].", "ask": "What happens to his skin in sunlight?", "t": "He avoids {sunny|солнечные} days."}, {"row": "details", "g": "He can [[read people’s {thoughts|мысли}]].", "ask": "What is his special power?", "t": "Except one girl’s."}, {"row": "notes", "g": "“He has been [[seventeen for over a hundred years]].”", "ask": "How long has he been seventeen?", "t": "High school never ends."}]}, "img": "whosthis/genEdward.jpg"},
+{"pr": "she", "src": "Wednesday", "year": "2022", "name": "Wednesday Addams", "age": "16", "a": {"clues": [{"row": "lead", "t": "She never smiles. {Happiness|Счастье} is {suspicious|подозрительно}.", "open": true}, {"row": "life", "q": ["what / she / play?", "What does she play?"], "t": "The {cello|виолончель}. Only {dark|мрачная} music."}, {"row": "life", "q": ["she / have / a pet?", "Does she have a pet?"], "t": "A {severed hand|отрубленная рука} called Thing. Very {helpful|полезный}."}, {"row": "details", "q": ["what colour / she / always / wear?", "What colour does she always wear?"], "t": "Black. Every day. No {exceptions|исключений}."}, {"row": "details", "q": ["she / like / {hugs|объятия}?", "Does she like {hugs|объятия}?"], "t": "No. {Physical contact|Физический контакт} is not {welcome|приветствуется}."}, {"row": "notes", "q": ["what / her school / for?", "What is her school for?"], "t": "“A school for {outcasts|изгои}. She fits right in… sort of.”"}]}, "b": {"age": "16", "clues": [{"row": "lead", "t": "She has never smiled in a {school photo|школьное фото}. Not once.", "open": true}, {"row": "life", "g": "She plays [[the {cello|виолончель}]] alone in her room.", "ask": "What instrument does she play?", "t": "Mostly at night."}, {"row": "life", "g": "She [[has solved]] a {murder|убийство} {mystery|загадку} at school.", "ask": "What has she solved at school?", "t": "The police were slower."}, {"row": "details", "g": "Her best friend is [[a {severed hand|отрубленная рука} called Thing]].", "ask": "Who is her best friend?", "t": "He types, he {spies|шпионит}, he helps."}, {"row": "details", "g": "She always wears [[black]].", "ask": "What colour does she always wear?", "t": "{Colour|Цвет} is for optimists."}, {"row": "notes", "g": "“Her dance at the school ball was [[unlike anything anyone had ever seen]].”", "ask": "What was special about her dance?", "t": "Nobody could look away."}]}, "img": "whosthis/genWednesday.jpg"},
+{"pr": "she", "src": "Frozen", "year": "2013", "name": "Elsa", "age": "21", "a": {"clues": [{"row": "lead", "t": "She lives alone in a {palace|дворец}. It is very cold inside.", "open": true}, {"row": "life", "q": ["what / she / {afraid of|боится}?", "What is she {afraid of|боится}?"], "t": "Her own {powers|силы}. The cold never {bothers|беспокоит} her, but it {bothers|беспокоит} everyone else."}, {"row": "life", "q": ["she / have / a sister?", "Does she have a sister?"], "t": "Yes. They are very different, but love each other."}, {"row": "details", "q": ["what / she / build / with her hands?", "What does she build with her hands?"], "t": "An {ice palace|ледяной дворец} on a {mountain|гора}. No builders needed."}, {"row": "details", "q": ["she / like / summer?", "Does she like summer?"], "t": "It is {complicated|сложно}. Her {snowman|снеговик} friend loves it, {though|хотя}."}, {"row": "notes", "q": ["what / she / say / when she leaves home?", "What does she say when she leaves home?"], "t": "“‘Let it go!’ The whole world knows this {phrase|фраза}.”"}]}, "b": {"age": "21", "clues": [{"row": "lead", "t": "She was {crowned|коронована} queen, but the {ceremony|церемония} did not go well.", "open": true}, {"row": "life", "g": "She has built [[an entire {palace|дворец} out of ice]].", "ask": "What has she built?", "t": "On a {mountain|гора}, alone, in one night."}, {"row": "life", "g": "She spent years [[hiding her {powers|силы} from her sister]].", "ask": "What did she spend years hiding?", "t": "‘{Conceal|Скрывай}, don’t feel’ was the rule."}, {"row": "details", "g": "Her {snowman|снеговик}, Olaf, [[dreams of summer]].", "ask": "What does her snowman dream about?", "t": "He doesn’t understand {melting|таяние}."}, {"row": "details", "g": "She {accidentally|случайно} froze [[her entire {kingdom|королевство}]].", "ask": "What did she accidentally freeze?", "t": "It was the middle of July."}, {"row": "notes", "g": "“Her song has been [[sung by every child on the planet]].”", "ask": "What has happened with her song?", "t": "Parents can never forget it."}]}, "img": "whosthis/genElsa.jpg"},
+{"pr": "he", "src": "Spider-Man: No Way Home", "year": "2021", "name": "Peter Parker", "age": "17", "a": {"clues": [{"row": "lead", "t": "A {regular|обычный} teenager. His {after-school job|подработка после школы} is {unusual|необычная}.", "open": true}, {"row": "life", "q": ["who / he / live with?", "Who does he live with?"], "t": "His {aunt|тётя}. His parents are not around."}, {"row": "life", "q": ["what / he / {good at|хорошо умеет} / at school?", "What is he {good at|хорошо умеет} at school?"], "t": "{Science|Естественные науки} and maths. He is very smart."}, {"row": "details", "q": ["what / {bite|укусить} / him?", "What bit him?"], "t": "A {spider|паук}. Not a {normal|обычный} spider."}, {"row": "details", "q": ["how / he / travel / across the city?", "How does he travel across the city?"], "t": "He {swings|летает на} {webs|паутина} between {buildings|здания}."}, {"row": "notes", "q": ["his identity / a secret?", "Is his identity a secret?"], "t": "“He wears a {mask|маска}. Nobody knows his {real name|настоящее имя}… usually.”"}]}, "b": {"age": "17", "clues": [{"row": "lead", "t": "He has saved New York many times. The city doesn’t always say thank you.", "open": true}, {"row": "life", "g": "He has been [[bitten by a {radioactive|радиоактивный} spider]].", "ask": "What has he been bitten by?", "t": "It changed everything."}, {"row": "life", "g": "He [[has never told]] most of his friends about his powers.", "ask": "Has he told his friends about his powers?", "t": "It is safer for them."}, {"row": "details", "g": "He was last seen [[swinging between {skyscrapers|небоскрёбы}]] in a red and blue {suit|костюм}.", "ask": "What was he doing when last seen?"}, {"row": "details", "g": "His mentor was [[a {billionaire|миллиардер} with {a metal suit|металлический костюм}]].", "ask": "Who was his mentor?", "t": "They met at a {very strange|очень странном} job interview."}, {"row": "notes", "g": "“He asked a {wizard|волшебник} [[to make the whole world forget who he is]].”", "ask": "What did he ask a wizard to do?", "t": "It worked. Too well."}]}, "img": "whosthis/genPeter.jpg"},
+{"pr": "she", "src": "Inside Out", "year": "2015", "name": "Joy", "age": "11 (same age as Riley)", "a": {"clues": [{"row": "lead", "t": "Always {smiling|улыбается}. Always {positive|позитивная}. It is {literally|буквально} her job.", "open": true}, {"row": "life", "q": ["where / she / work?", "Where does she work?"], "t": "Inside a girl’s {brain|мозг}. At {Headquarters|штаб-квартира}."}, {"row": "life", "q": ["who / her {colleagues|коллеги}?", "Who are her {colleagues|коллеги}?"], "t": "Sadness, Anger, Fear and Disgust. A fun team."}, {"row": "details", "q": ["what colour / she?", "What colour is she?"], "t": "Yellow. She {glows|светится}."}, {"row": "details", "q": ["she / let / Sadness / {touch|трогать} / {the memories|воспоминания}?", "Does she let Sadness {touch|трогать} {the memories|воспоминания}?"], "t": "No! Happy memories must stay happy!"}, {"row": "notes", "q": ["what / {happen|случаться} / when she {leaves|покидает} / Headquarters?", "What {happens|случается} when she {leaves|покидает} Headquarters?"], "t": "“Without her, Riley {stopped|перестала} feeling happy. That was {scary|страшно}.”"}]}, "b": {"age": "as old as Riley", "clues": [{"row": "lead", "t": "She has kept Riley happy since the day Riley was born.", "open": true}, {"row": "life", "g": "She works [[inside a girl’s {brain|мозг}]] at Headquarters.", "ask": "Where does she work?", "t": "Five emotions {share|делят} one {console|пульт}."}, {"row": "life", "g": "She [[has never understood]] why Sadness is {necessary|необходима}.", "ask": "Has she ever understood Sadness?", "t": "Until one very bad day."}, {"row": "details", "g": "She was lost [[in {long-term memory|долговременная память}]].", "ask": "Where was she lost?", "t": "It is a very big {maze|лабиринт}."}, {"row": "details", "g": "She learned that [[sad and happy memories can {exist|существовать} together]].", "ask": "What did she learn?", "t": "That was the most important lesson."}, {"row": "notes", "g": "“New emotions arrived: [[Anxiety, Envy, {Embarrassment|смущение} and Ennui]].”", "ask": "Which new emotions arrived?", "t": "Headquarters got {crowded|тесно}."}]}, "img": "whosthis/genJoy.jpg"},
+{"pr": "he", "src": "Iron Man", "year": "2008", "name": "Tony Stark", "age": "about 45", "a": {"clues": [{"row": "lead", "t": "A {billionaire|миллиардер}. He loves {fast cars|быстрые машины} and {making jokes|шутить}.", "open": true}, {"row": "life", "q": ["what / he / {build|строить} / in his {workshop|мастерская}?", "What does he {build|строить} in his {workshop|мастерская}?"], "t": "Flying {metal suits|металлические костюмы}. Red and gold are his {favourite|любимые} colours."}, {"row": "life", "q": ["who / his {assistant|ассистент}?", "Who is his {assistant|ассистент}?"], "t": "A {smart|умный} computer called J.A.R.V.I.S. Always polite."}, {"row": "details", "q": ["what / {glow|светиться} / in his {chest|грудь}?", "What {glows|светится} in his {chest|грудь}?"], "t": "A small blue {light|огонёк}. It {keeps him alive|поддерживает в нём жизнь}."}, {"row": "details", "q": ["he / keep / his {superhero name|имя супергероя} / a secret?", "Does he keep his {superhero name|имя супергероя} a secret?"], "t": "No! He {told|сказал} the whole world on TV."}, {"row": "notes", "q": ["what / his {daughter|дочь} / say / to him?", "What does his {daughter|дочь} say to him?"], "t": "“‘I love you 3000.’ Everyone in the {cinema|кинотеатр} cried.”"}]}, "b": {"age": "about 45", "clues": [{"row": "lead", "t": "Genius, billionaire, {inventor|изобретатель}. Modesty has never been his {strength|сильная сторона}.", "open": true}, {"row": "life", "g": "He built his first {metal suit|металлический костюм} [[in a {cave|пещера}]].", "ask": "Where did he build his first metal suit?", "t": "With a box of {scrap|металлолом}."}, {"row": "life", "g": "He [[has never kept]] his {secret identity|тайная личность} a secret.", "ask": "Has he ever kept his identity a secret?", "t": "He told the press at a {conference|конференция}."}, {"row": "details", "g": "A glowing {arc reactor|дуговой реактор} sits [[in his {chest|грудь}]].", "ask": "Where does the glowing arc reactor sit?", "t": "It powers his suit too."}, {"row": "details", "g": "He {led|возглавлял} a team of [[Earth’s {mightiest|могущественные} heroes]].", "ask": "Who did he lead?", "t": "They saved the {universe|вселенная}."}, {"row": "notes", "g": "“His final words were: [[‘I am Iron Man.’]]”", "ask": "What were his final words?", "t": "— Witness at the battle"}]}, "img": "whosthis/genTony.jpg"},
+{"pr": "she", "src": "Barbie", "year": "2023", "name": "Barbie", "age": "looks 20s", "a": {"clues": [{"row": "lead", "t": "Every day is the {best day ever|лучший день}. Until {something strange|что-то странное} {happens|происходит}.", "open": true}, {"row": "life", "q": ["where / she / live?", "Where does she live?"], "t": "A pink {Dreamhouse|Дом мечты}. No {walls|стены}, no {stairs|лестница} needed."}, {"row": "life", "q": ["what colour / her clothes?", "What colour are her clothes?"], "t": "Pink! From {shoes|туфли} to {sunglasses|солнечные очки}."}, {"row": "details", "q": ["what / {go wrong|пойти не так} / with her {feet|стопы}?", "What {goes wrong|идёт не так} with her {feet|стопы}?"], "t": "They went {flat|плоские}! Time for {real shoes|обычная обувь}."}, {"row": "details", "q": ["who / her {boyfriend|парень}?", "Who is her {boyfriend|парень}?"], "t": "Ken. His job is just ‘{beach|пляж}’."}, {"row": "notes", "q": ["where / she / travel / to {fix|исправить} her problem?", "Where does she travel to {fix|исправить} her problem?"], "t": "“The {real world|реальный мир}! She wore {rollerblades|ролики} in California.”"}]}, "b": {"age": "timeless; looks in her twenties", "clues": [{"row": "lead", "t": "She used to live in a {perfect|идеальный} pink world where women {ran|управляли} everything.", "open": true}, {"row": "life", "g": "She has had [[hundreds of {careers|профессии}]], from doctor to {astronaut|астронавт}.", "ask": "How many careers has she had?", "t": "And a matching {outfit|наряд} for each."}, {"row": "life", "g": "She [[had never thought]] about {death|смерть} until one party.", "ask": "What had she never thought about before that party?", "t": "Everyone stopped dancing."}, {"row": "details", "g": "Her {heels|пятки} suddenly touched [[the {ground|земля}]].", "ask": "What did her heels suddenly touch?", "t": "In Barbieland, that is a {crisis|кризис}."}, {"row": "details", "g": "She travelled to [[the {real world|реальный мир}]] in pink {rollerblades|ролики}.", "ask": "Where did she travel in pink rollerblades?", "t": "Ken came along too."}, {"row": "notes", "g": "“She chose to become [[a real human]].”", "ask": "What did she choose at the end?", "t": "Even with flat feet."}]}, "img": "whosthis/genBarbie.jpg"}
 ]
 }
 };
@@ -651,7 +760,18 @@ const SK={
   foot:()=>'',
   check:['Erase','the static to check.'],hint:'Erase to check',
   done:c=>c.name+' ('+c.year+')',
-  sfx:{out:'click95',in:'boot',reveal:'tada',scratch:'zap',open:'click95'},outMs:360,inMs:420,brush:'square'}
+  sfx:{out:'click95',in:'boot',reveal:'tada',scratch:'zap',open:'click95'},outMs:360,inMs:420,brush:'square'},
+ gen:{short:'00s',qh:'Program Notes',
+  aLabels:{name:'CHARACTER:',src:'TITLE:',age:'AGE:',lead:'FIRST CLUE:',life:'DAILY LIFE:',details:'DETAILS:',notes:'REVIEW:'},
+  bLabels:{name:'CHARACTER:',src:'TITLE:',age:'AGE:',lead:'FIRST CLUE:',life:'BACKSTORY:',details:'EVIDENCE:',notes:'REVIEW:'},
+  hidden:'<span class="nm-hid">SPOILER</span>',
+  badge:(c,yr,named)=>'<b>'+(yr?esc(c.year):'20??')+'</b> <small>'+(named?esc(c.src):'PREMIERE NIGHT')+'</small>',
+  head:()=>'<div class="hd"><span>★ ADMIT ONE ★ THE 00s</span><span>NO. 000'+(pos+1)+'8</span></div>',
+  foot:()=>'<div class="tfoot"><div class="tstub"><b>ROW A • SEAT 0'+(pos+1)+'</b><span>VALID FOR ONE SCREENING</span></div><div class="tbar" aria-hidden="true"></div></div>',
+  src:c=>c.src+' ('+c.year+')',srcA:false,yearA:true,
+  check:['Scratch','the gold seal to check.'],hint:'Scratch to check',
+  done:c=>c.name+' ('+c.year+')',
+  sfx:{out:'whoosh',in:'chime',reveal:'all',scratch:'shimmer',open:'tick'},outMs:380,inMs:520,brush:'round'}
 };
 
 /* ---------------- state ---------------- */
@@ -716,7 +836,7 @@ function identity(flash){
   if(!cur)return;const S=SK[skin],named=cleared,src=cleared||(S.srcA&&level==='a'),year=cleared||(S.yearA&&level==='a');
   $$('#sheet [data-name]').forEach(e=>{e.innerHTML=named?T(cur.name,8):S.hidden;if(flash){e.classList.remove('is-flash');void e.offsetWidth;e.classList.add('is-flash')}});
   $$('#sheet [data-src]').forEach(e=>{e.innerHTML=src?esc(S.src(cur)):'???'});
-  badge.innerHTML=S.badge(cur,skin==='y90'?year:src,named);
+  badge.innerHTML=S.badge(cur,S.yearA?year:src,named);
   barR.textContent=(named?fileName(cur):'UNKNOWN.TXT')+' - Notepad';
   if(skin==='rc')qh.textContent=named?cur.name.split(' ')[0]:'???';
 }
@@ -819,6 +939,26 @@ function paint(w,h){
     cx.fillStyle='rgba(0,0,0,.22)';for(let y=0;y<h;y+=3)cx.fillRect(0,y,w,1);
     const bw=Math.min(w-30,150),bh=38;cx.fillStyle='#000080';cx.fillRect(w/2-bw/2,h/2-bh/2,bw,bh);cx.strokeStyle='#fff';cx.lineWidth=2;cx.strokeRect(w/2-bw/2+4,h/2-bh/2+4,bw-8,bh-8);
     cx.fillStyle='#fff';cx.font='28px VT323, monospace';cx.textAlign='center';cx.textBaseline='middle';cx.fillText('WHO IS IT?',w/2,h/2+1);
+  }else if(skin==='gen'){
+    // Vintage Old-Theater Gold-Foil & Burgundy Art-Deco Playbill Scratch Seal
+    const bg=cx.createLinearGradient(0,0,w,h);
+    bg.addColorStop(0,'#2e0c18');bg.addColorStop(.5,'#4a1426');bg.addColorStop(1,'#1e070f');
+    cx.fillStyle=bg;cx.fillRect(0,0,w,h);
+    const cx0=w/2,cy0=h/2;
+    cx.save();cx.strokeStyle='rgba(217,176,96,.12)';cx.lineWidth=1;
+    for(let a=0;a<24;a++){const ang=a*(Math.PI/12);cx.beginPath();cx.moveTo(cx0+Math.cos(ang)*26,cy0+Math.sin(ang)*26);cx.lineTo(cx0+Math.cos(ang)*Math.max(w,h),cy0+Math.sin(ang)*Math.max(w,h));cx.stroke()}
+    cx.restore();
+    for(let i=0;i<6;i++){const x=r()*w,y=r()*h,R=45+r()*70,rg=cx.createRadialGradient(x,y,0,x,y,R);rg.addColorStop(0,'rgba(217,176,96,.14)');rg.addColorStop(1,'rgba(217,176,96,0)');cx.fillStyle=rg;cx.fillRect(x-R,y-R,R*2,R*2)}
+    for(let i=0;i<14;i++)spark(r()*w,r()*h,.6+r()*1.2,'rgba(243,223,182,'+(.25+r()*.4).toFixed(2)+')');
+    cx.strokeStyle='rgba(217,176,96,.62)';cx.lineWidth=1.5;cx.strokeRect(10,10,w-20,h-20);
+    cx.strokeStyle='rgba(217,176,96,.3)';cx.lineWidth=1;cx.strokeRect(15,15,w-30,h-30);
+    const bw=Math.min(w-38,156),bh=58;
+    cx.fillStyle='rgba(24,6,13,.88)';cx.beginPath();cx.ellipse(cx0,cy0,bw/2,bh/2,0,0,Math.PI*2);cx.fill();
+    cx.strokeStyle='#d9b060';cx.lineWidth=1.6;cx.stroke();
+    cx.fillStyle='#f3dfb6';cx.font='italic 600 26px "Cormorant Garamond", Georgia, serif';cx.textAlign='center';cx.textBaseline='middle';
+    cx.fillText('who is it?',cx0,cy0-4);
+    cx.fillStyle='rgba(217,176,96,.82)';cx.font='700 9px "IBM Plex Mono", monospace';
+    cx.fillText('★  PREMIERE  ★',cx0,cy0+17);
   }else{
     cx.fillStyle='#141414';cx.fillRect(0,0,w,h);cx.lineCap='round';cx.lineJoin='round';
     for(const [col,lw] of [['rgba(46,46,48,.9)',24],['rgba(4,4,4,.95)',16],['rgba(70,70,74,.45)',5]]){cx.strokeStyle=col;cx.lineWidth=lw;let x=-10,y=-10+r()*20;cx.beginPath();cx.moveTo(x,y);while(y<h+20){x=x<w/2?w+10:-10;y+=lw*.6+r()*lw*.6;cx.lineTo(x+(r()-.5)*30,y)}cx.stroke()}
@@ -831,7 +971,7 @@ function scribble(){
   cx.save();paint(w,h);cx.restore();
   grid=new Uint8Array(GW*GH);hit=0;cleared=false;scribbled=true;cv.classList.remove('is-off');void cv.offsetWidth;cv.style.transition='';
 }
-function ensureFont(){const f=skin==='rc'?'italic 600 28px "Cormorant Garamond"':skin==='y90'?'28px VT323':null;if(!f||!document.fonts||!document.fonts.load)return;const c=cur,s=skin;document.fonts.load(f).then(()=>{if(cur===c&&skin===s&&scribbled&&!cleared&&hit===0&&drag===null)scribble()}).catch(()=>{})}
+function ensureFont(){const f=skin==='rc'?'italic 600 28px "Cormorant Garamond"':skin==='y90'?'28px VT323':skin==='gen'?'italic 600 26px "Cormorant Garamond"':null;if(!f||!document.fonts||!document.fonts.load)return;const c=cur,s=skin;document.fonts.load(f).then(()=>{if(cur===c&&skin===s&&scribbled&&!cleared&&hit===0&&drag===null)scribble()}).catch(()=>{})}
 function cover(x,y,w,h){const cw=w/GW,ch=h/GH,R=BR,x0=Math.max(0,Math.floor((x-R)/cw)),x1=Math.min(GW-1,Math.floor((x+R)/cw)),y0=Math.max(0,Math.floor((y-R)/ch)),y1=Math.min(GH-1,Math.floor((y+R)/ch));for(let gy=y0;gy<=y1;gy++)for(let gx=x0;gx<=x1;gx++){const dx=(gx+.5)*cw-x,dy=(gy+.5)*ch-y;if(dx*dx+dy*dy<=R*R){const k=gy*GW+gx;if(!grid[k]){grid[k]=1;hit++}}}}
 function flush(){
   raf=0;if(!pend.length||!cx||cleared){pend=[];return}
