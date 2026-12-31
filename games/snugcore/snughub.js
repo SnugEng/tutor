@@ -2,7 +2,8 @@ var SNUGFMTS={
   cw:{name:'Crossword',tin:'cwtin',label:'Words and clues',hint:'word | clue',help:'One word per line: word | clue. From 2 to 40 words.',opts:'cw'},
   ws:{name:'Word search',tin:'cwtin',label:'Words and clues',hint:'word | clue',help:'One word per line: word | clue. Students find the words from the definitions.',opts:'cw'},
   ss:{name:'Sentence scramble',tin:'sstin',label:'Sentences',hint:'one per line',help:'One sentence per line. Students click the words into the right order.',opts:'ss'},
-  lv:{name:'Level Up',tin:'lvtin',label:'Questions',hint:'question | right | wrong',help:'One question per line: the right answer first, then 1–3 wrong ones.',opts:'lv'}
+  lv:{name:'Level Up',tin:'lvtin',label:'Questions',hint:'question | right | wrong',help:'One question per line: the right answer first, then 1–3 wrong ones.',opts:'lv'},
+  pz:{name:'Picture puzzle',tin:'pztin',label:'Groups and pieces',hint:'group | item 1 | item 2',help:'One group per line with any number of pieces after | (or repeat a group name).',opts:'pz'}
 };
 function snugSetFmt(f){
   if(!SNUGFMTS[f])f='cw';
@@ -10,10 +11,11 @@ function snugSetFmt(f){
   if(f==='cw'||f==='ws')snugCw.fmt=f;
   document.body.setAttribute('data-snugfmt',f);
   document.querySelectorAll('.snugfmt').forEach(function(b){var on=b.dataset.f===f;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',String(on));});
-  ['cwtin','sstin','lvtin'].forEach(function(id){$(id).hidden=id!==M.tin;});
+  ['cwtin','sstin','lvtin','pztin'].forEach(function(id){var el=$(id);if(el)el.hidden=id!==M.tin;});
   $('snugtinlabel').textContent=M.label;$('snugtinlabel').setAttribute('for',M.tin);$('snugtinhint').textContent=M.hint;$('snughelptext').textContent=M.help;
-  ['cw','ss','lv'].forEach(function(k){$(k+'opts').hidden=k!==M.opts;});
+  ['cw','ss','lv','pz'].forEach(function(k){var el=$(k+'opts');if(el)el.hidden=k!==M.opts;});
   $('cwhints').hidden=M.opts!=='cw';$('sshints').hidden=M.opts!=='ss';
+  ['pzpicbar','pzshape','pzhints'].forEach(function(id){var el=$(id);if(el)el.hidden=f!=='pz';});
   document.querySelector('.snugpill[data-e="cw"][data-k="ic"]').hidden=f==='ws';
   $('snuglooks').hidden=f==='lv';$('world-row').hidden=f!=='lv';$('snuglooklabel').textContent=f==='lv'?'Hero':'Look';
   $('snugtoptitle').textContent=M.name;document.title='SnugKit · '+M.name;
@@ -21,7 +23,7 @@ function snugSetFmt(f){
   snugEngine().check();
 }
 function snugSetLook(k){
-  if(!SNUGLOOKS.some(function(x){return x[0]===k;}))return;
+  k=snugNormLook(k);
   var changed=k!==snugLook;snugLook=k;if(!snugLocked)snugStore('snuglook',k);
   snugRenderLooks();snugRenderTiles();snugApplyLook();if(changed)snugSound.restyle();
 }
@@ -47,6 +49,21 @@ function snugRenderTiles(){
   $('snugprevss').setAttribute('data-snuglook',L);
   $('snugprevss').innerHTML='<span class="ssmini"><span class="sschip is-placed">The</span><span class="sschip is-placed">cat</span></span><span class="ssmini"><span class="sschip">sleeps</span><span class="sschip">on</span></span>';
   var lv=$('snugprevlv');lv.innerHTML='';lv.appendChild(snugLv.tile());
+  var pz=$('snugprevpz');
+  if(pz){
+    pz.setAttribute('data-snuglook',L);
+    pz.innerHTML='<span class="pzmini">'
+      +'<span class="pzminicats"><i style="--pzc:#2a5cff">in</i><i style="--pzc:#e85d04">on</i></span>'
+      +'<span class="pzminiboard">'
+      +'<svg viewBox="0 0 90 52" class="pzminibg" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
+      +'<rect width="90" height="52" fill="#93c5fd"/><circle cx="62" cy="18" r="10" fill="#fde047"/>'
+      +'<path d="M0 38L22 20 42 35 66 18 90 36V52H0Z" fill="#312e81" opacity=".78"/>'
+      +'<rect y="40" width="90" height="12" fill="#0ea5e9"/></svg>'
+      +'<span class="pzminigrid">'
+      +'<b class="pzminit is-open"></b><b class="pzminit"></b><b class="pzminit is-alt"></b>'
+      +'<b class="pzminit is-alt"></b><b class="pzminit is-open"></b><b class="pzminit"></b>'
+      +'</span></span></span>';
+  }
 }
 
 function snugOptsSync(){
@@ -56,7 +73,8 @@ function snugOptsSync(){
     t.querySelector('.snugtimerval').textContent=snugTimeLabel(E.tsecs);
     t.querySelectorAll('.snugtimeropt').forEach(function(o){o.classList.toggle('is-on',+o.dataset.v===E.tsecs);});
   });
-  [['#cwhintseg',snugCw],['#sshintseg',snugSs]].forEach(function(p){document.querySelectorAll(p[0]+' button').forEach(function(b){var on=+b.dataset.h===p[1].hlim;b.classList.toggle('is-on',on);b.setAttribute('aria-checked',String(on));});});
+  [['#cwhintseg',snugCw],['#sshintseg',snugSs],['#pzhintseg',snugPz]].forEach(function(p){document.querySelectorAll(p[0]+' button').forEach(function(b){var on=+b.dataset.h===p[1].hlim;b.classList.toggle('is-on',on);b.setAttribute('aria-checked',String(on));});});
+  document.querySelectorAll('#pzshapeseg button').forEach(function(b){var on=b.dataset.s===snugPz.shape;b.classList.toggle('is-on',on);b.setAttribute('aria-checked',String(on));});
 }
 function snugTimeLabel(v){return v>=60?(v/60)+' min':v+' s';}
 function snugBuildTimers(){
@@ -77,6 +95,10 @@ document.addEventListener('click',function(e){
   if(hb){snugCw.hlim=+hb.dataset.h;snugOptsSync();}
   var sb=e.target.closest('#sshintseg button');
   if(sb){snugSs.hlim=+sb.dataset.h;snugOptsSync();}
+  var pb=e.target.closest('#pzhintseg button');
+  if(pb){snugPz.hlim=+pb.dataset.h;snugOptsSync();}
+  var ps=e.target.closest('#pzshapeseg button');
+  if(ps){snugPz.shape=ps.dataset.s;snugOptsSync();}
 });
 
 function snugStart(){$('snugsharepanel').hidden=true;snugEngine().start();}
@@ -97,7 +119,7 @@ async function snugCopyLink(){
 async function snugOpenShared(){
   try{
     var d=await decodeTask();if(!d)return;
-    var k=d.k==='cw'?'cw':d.k==='ss'||(d.k===undefined&&Array.isArray(d.s))?'ss':['lv','snug','frog'].indexOf(d.k)>=0?'lv':null;
+    var k=d.k==='cw'?'cw':d.k==='ss'||(d.k===undefined&&Array.isArray(d.s))?'ss':d.k==='pz'?'pz':['lv','snug','frog'].indexOf(d.k)>=0?'lv':null;
     if(!k)throw Error('Invalid assignment data.');
     var r=SNUGENG[k].load(d);
     snugApplyTheme(d.theme||'');
@@ -108,8 +130,8 @@ async function snugOpenShared(){
 }
 
 (function snugInit(){
-  var lk=snugStore('snuglook')||snugStore('snugcwset');if(lk==='papercraft')lk='kids';if(lk==='chalk')lk='vintage';
-  if(SNUGLOOKS.some(function(x){return x[0]===lk;}))snugLook=lk;
+  var lk=snugStore('snuglook')||snugStore('snugcwset');
+  if(lk)snugLook=snugNormLook(lk);
   snugSetMode(snugStore('snugmode')==='dark'?'dark':'light',true);
   snugSound.sync();
   

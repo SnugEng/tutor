@@ -1,0 +1,103 @@
+name: Generate All Audio B2
+
+on:
+  workflow_dispatch:
+    inputs:
+      unit:
+        description: "Destination B2 — all units or one unit"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - "all"
+          - "2"
+          - "4"
+          - "6"
+          - "8"
+          - "10"
+          - "12"
+          - "14"
+          - "16"
+          - "18"
+          - "20"
+          - "22"
+          - "24"
+          - "26"
+          - "28"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: destination-b2-audio
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    env:
+      UNIT: ${{ inputs.unit }}
+      SCRIPT: vocabulary/gen_all_audio_b2.py
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Check trainer pages and MP3 names
+        run: python "$SCRIPT" --check --unit "$UNIT"
+
+      - name: Install Edge TTS
+        run: python -m pip install "edge-tts>=7.2,<8"
+
+      - name: Generate and save Destination B2 audio
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          units=(2 4 6 8 10 12 14 16 18 20 22 24 26 28)
+          if [[ "$UNIT" != all ]]; then units=("$UNIT"); fi
+          echo "## Destination B2 · en-GB-SoniaNeural" >> "$GITHUB_STEP_SUMMARY"
+          for n in "${units[@]}"; do
+            folder="vocabulary/$(python "$SCRIPT" --folder --unit "$n")"
+            page="vocabulary/DB2U${n}voc.html"
+            echo "::group::Unit $n"
+            status=0
+            python -u "$SCRIPT" --generate --unit "$n" || status=$?
+            echo "::endgroup::"
+            shopt -s nullglob
+            tracks=("$folder"/*.mp3)
+            if (( ${#tracks[@]} )); then git add -- "${tracks[@]}"; fi
+            if (( status == 0 )); then git add -- "$page"; fi
+            if ! git diff --cached --quiet; then
+              git commit -m "Save Destination B2 Unit $n audio"
+              git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+            fi
+            if (( status != 0 )); then
+              echo "- Unit $n interrupted. Run again to resume." >> "$GITHUB_STEP_SUMMARY"
+              exit "$status"
+            fi
+            echo "- Unit $n ready · ${#tracks[@]} MP3" >> "$GITHUB_STEP_SUMMARY"
+          done
+
+      - name: Refresh GitHub Pages when publishing from this branch
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/pages"
+          if ! settings=$(gh api "$endpoint" --jq '[.build_type, .source.branch] | join(":")'); then
+            echo "::warning::Could not read the Pages publishing source. Check the Pages deployment separately."
+            exit 0
+          fi
+          if [[ "$settings" == "legacy:$GITHUB_REF_NAME" ]]; then
+            gh api --method POST "$endpoint/builds" --silent || echo "::warning::Pages build not started. Check Pages or push a manual commit."
+          else
+            echo "Pages is not configured for automatic builds from this branch."
+          fi

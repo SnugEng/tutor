@@ -17,6 +17,7 @@
       <button type="button" class="snugfmt" data-f="ws"><span class="snugfmtprev" id="snugprevws"></span><span class="snugfmtname">Word search</span><span class="snugfmttext">Hidden words, found from their definitions</span></button>
       <button type="button" class="snugfmt" data-f="ss"><span class="snugfmtprev" id="snugprevss"></span><span class="snugfmtname">Sentence scramble</span><span class="snugfmttext">Students click the words into the right order</span></button>
       <button type="button" class="snugfmt" data-f="lv"><span class="snugfmtprev" id="snugprevlv"></span><span class="snugfmtname">Level Up</span><span class="snugfmttext">Every right answer moves the hero forward</span></button>
+      <button type="button" class="snugfmt" data-f="pz"><span class="snugfmtprev" id="snugprevpz"></span><span class="snugfmtname">Picture puzzle</span><span class="snugfmttext">Match tiles to groups to reveal the hidden picture</span></button>
     </div>
     <div class="snuggrid">
       <section class="snugcard">
@@ -24,6 +25,20 @@
         <textarea class="snugtin" id="cwtin" spellcheck="false" placeholder="library | A place where you can borrow books&#10;umbrella | You open it when it rains&#10;breakfast | The first meal of the day&#10;kitchen | The room where you cook food&#10;bicycle | It has two wheels and pedals&#10;teacher | A person who works at a school"></textarea>
         <textarea class="snugtin" id="sstin" spellcheck="false" hidden placeholder="The sun is shining brightly.&#10;She walked across the road.&#10;Children are playing in the garden.&#10;The cat sleeps on the sofa.&#10;Spring arrived unexpectedly."></textarea>
         <textarea class="snugtin" id="lvtin" spellcheck="false" hidden placeholder="She ___ to school every day. | goes | go | going&#10;The opposite of “hot” | cold | warm | wet&#10;I have ___ apple. | an | a | the&#10;They ___ football yesterday. | played | play | plays&#10;The plural of “mouse” | mice | mouses | mousies"></textarea>
+        <textarea class="snugtin" id="pztin" spellcheck="false" hidden placeholder="in | the morning | July | winter | 2026&#10;on | Monday | my birthday | Friday evening | 5th May&#10;at | 7 o'clock | night | the weekend | noon"></textarea>
+        <div class="pzpicbar" id="pzpicbar" hidden>
+          <input type="file" id="pzfile" accept="image/*" hidden>
+          <div class="pzpicdrop" id="pzpicdrop" role="button" tabindex="0" aria-label="Add background picture">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 16-5-5L5 20"/></svg>
+            <span class="pzpicprompt"><b>Background picture</b> — drop, choose file, or <b>Ctrl+V</b></span>
+          </div>
+          <div class="pzpicprev" id="pzpicprev" hidden>
+            <img class="pzpicthumb" id="pzpicthumb" alt="Puzzle background preview">
+            <div class="pzpicmeta"><b id="pzpicname">Picture ready</b><span id="pzpicsize">Embedded in link</span></div>
+            <button type="button" class="snugghost snugsmall" id="pzpicchg">Change</button>
+            <button type="button" class="snugghost snugsmall" id="pzpicrm" aria-label="Remove picture">&times;</button>
+          </div>
+        </div>
         <div class="snugmsg" id="snugmsg" role="status"></div>
         <div class="snughelp"><span id="snughelptext"></span><button type="button" class="snugghost" id="snugtpl" onclick="snugCopyTemplate()">Copy template</button></div>
       </section>
@@ -55,6 +70,14 @@
           <button type="button" class="snugpill" data-e="lv" data-k="tm"><i class="snugdot"></i>Timer</button>
           <div class="snugtimer" data-e="lv"></div>
         </div>
+        <div class="snugopts" id="pzopts" hidden>
+          <button type="button" class="snugpill" data-e="pz" data-k="sh"><i class="snugdot"></i>Shuffle</button>
+          <button type="button" class="snugpill" data-e="pz" data-k="lv"><i class="snugdot"></i>3 lives</button>
+          <button type="button" class="snugpill" data-e="pz" data-k="tm"><i class="snugdot"></i>Timer</button>
+          <div class="snugtimer" data-e="pz"></div>
+        </div>
+        <div class="snughintrow" id="pzshape" hidden><span>Pieces</span><div class="snugseg" id="pzshapeseg" role="radiogroup" aria-label="Piece shape"><button type="button" data-s="jigsaw" role="radio">Jigsaw</button><button type="button" data-s="mosaic" role="radio">Mosaic</button></div></div>
+        <div class="snughintrow" id="pzhints" hidden><span>Hints</span><div class="snugseg" id="pzhintseg" role="radiogroup" aria-label="Hints"><button type="button" data-h="0" role="radio">Off</button><button type="button" data-h="1" role="radio">1</button><button type="button" data-h="2" role="radio">2</button><button type="button" data-h="3" role="radio">3</button><button type="button" data-h="99" role="radio">All</button></div></div>
         <div class="snugactions">
           <button type="button" class="snugstart" onclick="snugStart()">Start</button>
           <button type="button" class="snugghost" onclick="snugShare()">Share link</button>
