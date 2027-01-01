@@ -1,0 +1,50 @@
+{
+  "begin_sth_with": {
+    "plan": "d2c7b444fa5118050dd7256e63eb9687778cbd94719dc80225ac6ff5653cd5e9",
+    "sha256": "4d84833db9347789be9ab14d218527e4f349b9d94423c0301519e8e92c9cb671"
+  },
+  "connect_sth_to_with": {
+    "plan": "0c155feeec0fd49fbbeeab1867a26f45c0f59280e54ef1ba0324c5ecf781ae0d",
+    "sha256": "9ba0bf09eca5a95acaa63bcf16137d8c056cce42d8654b3b7fcf72176d4b17fe"
+  },
+  "decrease": {
+    "plan": "79f4377a3abf80df0f656d6b6023f0844fe79dc415fca9c155d0b79035c8697a",
+    "sha256": "fca2ac9ce76ec2acdaff43d7e2e0c82fb585af0d4cc524c0cc9aafd63bb64456"
+  },
+  "decrease_verb": {
+    "plan": "7aa9e2982987545edf055fabc443593884f52974e2b0d83a495e71357337c880",
+    "sha256": "9a3d0aa4c8493f8b2a7ab33bf7217d7bd870eec14a2002dce21f782d841e60bc"
+  },
+  "different_from_to": {
+    "plan": "0245e9fff95961029fa7636a358a02aa6891ee748efc2a89fa3f3a5982a87922",
+    "sha256": "1b9009226a0067e720580d93f6858b717ab0d6e82063dda789ac724479faf0bf"
+  },
+  "disconnect_sth_from": {
+    "plan": "4b06f98238592c145f4dfa4a0a0982c0d9b6fefb114db460d2f84dd7e8c5b746",
+    "sha256": "2f9019763e9b0158c56967881ee7f23cb27b4f6d17a4a1cf4ec7f9ab1cfd3d55"
+  },
+  "estimate": {
+    "plan": "00ad9ea0a4ead86ca1de4ef8a8c4fade0cdc4239cb9950a711841e73e902c7f5",
+    "sha256": "c60dac1dfc75c646e01a7f7afab095a05d46e5032168a2508fcc65b66747ae69"
+  },
+  "exam_ination": {
+    "plan": "5754c94f01ca31468e372643dc35f1c0c1f947c15858770293944f84884f4775",
+    "sha256": "115fab2d0340b108af09c477528ff9ad69d345764091abb8228cd6a10c7e6856"
+  },
+  "experiment": {
+    "plan": "b82ff7615a55370eeccde6f01b23c977a739a97251119713a570c2c2cf9ef298",
+    "sha256": "20525860ded330f7d6648f855d04f09e0b9703c7becf26c3948733dac7fe942e"
+  },
+  "experiment_verb": {
+    "plan": "21c08d469068e0146a23aab900df4e6e458e0e580870773fde1725620bbf382c",
+    "sha256": "edbc14e45c6dc0a55f37223802d797ee710fea7692ac2232fc16e7be7abab95d"
+  },
+  "fill_sth_with": {
+    "plan": "bf7e635a8fdc02b09d122bbab479d53eb19005b445a4e486f3ca711b0e60fd65",
+    "sha256": "e044ab8742a364b7bb9a3e6d7bc1655caffcfb9e8ec14e88a2b2a3620922f198"
+  },
+  "research": {
+    "plan": "2accca6bdacb9c066de555e4c82398b59cae352b2a170530c5bf08a88b58c82e",
+    "sha256": "137b31af31191df9102e93dbf96ddea80001092becef9fe73e81a9207fd7c154"
+  }
+}
