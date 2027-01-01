@@ -1,0 +1,42 @@
+{
+  "a_letter_from_sb_about": {
+    "plan": "8783ac1bd8d03a2fec5b19a627890e7ae989d907ea9b46727f61936aa1eb9f4d",
+    "sha256": "a967dd53ef6880bfa7fdf0c6bc5eb168aeb95789f9c32781efd8fa9675ec554f"
+  },
+  "by_e_mail_phone_letter": {
+    "plan": "8c67f67a1a688b0889b2c2b4e370f8e522dfcbd28089791399dfffb9d8316ef4",
+    "sha256": "329ba25a8e6cb64581cc2bcde7674405dcda8f4dbf29c3cc695b852b442621a8"
+  },
+  "log_on_to": {
+    "plan": "89b5a355eda658ffaf79ea299eb03d6c508917d811203387956d33cd0436bfab",
+    "sha256": "10331dd42915d0fd1c3005e526146ead68354d1bb97ee3e48f43d3a155f07d59"
+  },
+  "receive_sth_from": {
+    "plan": "3ef9c4143b747fb696afc5b9da3574455a9640aeb3b314dcc5c502253834b632",
+    "sha256": "deab95333ccf941edcbf19d601d21c5ece44a4db8b3093ca1a3c76402ce4564a"
+  },
+  "send_sth_to_sb": {
+    "plan": "6f500f8b8cfd84b7dff9f9f5a8dbd827db71f7a315c4cf9a0e922e9dd877ab99",
+    "sha256": "65acbdafc96764962ae0ad651e058a95fac250808ec0aa8ec5c774b7568656d6"
+  },
+  "talk_to_sb_about": {
+    "plan": "228f2db89193a62a9082e9c66e1eab2a1bd846ba607c4979374c0cb598bcf94e",
+    "sha256": "0f9a647b88a8aa3f969a0dccb9546b3cb341f83eab541c5617186d69d147c3c0"
+  },
+  "tell_sb_about": {
+    "plan": "254cf0f8fa08f03ccc0e4e61410cd11b4caf4276d6c535d09f3a5967c7f9fca9",
+    "sha256": "dc13b7596c57d5e7639ef10c743eb415f4448f482b9e5fa40670a3cde67055ff"
+  },
+  "translate_from_sth_into": {
+    "plan": "ed88d53a41da963856fe2c444f7af27e803accc598cf55be71eef9ca046a77da",
+    "sha256": "b26717dbb1b37a40d64f97eec59161135c5ed721a70d520774d9e2726aea77bf"
+  },
+  "un_predictable": {
+    "plan": "3208740463d26ccff06fef36b6af87fa25ee511190e02ac524b3a220772e4e7c",
+    "sha256": "ca0689758752e74a8678130f4449b406aee250fa8420f52d9d8895e6704c33f1"
+  },
+  "write_to_sb_about": {
+    "plan": "b169c417c2bd15dbee40745cadef3e5ae86e94ed20b213454d6fd225ebe52d58",
+    "sha256": "fcdac13ab3c60a6b14f3571ccec84d45098cbe8605af0733d5f5e91d4f685b96"
+  }
+}
