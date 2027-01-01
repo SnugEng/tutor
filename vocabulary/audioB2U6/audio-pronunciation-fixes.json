@@ -1,0 +1,30 @@
+{
+  "carry_out_do_research_on_into_sth": {
+    "plan": "704fb068a8deefae01b7fac30c0d1a3649f1b34887342ed2ca7231055bbd890b",
+    "sha256": "87de91da46cc0bc48f2c45684eddf26100921edb09f6edbb42a939ee7200bef5"
+  },
+  "do_perform_carry_out_an_experiment_on_sth": {
+    "plan": "fc1ade21ad8be4000f34080468687444e2d8abc443164a1a18648f5084926e37",
+    "sha256": "578e1cdbed8f9aeb88d4f28f8ea9b3e44171909b6ff630d3ae0ec501c5ba981b"
+  },
+  "estimate": {
+    "plan": "00ad9ea0a4ead86ca1de4ef8a8c4fade0cdc4239cb9950a711841e73e902c7f5",
+    "sha256": "6ec8ff9903e20de7ea0b578988952ff48ca0df9df371ef1fc0160d37785b0c37"
+  },
+  "experiment": {
+    "plan": "b82ff7615a55370eeccde6f01b23c977a739a97251119713a570c2c2cf9ef298",
+    "sha256": "7aa06d374ac64557db8eb9e2be156cace11c24cecdf6f1d108dc5b18c716cc45"
+  },
+  "make_receive_get_a_phone_call": {
+    "plan": "8b6dcbade047533630e071f172abb747f06d1d873721f70adb8117be5518dda4",
+    "sha256": "64283de903faf5b4b391ef201b60f599dcfe04415773c30ef0fcb471347d5ae7"
+  },
+  "progress": {
+    "plan": "a38c6d32f7c190cda0a70e7ada91f03d52992fc887cef6a543bb21b25abff274",
+    "sha256": "8cf6138feed027a56db90691a1180289516e080c34bc75b308f29f7b6f0ded78"
+  },
+  "research": {
+    "plan": "2accca6bdacb9c066de555e4c82398b59cae352b2a170530c5bf08a88b58c82e",
+    "sha256": "ad5e9a2a3979e2426d6fdb95ec074d0db1597ae14c70e81dbd752ab14929bcf0"
+  }
+}
