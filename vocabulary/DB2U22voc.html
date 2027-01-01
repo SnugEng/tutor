@@ -901,7 +901,7 @@ const Snug = (() => {
       const play = i => {
         if (id !== seq) return done();
         if (i >= list.length) { btn?.classList.remove('is-playing'); settleCurrent = null; return done(); }
-        const a = new Audio(audioDir + slug(list[i]) + '.mp3');
+        /* vocabulary-pronunciation-v3 */ const a = new Audio(audioDir + slug(list[i]) + '.mp3?pron=3');
         let moved = false;
         const go = () => { if (moved) return; moved = true; setTimeout(() => play(i + 1), 160); };
         current = a;
@@ -3434,6 +3434,7 @@ const Snug = (() => {
   const cfg = JSON.parse($('#unit-data').textContent);
   const audio = document.documentElement.dataset.audio === 'ready';
   const sound = w => audio ? Snug.speakBtn(w) : '';
+  /* pronunciation-split-v3 */ const voiceKey = d => d?.pos==='v' && ["refund"].includes(d.w) ? d.w+' verb' : d?.w;
   const names = {n:'noun',v:'verb',adj:'adjective',adv:'adverb','phr v':'phrasal verb'};
   const categories = [
     ['topic','Topic vocabulary','Topic vocabulary in contrast'],
@@ -3496,7 +3497,7 @@ const Snug = (() => {
   function entry(d,q) {
     return `<article class="entry ${(d.def||d.note)?'':'model'}">
       <div class="entry__head"><h4 class="entry__word">${highlight(d.w,q)}</h4>
-        ${d.pos?'<span class="pos" title="'+esc(names[d.pos]||sectionName(d))+'">'+esc(d.pos)+'</span>':''}${sound(d.w)}</div>
+        ${d.pos?'<span class="pos" title="'+esc(names[d.pos]||sectionName(d))+'">'+esc(d.pos)+'</span>':''}${sound(voiceKey(d))}</div>
       ${(d.def||d.note)?'<p class="entry__def">'+highlight(d.def||d.note,q)+'</p>':''}
       <p class="entry__ex">${q?highlight(d.shown.sentence,q):example(d.shown)}</p>
     </article>`;
@@ -3552,11 +3553,11 @@ const Snug = (() => {
   Snug.flashcards({
     root:$('#cards-box'),items:cards,
     decks:[{label:'All',filter:()=>true},...[...categories,['forms','Word forms']].map(([id,label])=>({label,filter:d=>d.cat===id})),{label:'Random',random:true}],
-    sayFront:d=>d.cat==='forms'?'':d.w,sayBack:d=>d.cat==='forms'?d.w:'',
+    sayFront:d=>d.cat==='forms'?'':voiceKey(d),sayBack:d=>d.cat==='forms'?d.w:'',
     front:d=>d.cat!=='forms'?
-      `<div class="fc__word${d.w.length>14?' long':''}">${esc(d.w)}</div><p class="fc__sub">${esc(names[d.pos]||sectionName(d))}${d.sense?' · '+d.sense+' of '+rows.filter(x=>x.w===d.w&&x.def).length:''}</p>${audio?'<button class="fc__listen" data-say="'+esc(d.w)+'">'+icon('speak','ico--s')+' Listen</button>':''}`:
+      `<div class="fc__word${d.w.length>14?' long':''}">${esc(d.w)}</div><p class="fc__sub">${esc(names[d.pos]||sectionName(d))}${d.sense?' · '+d.sense+' of '+rows.filter(x=>x.w===d.w&&x.def).length:''}</p>${audio?'<button class="fc__listen" data-say="'+esc(voiceKey(d))+'">'+icon('speak','ico--s')+' Listen</button>':''}`:
       `<p class="fc__mini">${esc(sectionName(d))}</p><p class="fc__def">${masked(d)}</p><p class="fc__sub">${esc((d.base||d.group).toUpperCase())}</p>`,
-    back:d=>`<div class="fc__mini">${esc(d.w)}</div>${(d.def||d.note)?'<p class="fc__def">'+esc(d.def||d.note)+'</p>':''}<p class="fc__ex">${example(d.shown||d)}</p>${d.cat==='forms'?sound(d.w):''}`
+    back:d=>`<div class="fc__mini">${esc(d.w)}</div>${(d.def||d.note)?'<p class="fc__def">'+esc(d.def||d.note)+'</p>':''}<p class="fc__ex">${example(d.shown||d)}</p>${d.cat==='forms'?sound(voiceKey(d)):''}`
   });
 
   const other = (a,b)=>a.def!==b.def && a.w!==b.w && a.group!==b.group && !a.def.includes(b.w) && !b.def.includes(a.w);
@@ -3565,7 +3566,7 @@ const Snug = (() => {
     type:'choice',label,prompt,answer,options:shuffle([answer,...wrong]),review,say,grid
   });
   const sentence=(d)=>'<p class="q__sentence">'+masked(d)+'</p>';
-  const gap = (d,label,above='',below='',ph='…',say=d.w)=>({
+  const gap = (d,label,above='',below='',ph='…',say=voiceKey(d))=>({
     type:'gap',label,html:above+'<p class="q__sentence">'+esc(d.left)+'{gap}'+esc(d.right)+'</p>'+below,
     parts:[{ans:equivalent(d.answers).join(' / '),ph,review:d.review}],say
   });
@@ -3576,21 +3577,21 @@ const Snug = (() => {
   const exercises=[
     item(meaning,'meaning','Pick the meaning','12 words',null,()=>
       sample(meanings,12).map(d=>pick('Choose the correct definition.',
-        '<div class="q__word-row"><span class="q__word">'+esc(d.w)+'</span>'+sound(d.w)+'</div>'+(d.sense?'<p class="q__hint">'+esc(d.sentence)+'</p>':''),
-        d.def,distract(d,'def'),d.sense?d.sentence:d.w,d.w,false))),
+        '<div class="q__word-row"><span class="q__word">'+esc(d.w)+'</span>'+sound(voiceKey(d))+'</div>'+(d.sense?'<p class="q__hint">'+esc(d.sentence)+'</p>':''),
+        d.def,distract(d,'def'),d.sense?d.sentence:d.w,voiceKey(d),false))),
     item(meaning,'word','Name the word','12 words',null,()=>
-      sample(meanings,12).map(d=>pick('Choose the word or phrase.','<p class="q__text">'+esc(d.def)+'</p>',d.w,distract(d,'w'),d.def,d.w))),
+      sample(meanings,12).map(d=>pick('Choose the word or phrase.','<p class="q__text">'+esc(d.def)+'</p>',d.w,distract(d,'w'),d.def,voiceKey(d)))),
     item(meaning,'pairs','Match the pairs','3 rounds',null,()=>{
       const pool=shuffle(meanings);
       return Array.from({length:3},()=>{
         const set=[];
         while(set.length<5){const i=pool.findIndex(d=>set.every(b=>other(d,b)));if(i<0)break;set.push(pool.splice(i,1)[0])}
         return {type:'match',label:'Match each word to its definition.',cols:[{key:'w',label:''}],
-          rows:set.map(d=>({w:d.w,name:d.def,head:'<span class="match__def">'+esc(d.def)+'</span>'})),tileSay:w=>w};
+          rows:set.map(d=>({w:d.w,name:d.def,head:'<span class="match__def">'+esc(d.def)+'</span>'})),tileSay:w=>voiceKey(set.find(d=>d.w===w))||w};
       });
     }),
     item(meaning,'scramble','Unscramble','10 words',null,()=>
-      sample(spelling,10).map(d=>({type:'scramble',label:'Put the letters in order.',prompt:'<p class="q__text">'+esc(d.def)+'</p>',word:d.w,review:d.def,say:d.w}))),
+      sample(spelling,10).map(d=>({type:'scramble',label:'Put the letters in order.',prompt:'<p class="q__text">'+esc(d.def)+'</p>',word:d.w,review:d.def,say:voiceKey(d)}))),
     item(use,'contrast','Words in contrast','12 sentences',null,()=>
       sample(topic,12).map(d=>({...d,...parse(d.context)})).map(wordTest)),
     item(use,'phrasal','Phrasal verbs','10 sentences',null,()=>
@@ -3607,14 +3608,14 @@ const Snug = (() => {
       sample(cfg.transform,6).map(rewrite))
   ];
   if(audio) exercises.push(item(exam,'listen','Listen and type','12 words',null,()=>
-    sample(unique(meanings).filter(d=>/^[a-zA-Z -]+$/.test(d.w)),12).map(d=>({
+    sample([...new Map(meanings.map(d=>[voiceKey(d),d])).values()].filter(d=>/^[a-zA-Z -]+$/.test(d.w)),12).map(d=>({
       type:'gap',cls:'q--center',label:'Write what you hear.',
-      html:'<button class="listen-big" data-say="'+esc(d.w)+'" aria-label="Play again">'+icon('speak')+'</button><div class="fields"><label class="field">{field}</label></div>',
-      parts:[{ans:equivalent([clean(d.w)]).join(' / '),ph:'Type your answer',review:d.def}],say:d.w,
-      onShow:q=>setTimeout(()=>{if(q.isConnected && q.offsetParent) Snug.speak(d.w,q.querySelector('.listen-big'))},250)
+      html:'<button class="listen-big" data-say="'+esc(voiceKey(d))+'" aria-label="Play again">'+icon('speak')+'</button><div class="fields"><label class="field">{field}</label></div>',
+      parts:[{ans:equivalent([clean(d.w)]).join(' / '),ph:'Type your answer',review:d.def}],say:voiceKey(d),
+      onShow:q=>setTimeout(()=>{if(q.isConnected && q.offsetParent) Snug.speak(voiceKey(d),q.querySelector('.listen-big'))},250)
     }))));
-  const wordTest=d=>pick('Choose the word that fits.',sentence(d)+'<p class="q__hint">'+esc(d.def)+'</p>',d.answer,d.wrong,d.review,d.w);
-  const patternTest=d=>d.gapOnly?gap(d,'Complete the pattern.',key(d.group)):pick('Choose the correct form.',sentence(d),d.answer,d.wrong,d.review,d.w);
+  const wordTest=d=>pick('Choose the word that fits.',sentence(d)+'<p class="q__hint">'+esc(d.def)+'</p>',d.answer,d.wrong,d.review,voiceKey(d));
+  const patternTest=d=>d.gapOnly?gap(d,'Complete the pattern.',key(d.group)):pick('Choose the correct form.',sentence(d),d.answer,d.wrong,d.review,voiceKey(d));
   const extraTest=d=>gap(d,d.def?'Write the phrasal verb.':'Complete the expression.','',
     d.def?'<p class="q__hint">'+esc(d.def)+'</p>':'', d.answers.length===1 && d.answer.length>=4?equivalent(d.answers).every(x=>x[0].toLowerCase()===d.answer[0].toLowerCase())?d.answer[0]+'…':'…':'…');
   const useTest=([cue,s])=>{
