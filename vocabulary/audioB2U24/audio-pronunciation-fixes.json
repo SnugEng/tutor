@@ -1,0 +1,14 @@
+{
+  "be_act_star_in_a_play": {
+    "plan": "ddb7c1f65e7295e55190730fd248fd00dcf0d02b93c6b1902dd9b4a32cc31b0a",
+    "sha256": "e99730cd7f3296fb47e1559df30dd3933e16336f2f5932baf60ae4cecf033baf"
+  },
+  "converse": {
+    "plan": "1510ef8435839b4e1fcdd310c271324520211eed8c128e630b945910a109b5fe",
+    "sha256": "39e49c154540613b7650df78c4a1e894e3242fc98d109d074f0903ce114f966c"
+  },
+  "go_get_leave_home": {
+    "plan": "9ca663312800ae9af49d6df52db3e41af1d71be8d64338b223689867d4407b99",
+    "sha256": "6fac92e25f922512f7ac28028ff65b6518e66e8228e4c6970dc20081f085c56e"
+  }
+}
