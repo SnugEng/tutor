@@ -1,0 +1,22 @@
+{
+  "certificate": {
+    "plan": "68cc2fa74cf89106a8886517d57c4805d96cf821fb270eda8a8c9f9f14f1fba2",
+    "sha256": "caee5110e44495352a18d5be9f2f7803f3cb8444afde4f0833f65792e4930011"
+  },
+  "read": {
+    "plan": "44861d4e90c350b656ca7beec15aeaa911e25bddef0959332c037c37bf571a22",
+    "sha256": "f6f1b24be485032720f7476029b29a5a51b997f02a6bc3d89f6624f70cdd6048"
+  },
+  "see_the_point_in_of_sth_doing": {
+    "plan": "243daa62915a521ce40d1cabe37a66574346dc3a32e9a9ec4568bc5059295433",
+    "sha256": "5eb484ed47526305fc4a5ed6e91293434c0f078629d17b2ee0e398f82b8bf218"
+  },
+  "settle_for_on_sth": {
+    "plan": "bfc627b388743caf2142d328b772aa88952f96fa8ba89e1099aa7155155a5ea4",
+    "sha256": "777498b934a2633b320054a7f53705159baae3ae99b46db3f2ec0feedec1158d"
+  },
+  "subject": {
+    "plan": "f7cd52753b2c90fa0f2bd4e2bf68e1a8d381dd556a23c5b0131105e3371e2dee",
+    "sha256": "bfc5a6c97b6bb7a7e353afe3864aecc31453aeb4279cfe7b36131d5c679b0a3a"
+  }
+}
