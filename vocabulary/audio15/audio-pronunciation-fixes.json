@@ -1,0 +1,62 @@
+{
+  "an_advert_isement_for": {
+    "plan": "7addaa1faad4f6a0c184455a4a440b63488d5b0ed5b8b5efe313ba5e0c97369d",
+    "sha256": "0f2b294dfa9f664760361615fc36ad9caedaa0515779e55b17f28460abb27884"
+  },
+  "borrow_sth_from": {
+    "plan": "4f635bcc69bfa47c9eae6fc66dd1130cef5c0b59b6211ae06bf046387cada458",
+    "sha256": "b51125722b30980379c2b9b4880d77465619031ccc5d04470addef77e81a8229"
+  },
+  "buy_sth_from": {
+    "plan": "bec895095c914f5b8a9c4adf441db65d19aa30d4a98843c40245d4b6f3758c15",
+    "sha256": "b9c9bb4d68a92b7c619b62aa4d5994adc1a3155c8b4e26b8b84558d632306326"
+  },
+  "by_credit_card_cheque": {
+    "plan": "20a1928d0ecbede1d3edd32a38d9f5ab166415ccb63d68c887ef53c3bc441fbe",
+    "sha256": "81cd5456f21a00683ef5d586de6d5aa1cafc6c7a871682ff56a734a2bd3b8eec"
+  },
+  "come_back_from": {
+    "plan": "003293912a53702d41cc2b3ae34fe18b7f5bceecae354d436ba5c5a72e7c457f",
+    "sha256": "19397952170e16921e2e99be050989128b05fc2e68de718031403cb2b46f3a7b"
+  },
+  "compare_sth_to_with": {
+    "plan": "c1e0845522a1de62bdd70f9eed5767f5dacb1ac03fc2ebab8057a7fa7d456ba9",
+    "sha256": "ef5e08256b313df52f0cd52adb5a8ceec59c49779218b6cfec7ad0dd8ae6d044"
+  },
+  "export": {
+    "plan": "7354b41f9b488bcf69dae1a5e58c1a9c621a02da376df6e34e8a75292b431203",
+    "sha256": "07085e2f5728830c5c02585e9487dfab5fc8c7edc9ceab78b340d5d7dad0392b"
+  },
+  "import": {
+    "plan": "745c6ce3991a513f345e7d083cd51d52bde866ae8c234d92ee476d0ddd99318f",
+    "sha256": "9450a8531570538842297b42b3d121e038206a4de752db3ada5af20257a9ac46"
+  },
+  "in_expensive": {
+    "plan": "c264e39d18d5d94314c8307c47a06a22f8a572bb9dd0b219a6ab97940994097c",
+    "sha256": "c44ade4b62d95865e0c5cf0f68bb5ceda8941006cf5c0b1cd9bd447c14c5af8c"
+  },
+  "in_good_bad_condition": {
+    "plan": "71a21b95150714e26f3f79f971c6e819b4f5429772e067d13335ff683a91dd7e",
+    "sha256": "000e0d640ffd88be2219d139a6c45c70028b789dd0b1cf1d36ce4f96f9d7dd32"
+  },
+  "lend_sth_to": {
+    "plan": "4e470975cf69345926972739fda54b676350c2171497ccb1bf55f16964b43f84",
+    "sha256": "e688de72a874d3130784df638b1282b3b080f3d3066c0aa282d92856b876c629"
+  },
+  "save_up_for": {
+    "plan": "85c88905d86d3e8c8e691307e56258c5247f9c0390385de55aeecf0dca7194ce",
+    "sha256": "ced9b7748c898f244ef04423d75aed60e0ab424af1d12aa914594967e9452406"
+  },
+  "spend_sth_on": {
+    "plan": "cb67f2827519b43a1befe9a85d00e10a7cdbb9a16eab653aed9d394e68dc4659",
+    "sha256": "6c788ad7365c1da2332ff363c1856a9b4824e06fb873e211441671f08a62fd19"
+  },
+  "use": {
+    "plan": "349132db51788dced6b9bdada14c45d842df60d9442aa08e9ce3b89ba71ceedc",
+    "sha256": "ec7978fb5759814e25e423513fc0207a05fc95eff19f891e718f2f38b192240c"
+  },
+  "wrong_about_with": {
+    "plan": "48fe5100a135ca27b4e727165c72d3595edc007cafa1e432e55c9eff74c050fc",
+    "sha256": "136a4c02ce896fef4a17ec77367e1ebfc9c62a22d189e07828213599488fdaf8"
+  }
+}
