@@ -1,0 +1,30 @@
+{
+  "combine_sth_with": {
+    "plan": "736c0c0642ac7d33df0bffc6301e1136febda6db4ab4fd099257a8db5160e47e",
+    "sha256": "99c9666b22cd6fa536d8acf0e6a0c9d9fc5fb3ef71816a8b7a107af5152d1725"
+  },
+  "complain_to_sb_about": {
+    "plan": "3273055abe1ff3b50e367e7a1999be51d142fe23b83f0a70ce35c0b4bc7d3989",
+    "sha256": "0a3f017abe455c73043df4935b47248769c0f9cb9128729f97eda011a9865f50"
+  },
+  "covered_in_with": {
+    "plan": "022f860622f176a48655211514460b1c20521dbc751bf43b65a2324adfce720b",
+    "sha256": "c0af143c38bc01fea29b933876292b080306e8d2005e3399007458ae32376f2d"
+  },
+  "cut_down_on": {
+    "plan": "f2b07542d9616aeaa39f162a3e0d2bf0ac694df740b88f8313f2e010a0a31bd5",
+    "sha256": "8da629bde29e2c3a7343efcc76ae82dc1c963a312c3f0dbfa3f24a76e3b38093"
+  },
+  "die_from_of": {
+    "plan": "7cafcafd6d0e7cb2d7b42385eb7ac0069e8b33f737891097a69410587f556be5",
+    "sha256": "c331d43d7e86fbab52686c458a9303b168f45156e6bc9d480cea23974a4ae36f"
+  },
+  "in_addition_to": {
+    "plan": "16d09ca847f40831af832e53729808535604ae69cab0d84aadc0dcb6da7a952c",
+    "sha256": "000a15a1f0528311e754ab0f8a4770d91fd43dd9dcb92f816b5240c12f47149a"
+  },
+  "in_comparison_to_with": {
+    "plan": "94c40bf62a5f5b38c2c5b2ef2ea8efd76dc019f374bfaff500eaf91fcb07c8dc",
+    "sha256": "395c1cddfaf4c10f7f9ed51f8cb723a1b12c0a9a8f596d5f68a8e8784156ee03"
+  }
+}
