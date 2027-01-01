@@ -1,0 +1,2825 @@
+{
+  "B1-3": {
+    "folder": "audio3",
+    "clips": {
+      "in_active": {
+        "parts": [
+          {
+            "speak": "active"
+          },
+          {
+            "speak": "inactive"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1df62b6e7955bc6e8e71fd010f29daf595306e44e40c0384e13dea5c8cd42127"
+      },
+      "a_book_by_sb_about": {
+        "parts": [
+          {
+            "speak": "a book about something"
+          },
+          {
+            "speak": "a book by someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "75af0513112be0a37c462f72d114640a5d6597eacf41a0a54cb150016a924dc0"
+      },
+      "in_the_middle_of": {
+        "parts": [
+          {
+            "speak": "in the middle"
+          },
+          {
+            "speak": "in the middle of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "541addf9df29bfc52f4540950878e9f554ab637e827b503fe275100b40c54147"
+      },
+      "in_time_for": {
+        "parts": [
+          {
+            "speak": "in time"
+          },
+          {
+            "speak": "in time for"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "b1ae3859136eb3f0046def953bf16e5e884df173fa375b958ef7907b489235c6"
+      },
+      "on_cd_dvd_video": {
+        "parts": [
+          {
+            "speak": "on CD"
+          },
+          {
+            "speak": "on DVD"
+          },
+          {
+            "speak": "on video"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "356b1b073c2c69a37d45e7a72bd06c5aefcfcc62de29c94af3a7978a6701f136"
+      }
+    }
+  },
+  "B1-6": {
+    "folder": "audio6",
+    "clips": {
+      "an_opinion_about_of": {
+        "parts": [
+          {
+            "speak": "an opinion about something"
+          },
+          {
+            "speak": "an opinion of something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "2a78a8080d6ce3aaba46646c24260bd36fb910faae5d1a8b66d9f3fde348f4ee"
+      },
+      "cheat_at_in": {
+        "parts": [
+          {
+            "speak": "cheat at something"
+          },
+          {
+            "speak": "cheat in something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "243988036ac7b8cf8ae1e5527b07318ba96433ec6c8b821575cc2bbce3d28c6a"
+      },
+      "confuse_sth_with": {
+        "parts": [
+          {
+            "speak": "confuse something with"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "7f793adb4d7e40a2c71e6500141b8011c59b0611bf5d4301364e44e0a98f12be"
+      },
+      "help_sb_with": {
+        "parts": [
+          {
+            "speak": "help someone with something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "c943698d2857f46d687915ed102df96af720855587aedc0655ae98c1edacddc6"
+      },
+      "in_favour_of": {
+        "parts": [
+          {
+            "speak": "in favour"
+          },
+          {
+            "speak": "in favour of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "cc75b16a9911fcc999a5ac90344df1ca8d3c131840c5d8664695979aa7c4bc1f"
+      },
+      "subject": {
+        "parts": [
+          {
+            "speak": "a school subject.",
+            "keep": "subject"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "dc3515012758bed1ba418475aae5aeed83c09d4503c8357a398f45ec6348395e"
+      },
+      "read_out": {
+        "parts": [
+          {
+            "speak": "please read out the names.",
+            "keep": "read out"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "cbaac18f788f4013b1e13b75f55579d55ccf073417b107ed1def638e33d21335"
+      }
+    }
+  },
+  "B1-9": {
+    "folder": "audio9",
+    "clips": {
+      "arrive_at_in": {
+        "parts": [
+          {
+            "speak": "arrive at"
+          },
+          {
+            "speak": "arrive in"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "be30d1c2222be66b0ce5812c13761c783af1c430094e435154f52b7f0b8c84b2"
+      },
+      "ask_sb_about": {
+        "parts": [
+          {
+            "speak": "ask someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "a34737058a7f7de439815173cf5beb60a1e0b797f1f59bd93aad4cbd5e4f69d4"
+      },
+      "by_air_sea_bus_car_etc": {
+        "parts": [
+          {
+            "speak": "by air"
+          },
+          {
+            "speak": "by sea"
+          },
+          {
+            "speak": "by bus"
+          },
+          {
+            "speak": "by car"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "a67f0ed7c0699045cb677ae2f9dd37e3b9721e0d1feb2769669dde0ab7127b01"
+      },
+      "get_in_to": {
+        "parts": [
+          {
+            "speak": "get in"
+          },
+          {
+            "speak": "get into"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "404d381a6cab64c2e2f0847caee1684e76333c8b87c55ded424bd58b36ae553f"
+      },
+      "get_on_to": {
+        "parts": [
+          {
+            "speak": "get on"
+          },
+          {
+            "speak": "get onto"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f20f75626e4bd4e5f3d4d973a9e0f1a49ef19e5a4ba3a10ec87f72dace9b20ff"
+      },
+      "get_out_of": {
+        "parts": [
+          {
+            "speak": "get out"
+          },
+          {
+            "speak": "get out of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1317358600fbd956027136b88db1267e5e6c5ca2b510de8ae29187ef48e7ed23"
+      },
+      "go_back_to": {
+        "parts": [
+          {
+            "speak": "go back"
+          },
+          {
+            "speak": "go back to"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "cd0d4b29778793e442f41c2d0a27c098a080743ea806869d80bcb6e2992b2659"
+      },
+      "provide_sb_with": {
+        "parts": [
+          {
+            "speak": "provide someone with"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "5095afa5dfa7aef697bb6b65048cc9f3bad4632228e4f635877b80673b7ce410"
+      }
+    }
+  },
+  "B1-12": {
+    "folder": "audio12",
+    "clips": {
+      "admire_sb_for": {
+        "parts": [
+          {
+            "speak": "admire someone for"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "8b6feda7a22532c6812bd7b7271edde811d62dfc6c0cf62d70e26d510bfddd34"
+      },
+      "an_argument_with_sb_about": {
+        "parts": [
+          {
+            "speak": "an argument about something"
+          },
+          {
+            "speak": "an argument with someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "cebd30491281750ebf4d2b686ad3f641c6be9c4a8133b296a9868ba72918528a"
+      },
+      "apologise_to_sb_for": {
+        "parts": [
+          {
+            "speak": "apologise for something"
+          },
+          {
+            "speak": "apologise to someone for something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "2868a975c6c5ce7aa046d8a4a09230e05b42d0ebc85a51ed04038c97b3738bb7"
+      },
+      "argue_with_sb_about": {
+        "parts": [
+          {
+            "speak": "argue about something"
+          },
+          {
+            "speak": "argue with someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "d9c9f2c97291dfce64e28231859cee6912de6a23ff1cc120e5812c0ce181473c"
+      },
+      "chat_to_sb_about": {
+        "parts": [
+          {
+            "speak": "chat about something"
+          },
+          {
+            "speak": "chat to someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "58161450af687ffbedfc0cada7011871b41bcc716f7cbcd0f4e83e3d522e955c"
+      },
+      "fall_out_with": {
+        "parts": [
+          {
+            "speak": "fall out"
+          },
+          {
+            "speak": "fall out with someone"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "2c6b0b9f9ccc0199e215fba43416e22424d3cffed5dd34c0b4759777fe0b175b"
+      },
+      "get_on_with": {
+        "parts": [
+          {
+            "speak": "get on"
+          },
+          {
+            "speak": "get on with someone"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f20f75626e4bd4e5f3d4d973a9e0f1a49ef19e5a4ba3a10ec87f72dace9b20ff"
+      },
+      "in_common_with": {
+        "parts": [
+          {
+            "speak": "in common"
+          },
+          {
+            "speak": "in common with"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1025e9bd75e94eb520919563211a1d239893731d398846d66a4c3c7e2666ac92"
+      },
+      "in_contact_with": {
+        "parts": [
+          {
+            "speak": "in contact"
+          },
+          {
+            "speak": "in contact with"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "d179b31059680df05fe73b44ee446347c83c9d2324cfe03cfe9a167fffbb7587"
+      },
+      "in_love_with": {
+        "parts": [
+          {
+            "speak": "in love"
+          },
+          {
+            "speak": "in love with"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "bc6f1c11ab1be183a1fbc7b7745b4ec6c95a775c01db31866c95db7ff6639903"
+      },
+      "close": {
+        "parts": [
+          {
+            "speak": "very close.",
+            "keep": "close"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1349bafea1a8d356a34e2cc6edb5f0d45347391442b7e65f4c6ff08c38bceb5f"
+      }
+    }
+  },
+  "B1-15": {
+    "folder": "audio15",
+    "clips": {
+      "in_expensive": {
+        "parts": [
+          {
+            "speak": "expensive"
+          },
+          {
+            "speak": "inexpensive"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "cedf6db70d20c1bb90e1f422754ea5685f4ab9db8f445e3456b382d58f52a446"
+      },
+      "an_advert_isement_for": {
+        "parts": [
+          {
+            "speak": "an advert for something"
+          },
+          {
+            "speak": "an advertisement for something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "0ceff4a6f5476f0aca4f837afbaa99273cfd226735015d38fd49539ad40239b3"
+      },
+      "borrow_sth_from": {
+        "parts": [
+          {
+            "speak": "borrow something from"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "db953a482bc7b569df1a7ae1d37591b0ea28f34a71da167106adb792cfd5a7df"
+      },
+      "buy_sth_from": {
+        "parts": [
+          {
+            "speak": "buy something from"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "26080fb3af584a429dca0fd632393f5d9206e834b89c6f75cd02b2b909eac97f"
+      },
+      "by_credit_card_cheque": {
+        "parts": [
+          {
+            "speak": "by credit card"
+          },
+          {
+            "speak": "by cheque"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "4503b9171c995714eaaef8200c14c884536d5243cff84be6ec4a172dc0be04e8"
+      },
+      "come_back_from": {
+        "parts": [
+          {
+            "speak": "come back"
+          },
+          {
+            "speak": "come back from"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "0d67d8b165a4b48253023438f56fba767f3662694956d37f015b8c7f29eb4fd2"
+      },
+      "compare_sth_to_with": {
+        "parts": [
+          {
+            "speak": "compare something to something"
+          },
+          {
+            "speak": "compare something with something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "8dc216d4637611dc70db8598c3151b3e1df38e6e9b9009fa89fd80dd96ecbd39"
+      },
+      "in_good_bad_condition": {
+        "parts": [
+          {
+            "speak": "in good condition"
+          },
+          {
+            "speak": "in bad condition"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "3b79b42450e12540ac8637029e74871957ac3c22cf12a5fac16f144f9bacb569"
+      },
+      "lend_sth_to": {
+        "parts": [
+          {
+            "speak": "lend something to"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "34a3779e695c24a7f9d06a3aa0ea4902e2096d4945d0ab0c37ee3f9304c0fc7a"
+      },
+      "save_up_for": {
+        "parts": [
+          {
+            "speak": "save up"
+          },
+          {
+            "speak": "save up for"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "eb2491eb2739d13decc324f03746bbc9ad70f98d597f8eb9b194e9b5851bb6a5"
+      },
+      "spend_sth_on": {
+        "parts": [
+          {
+            "speak": "spend something on"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "bc1e532648cb59740f2c56c47c89beabee574a00fe17cbad5b791bdd55d3a740"
+      },
+      "wrong_about_with": {
+        "parts": [
+          {
+            "speak": "wrong about something"
+          },
+          {
+            "speak": "wrong with something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "24d99d25b821f36ad5c06e9d8ca01dfa82a037528afddd1e9044905ca4420cbf"
+      },
+      "use": {
+        "parts": [
+          {
+            "speak": "to use.",
+            "keep": "use"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "2a1b29e1f22908d11577198505da4fb8f129a83888c52f9deabd5195482e978c"
+      },
+      "export": {
+        "parts": [
+          {
+            "speak": "to export.",
+            "keep": "export"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "53c2dedfe0d3c9e3d5fdf6bab57a2ce2d401c562ce116a12ecc95cacd8a6517b"
+      },
+      "import": {
+        "parts": [
+          {
+            "speak": "to import.",
+            "keep": "import"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "89c7df0d03fa81148ece660297256963eee5f436dc4a421942dbb092be58c8d4"
+      }
+    }
+  },
+  "B1-18": {
+    "folder": "audio18",
+    "clips": {
+      "begin_sth_with": {
+        "parts": [
+          {
+            "speak": "begin something with"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "08ba85ea662d905e4a38a88a24073addb535def733f3ce030f6443c985ecd3ad"
+      },
+      "connect_sth_to_with": {
+        "parts": [
+          {
+            "speak": "connect something to something"
+          },
+          {
+            "speak": "connect something with something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "dd213fb74efe2c30813a91a57d7f2eb982d4fd493972b5e64437c7438aa50af7"
+      },
+      "different_from_to": {
+        "parts": [
+          {
+            "speak": "different from something"
+          },
+          {
+            "speak": "different to something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "84142e91507075651bad635946259803f8cefd131bf41625193b6f529c5d7939"
+      },
+      "disconnect_sth_from": {
+        "parts": [
+          {
+            "speak": "disconnect something from"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f8d9aec02b527846f871d19d835919ee74e404c5a65b794724d7f209ef15a669"
+      },
+      "exam_ination": {
+        "parts": [
+          {
+            "speak": "exam"
+          },
+          {
+            "speak": "examination"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "6d428056570f8ce90abd2b1c5e21432724b20785ac9af393278677754c6eaba0"
+      },
+      "fill_sth_with": {
+        "parts": [
+          {
+            "speak": "fill something with"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "4a0128dcc7844831178c07beb26473fb5a2f8a80095a74e853a44ffd715946b7"
+      },
+      "decrease": {
+        "parts": [
+          {
+            "speak": "a decrease.",
+            "keep": "decrease"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "b628bc5025950c131bd5c6988ec9feab4aa9da43fbf0b86b969ad409714f32d9"
+      },
+      "decrease_verb": {
+        "parts": [
+          {
+            "speak": "to decrease.",
+            "keep": "decrease"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": null
+      },
+      "estimate": {
+        "parts": [
+          {
+            "speak": "to estimate.",
+            "keep": "estimate"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "77094ad70fda5dfbdb895032a78e0725d30f58ca42d168c2fc4b7a65fe876140"
+      },
+      "research": {
+        "parts": [
+          {
+            "speak": "some research.",
+            "keep": "research"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "8f4d50d84b091aec1b77f6f8310b3cd9ca170a4c4085a4cf2c0fe248e324b394"
+      },
+      "experiment": {
+        "parts": [
+          {
+            "speak": "an experiment.",
+            "keep": "experiment"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "d96433a485551a25c91314376fd08cb1fa348c4d757f405be4fdb70c97b6f48c"
+      },
+      "experiment_verb": {
+        "parts": [
+          {
+            "speak": "to experiment.",
+            "keep": "experiment"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": null
+      }
+    }
+  },
+  "B1-21": {
+    "folder": "audio21",
+    "clips": {
+      "un_predictable": {
+        "parts": [
+          {
+            "speak": "predictable"
+          },
+          {
+            "speak": "unpredictable"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "ba8fc70e62859200deca1ac82327dec5e57eb4149817d63b9beed98debefcfd4"
+      },
+      "a_letter_from_sb_about": {
+        "parts": [
+          {
+            "speak": "a letter about something"
+          },
+          {
+            "speak": "a letter from someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "af2ee4b6b9148e5f46a042cbc150c5a79124392fb1084e009e9044ee6c741e19"
+      },
+      "by_e_mail_phone_letter": {
+        "parts": [
+          {
+            "speak": "by email"
+          },
+          {
+            "speak": "by phone"
+          },
+          {
+            "speak": "by letter"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "8e99d17716de1273fe74d84f90e325267eebfb3262adbd58bcceed542d941297"
+      },
+      "log_on_to": {
+        "parts": [
+          {
+            "speak": "log on"
+          },
+          {
+            "speak": "log onto"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f96cc065a94b567aca732d8adea2b680e388fc11c5d3660db8a548c56a5c4df6"
+      },
+      "receive_sth_from": {
+        "parts": [
+          {
+            "speak": "receive something from"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "2a8cf652fc2507301c01c16efb443de9196d6602aa0c15afcb06a54f5495fe76"
+      },
+      "send_sth_to_sb": {
+        "parts": [
+          {
+            "speak": "send something to someone"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "236a50b4c53713c122d6b65a074e6ddac018a588fa1f2b5f5bbf5dc321633b9a"
+      },
+      "talk_to_sb_about": {
+        "parts": [
+          {
+            "speak": "talk about something"
+          },
+          {
+            "speak": "talk to someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "255418057e041d3408775fb3a94b6bf5e3f1637e1ff79017337824a7412d66dc"
+      },
+      "tell_sb_about": {
+        "parts": [
+          {
+            "speak": "tell someone about"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "84e24e9c0dfdf75cbd47f1562a14cc44711f28b93ddb2ef148789fe4699a2b81"
+      },
+      "translate_from_sth_into": {
+        "parts": [
+          {
+            "speak": "translate into another language"
+          },
+          {
+            "speak": "translate from one language into another"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "537a1f48964dae0bb17308265cefb7814e22a76e9c3a791cf46942ca80316450"
+      },
+      "write_to_sb_about": {
+        "parts": [
+          {
+            "speak": "write about something"
+          },
+          {
+            "speak": "write to someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "9ad05c2fc8bd36a0f18a6b7d16664d3166aa9671e1b5508f7922243b174d39a9"
+      }
+    }
+  },
+  "B1-24": {
+    "folder": "audio24",
+    "clips": {
+      "inter_national": {
+        "parts": [
+          {
+            "speak": "national"
+          },
+          {
+            "speak": "international"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "3637547bda6e017e7693e2e86e97ffdd44a516ee3c4ddbd2b7a68b60256e72ce"
+      },
+      "un_believable": {
+        "parts": [
+          {
+            "speak": "believable"
+          },
+          {
+            "speak": "unbelievable"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "aba4d5caa4de49d4a1abadf01bd53a5584572306856ee0ce0a034687a0aa16ee"
+      },
+      "accuse_sb_of": {
+        "parts": [
+          {
+            "speak": "accuse someone of"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "17a8d3a65d941790bea96df89670395a7135f0e969746f0961f3c3466e31ff84"
+      },
+      "angry_with_sb_about": {
+        "parts": [
+          {
+            "speak": "angry about something"
+          },
+          {
+            "speak": "angry with someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "2a41dcfebdfc87586e8e2f08aff5d2c4d92b361bbcfb5d0db4ccae81f947e58c"
+      },
+      "blame_sb_for": {
+        "parts": [
+          {
+            "speak": "blame someone for"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "79ef533db38c015641e05081e3aa28c2ec7c7e30fc9e70fda360a3b8a70aedb0"
+      },
+      "blame_sth_on": {
+        "parts": [
+          {
+            "speak": "blame something on"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "3beb03eda6bf16e15e333e859c49ba2c2da92880a8d1d3edc572e353ecef641a"
+      },
+      "break_in_to": {
+        "parts": [
+          {
+            "speak": "break in"
+          },
+          {
+            "speak": "break into"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "d9a583d7e50061f42141610b192c0de550b32afd34a92c2c20184e85321da3b1"
+      },
+      "catch_up_with": {
+        "parts": [
+          {
+            "speak": "catch up"
+          },
+          {
+            "speak": "catch up with"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "518a019f551337b93e93c38175b20c617c36daedc618f3d8fc4d7c61c7d012cb"
+      },
+      "criticise_sb_for": {
+        "parts": [
+          {
+            "speak": "criticise someone for"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "89bd96a330dfc08dee677a498b0c5694b4efa49b4212b50d9616d67dacb362a2"
+      },
+      "forgive_sb_for": {
+        "parts": [
+          {
+            "speak": "forgive someone for"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "209fee31d0debfd3f16e941deb2f57b9afade991c5f21c40d0fde5e28859aefb"
+      },
+      "in_touch_with": {
+        "parts": [
+          {
+            "speak": "in touch"
+          },
+          {
+            "speak": "in touch with"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "80d32c7e5eedbb435891e5e69be798f802447cab2f3a632f6bc82c2f05b3a4de"
+      },
+      "in_your_teens_twenties_etc": {
+        "parts": [
+          {
+            "speak": "in your teens"
+          },
+          {
+            "speak": "in your twenties"
+          },
+          {
+            "speak": "in your thirties"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "5c1bfde5e7a896c23144828108371640f8661ad2a192d59823f4a062b94c925e"
+      },
+      "invite_sb_to": {
+        "parts": [
+          {
+            "speak": "invite someone to"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "ee3c720f89e278e0313f77ca68edaa6c5edb73bca039b976bac17d34c54e116b"
+      },
+      "peaceful_ly": {
+        "parts": [
+          {
+            "speak": "peaceful"
+          },
+          {
+            "speak": "peacefully"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "bc59580456839e0f378c8ec50ee5641ceb907e0c4177a11b6c4f5055a4573676"
+      },
+      "punish_sb_for": {
+        "parts": [
+          {
+            "speak": "punish someone for"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "cf6dd30642847ced78ca69ec3717e1b8584aa3336862c689d5f06460fd9234c2"
+      },
+      "share_sth_with": {
+        "parts": [
+          {
+            "speak": "share something with"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "4aa86b5ffa6cc2f68176d0afbde4e9a632baa08c89f6c47bb3f96f1c36bae250"
+      },
+      "live": {
+        "parts": [
+          {
+            "speak": "we live.",
+            "keep": "live"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "47b22bda161c9f6e2974c80d21e353894909da045683f4e526a56dce7418b489"
+      },
+      "protest": {
+        "parts": [
+          {
+            "speak": "a protest.",
+            "keep": "protest"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "3a4f07b2223eed35d735343d216cebdb033552e42b3e53b89b8f50f53733aa59"
+      },
+      "protest_verb": {
+        "parts": [
+          {
+            "speak": "to protest.",
+            "keep": "protest"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": null
+      }
+    }
+  },
+  "B1-27": {
+    "folder": "audio27",
+    "clips": {
+      "un_employment": {
+        "parts": [
+          {
+            "speak": "employment"
+          },
+          {
+            "speak": "unemployment"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "7cdd8ff9558ec490bcb6554aa5acd36713e675d5d48494dd0f1613682f5009e7"
+      },
+      "un_official": {
+        "parts": [
+          {
+            "speak": "official"
+          },
+          {
+            "speak": "unofficial"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "11db4223621be9062eb6e18f2e568e716628e82322b14d107271e36af0473921"
+      },
+      "un_successful": {
+        "parts": [
+          {
+            "speak": "successful"
+          },
+          {
+            "speak": "unsuccessful"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "5568aad358f02d18f4eb61181910842f412fe4177a0e5a9da86a371a0fc6bf72"
+      },
+      "in_charge_of": {
+        "parts": [
+          {
+            "speak": "in charge"
+          },
+          {
+            "speak": "in charge of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "dc3f2f7dbf937298d1ac63e642f620e7039d088fe8c0832076737adc6b682714"
+      },
+      "inform_sb_about": {
+        "parts": [
+          {
+            "speak": "inform someone about"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "4f3cf835927a0c6f1db3383ea75af7b0f86ff11c44ddee68a287ffec612ade2d"
+      },
+      "on_off_duty": {
+        "parts": [
+          {
+            "speak": "on duty"
+          },
+          {
+            "speak": "off duty"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "e4cfdc83156e8865992794c48cf820c6d5464e3fa787f0f9f33ddb4a72c3d3c7"
+      },
+      "contract": {
+        "parts": [
+          {
+            "speak": "a contract.",
+            "keep": "contract"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "48c4f8b9b728f09fcdf41640ff41824f49ff896bf48d6d131fcc7708cd21cdd5"
+      }
+    }
+  },
+  "B1-30": {
+    "folder": "audio30",
+    "clips": {
+      "combine_sth_with": {
+        "parts": [
+          {
+            "speak": "combine something with"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "dc48343f3894c44b7f002486c710f48d1246646a42495184f03846ca4125fa1a"
+      },
+      "complain_to_sb_about": {
+        "parts": [
+          {
+            "speak": "complain about something"
+          },
+          {
+            "speak": "complain to someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "095396564b5a5bb0d8dee99970b361370b132ec11a42be4b8deff592e4b07529"
+      },
+      "covered_in_with": {
+        "parts": [
+          {
+            "speak": "covered in"
+          },
+          {
+            "speak": "covered with"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "2f4663f084177c44567b47206f567aa7711b36e09a40c146b9d4a5b277aac757"
+      },
+      "cut_down_on": {
+        "parts": [
+          {
+            "speak": "cut down"
+          },
+          {
+            "speak": "cut down on"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "c6b1de71946748d01cc4c2d907f797bb9af210a6098fbffeba2bf6bb7df0795d"
+      },
+      "die_from_of": {
+        "parts": [
+          {
+            "speak": "die from"
+          },
+          {
+            "speak": "die of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1eb9efc76d046ba8f0ad88a4580a8396dceec2355333c5407e6294f0bf84d92b"
+      },
+      "in_addition_to": {
+        "parts": [
+          {
+            "speak": "in addition"
+          },
+          {
+            "speak": "in addition to"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "5f880b97d8a989a95aea874b45f6e933135cd20571027ed22e7dc08fb9eb37f8"
+      },
+      "in_comparison_to_with": {
+        "parts": [
+          {
+            "speak": "in comparison to"
+          },
+          {
+            "speak": "in comparison with"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "478b557e695b37165c9bc3e90fe7dae4106092e5f3803cb556cc2f3d1dc87578"
+      }
+    }
+  },
+  "B1-33": {
+    "folder": "audio33",
+    "clips": {
+      "un_breakable": {
+        "parts": [
+          {
+            "speak": "breakable"
+          },
+          {
+            "speak": "unbreakable"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1515d676a0534bf2d8cb1436b150ecac76d8acf083426882d4d0cc929c92051b"
+      },
+      "amazed_at_by": {
+        "parts": [
+          {
+            "speak": "amazed at"
+          },
+          {
+            "speak": "amazed by"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "ea1735be46287fa30f37142133e870d777ff2191776579f3132e7bd67aa49089"
+      },
+      "at_the_back_of": {
+        "parts": [
+          {
+            "speak": "at the back"
+          },
+          {
+            "speak": "at the back of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "131ad25e9e49b3f6c33ca621d72347618ac31b96bf6d730081a0943852ffe90c"
+      },
+      "at_the_end_of": {
+        "parts": [
+          {
+            "speak": "at the end"
+          },
+          {
+            "speak": "at the end of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "c8b87dad612a951b0b43cfe21c805da9f1222ac4c4677dee33cc72e78b240a31"
+      },
+      "change_sth_from_sth_into": {
+        "parts": [
+          {
+            "speak": "change something into something"
+          },
+          {
+            "speak": "change something from one form into another"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "bbdf7b71b54fabde2289ba7f49e436f85b620d3013dc1c28e600ecc90cef730d"
+      },
+      "describe_sth_as": {
+        "parts": [
+          {
+            "speak": "describe something as"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "0e7028afc7388c7067745354fd680566e2b4b52f36781a3663f22090949041a5"
+      },
+      "explain_sth_to": {
+        "parts": [
+          {
+            "speak": "explain something to"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "2ff321e680c7c338e693fe575d362c06bd3042b8abbd20ff41f2877fdbe322bb"
+      },
+      "in_fashion_style": {
+        "parts": [
+          {
+            "speak": "in fashion"
+          },
+          {
+            "speak": "in style"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "8a0d9b592bbad95960821219d08f63c6fccf3cef555e51cf3877e0d5ad39fce8"
+      },
+      "in_front_of": {
+        "parts": [
+          {
+            "speak": "in front"
+          },
+          {
+            "speak": "in front of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "60b9eda49ad531dd0ece982e1bae3a65656ee491b07b61127f03facc937570c1"
+      },
+      "in_the_corner_of": {
+        "parts": [
+          {
+            "speak": "in the corner"
+          },
+          {
+            "speak": "in the corner of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "8398d207cc8d2e5603660d21fe415785ad54e8b9661106face9dc7192ff959ce"
+      },
+      "out_of_fashion_style": {
+        "parts": [
+          {
+            "speak": "out of fashion"
+          },
+          {
+            "speak": "out of style"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "e6753d94203d608300ad6442a552e3b825206d274c6d025aae75d5f5152f3d90"
+      },
+      "remind_sb_of": {
+        "parts": [
+          {
+            "speak": "remind someone of"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f0d4a3f41f1bfb534fd28b584340ac4190e8253691be8b0510fa629e9106188e"
+      },
+      "remove_sth_from": {
+        "parts": [
+          {
+            "speak": "remove something from"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "4512dbc30fd226d1f43a38b19291f8d3bddd08c73b474b7e96d0282040af3736"
+      },
+      "tear": {
+        "parts": [
+          {
+            "speak": "a small tear in the fabric.",
+            "keep": "tear"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "4ac134671fec56497720e1472ea99588b4392e03b43c4412d2fa9fcb4fdd3c6f"
+      },
+      "perfect": {
+        "parts": [
+          {
+            "speak": "almost perfect.",
+            "keep": "perfect"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "7ba2da9910cab54e04fbeca0644e36797cd63f9126c227a67f6e51c7aeaa2a55"
+      }
+    }
+  },
+  "B1-36": {
+    "folder": "audio36",
+    "clips": {
+      "at_the_top_bottom_of": {
+        "parts": [
+          {
+            "speak": "at the top"
+          },
+          {
+            "speak": "at the top of"
+          },
+          {
+            "speak": "at the bottom"
+          },
+          {
+            "speak": "at the bottom of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "9664fa9927091c78e7b11ab5bf841fd824fab331a0113ad63ec607c430551b55"
+      },
+      "on_top_of": {
+        "parts": [
+          {
+            "speak": "on top"
+          },
+          {
+            "speak": "on top of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "df3297e455d4ccdbb23cbda417821bed7a8da1b3a94ad2a3c729472b74b8cdae"
+      },
+      "prevent_sb_from": {
+        "parts": [
+          {
+            "speak": "prevent someone from"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "e6ad44f8b708fe288f4e77d43dfa27daa0053c1f953cc3bbb3c94211d23a6ee5"
+      },
+      "save_sth_from": {
+        "parts": [
+          {
+            "speak": "save something from"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "8c907f8f97f5a48b69f93b082be56d0fe4317d57694c8b8e0a74f55b37564bca"
+      }
+    }
+  },
+  "B1-39": {
+    "folder": "audio39",
+    "clips": {
+      "un_happiness": {
+        "parts": [
+          {
+            "speak": "happiness"
+          },
+          {
+            "speak": "unhappiness"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "aa790a6237bd1a9b0239216c445826279e4c56fc19552b66d445c2c5dcd152c7"
+      },
+      "congratulate_sb_on": {
+        "parts": [
+          {
+            "speak": "congratulate someone on"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "b187166e5016c1d1c2222bd21e3a457bd187bc963c480cbc0e8ef647f4f25ec8"
+      },
+      "feeling_s": {
+        "parts": [
+          {
+            "speak": "feeling"
+          },
+          {
+            "speak": "feelings"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "7ed32293b163d3c8614d54db6638f586eec11471f1559680179825f9de1905b1"
+      },
+      "happy_about_with": {
+        "parts": [
+          {
+            "speak": "happy about"
+          },
+          {
+            "speak": "happy with"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "60fdf08ceadb9f51a2ae03ae51f2f1591fe251799d9eb15b412e6ecb8a50394e"
+      },
+      "run_away_from": {
+        "parts": [
+          {
+            "speak": "run away"
+          },
+          {
+            "speak": "run away from"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "e4fe739b1c728c26c89fa2fc7f5bd69e4c692dc60cddf09a5cc0dcd4d4432b0c"
+      },
+      "sorry_about_for": {
+        "parts": [
+          {
+            "speak": "sorry about"
+          },
+          {
+            "speak": "sorry for"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "3b624c63684f6a591d5e0e235a73d39cf3d911498439025e48ccf6eaf560a906"
+      },
+      "surprised_at_by": {
+        "parts": [
+          {
+            "speak": "surprised at"
+          },
+          {
+            "speak": "surprised by"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "073e9a3d6146135f3e35d26a86a73b6af81c061f8054a0df36d612e0cf129783"
+      }
+    }
+  },
+  "B1-42": {
+    "folder": "audio42",
+    "clips": {
+      "un_helpful": {
+        "parts": [
+          {
+            "speak": "helpful"
+          },
+          {
+            "speak": "unhelpful"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "013807b99f27ca71ef98572ee39ef7555ea570d8a6fe0b1467247293cf639414"
+      },
+      "un_luckily": {
+        "parts": [
+          {
+            "speak": "luckily"
+          },
+          {
+            "speak": "unluckily"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "b88fff4cfd3fe9f2cfc9a96f0a3433c989a6a20c124300110b93503f04ae2e26"
+      },
+      "un_lucky": {
+        "parts": [
+          {
+            "speak": "lucky"
+          },
+          {
+            "speak": "unlucky"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "35907873be4963d818eebe4c826cecbff70d6a8f3b2d143fd79591c22ce29cec"
+      },
+      "agree_with_sb_about": {
+        "parts": [
+          {
+            "speak": "agree about something"
+          },
+          {
+            "speak": "agree with someone about something"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "024dfef0b7e6ee73b8a1f10a72c4af7591eaba98ceba633bff52206133e27ffa"
+      },
+      "by_accident_mistake": {
+        "parts": [
+          {
+            "speak": "by accident"
+          },
+          {
+            "speak": "by mistake"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "9b7afeb2b961cf26fbd5cbce0c447f6947264d26ab888124f4bc4526c87186e5"
+      },
+      "hide_sth_from_sb": {
+        "parts": [
+          {
+            "speak": "hide something from someone"
+          }
+        ],
+        "reason": "expand shorthand",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "c729d85db059498bdd76362f310df68d0a33039015c034d34a33b2b4b278cb51"
+      },
+      "in_danger_of": {
+        "parts": [
+          {
+            "speak": "in danger"
+          },
+          {
+            "speak": "in danger of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "c08d302c54b28bcff24c5a5dff1dfb31634f325fe0893489996ae5ba956e53ed"
+      },
+      "run_out_of": {
+        "parts": [
+          {
+            "speak": "run out"
+          },
+          {
+            "speak": "run out of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "e7c9772df693eb69a85aad09cd8f9ae7897c73b428eae9e03f9da14150357106"
+      },
+      "sure_about_of": {
+        "parts": [
+          {
+            "speak": "sure about"
+          },
+          {
+            "speak": "sure of"
+          }
+        ],
+        "reason": "variants and full pattern",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "6177abebc12955a106cc6d1bd549096ed307e4f814d9964ea481de0b85d6f7d3"
+      },
+      "refuse": {
+        "parts": [
+          {
+            "speak": "to refuse.",
+            "keep": "refuse"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f194a7d1a9184bc0e9bdcc20a102ee3e65ff653d313be62559be01552c14b88e"
+      }
+    }
+  },
+  "B2-2": {
+    "folder": "audio-b2-2",
+    "clips": {
+      "live": {
+        "parts": [
+          {
+            "speak": "we live.",
+            "keep": "live"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "25f30a76a88057344be1855cd4ff575e45e1d85260b44dde5f79ac9a212b7c70"
+      },
+      "lead": {
+        "parts": [
+          {
+            "speak": "to lead.",
+            "keep": "lead"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "d59ecdb2f85fb4b85744bed1bd61d0f4e89d6515cca7020e95d0bced5a0cbb40"
+      },
+      "entrance": {
+        "parts": [
+          {
+            "speak": "the entrance.",
+            "keep": "entrance"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1b9d0701503cc49d68d3f45119f8066e946d758ffa375e2d99a7dcb2197a25fc"
+      },
+      "live_in_at_a_place": {
+        "parts": [
+          {
+            "speak": "we live in a place.",
+            "keep": "live in a place"
+          },
+          {
+            "speak": "we live at a place.",
+            "keep": "live at a place"
+          }
+        ],
+        "reason": "live as a verb",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1db5d855787cde0a116ae912918e42f75d44230e147e4e969e36ecd13b11fba1"
+      },
+      "live_on_sth": {
+        "parts": [
+          {
+            "speak": "we live on something.",
+            "keep": "live on something"
+          }
+        ],
+        "reason": "live as a verb",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "615aa6fe0b956049d49256bec119a299251edc5c9ac105a144bb4543f3cbedd6"
+      },
+      "live_for_sth": {
+        "parts": [
+          {
+            "speak": "we live for something.",
+            "keep": "live for something"
+          }
+        ],
+        "reason": "live as a verb",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "3a991945aa98728b76aee4cc10ab758655470001ae4b319f01f12eed63826b3e"
+      },
+      "live_here_there": {
+        "parts": [
+          {
+            "speak": "we live here.",
+            "keep": "live here"
+          },
+          {
+            "speak": "we live there.",
+            "keep": "live there"
+          }
+        ],
+        "reason": "live as a verb",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "d4e0e7bab56da4962d7b5344d23a0cfbf82da722b0b43d38bd89c11d24419e57"
+      }
+    }
+  },
+  "B2-4": {
+    "folder": "audioB2U4",
+    "clips": {
+      "associate": {
+        "parts": [
+          {
+            "speak": "to associate.",
+            "keep": "associate"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "5e4af699ab32b0d2618443b0c941b49e022afaeede11acdaf9b763b620f5a7d5"
+      },
+      "disassociate": {
+        "parts": [
+          {
+            "speak": "to disassociate.",
+            "keep": "disassociate"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "60058e711910809a9ce373121798221edb28fe4f675e9f7d74ccc3fdf3855ac7"
+      },
+      "high_about_time": {
+        "parts": [
+          {
+            "speak": "it's high time"
+          },
+          {
+            "speak": "it's about time"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "05e04cdf3cd222b6d77db0a538b8432e327cae12613b278cc0e75fdb8479a1ac"
+      },
+      "spend_time_on": {
+        "parts": [
+          {
+            "speak": "spend time on something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "cef2e06b7c788ca6b07ae81531182a5a0a329509f5bbc435f8cf3069155b7e5d"
+      },
+      "free_spare_leisure_time": {
+        "parts": [
+          {
+            "speak": "free time"
+          },
+          {
+            "speak": "spare time"
+          },
+          {
+            "speak": "leisure time"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "dc41df4ee818ba54e96eab5f7e282e0cb017cb9a2db7cc7a0517636c6e89a614"
+      },
+      "some_little_etc_chance_of_your_doing": {
+        "parts": [
+          {
+            "speak": "some chance of your doing something"
+          },
+          {
+            "speak": "little chance of your doing something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "782e92afc4ba6d54c5804b11ee9999373f069f1e29539c3c06c559642fcacb54"
+      },
+      "compete_for_in_sth": {
+        "parts": [
+          {
+            "speak": "compete for something"
+          },
+          {
+            "speak": "compete in something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f791322346fcaa963f917e5129138da7ce8ccceb97e1ebee9147c15774601ef1"
+      }
+    }
+  },
+  "B2-6": {
+    "folder": "audioB2U6",
+    "clips": {
+      "estimate": {
+        "parts": [
+          {
+            "speak": "to estimate.",
+            "keep": "estimate"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "3e57ea89de701d349273438313f12bbdaac00eefe90222be94a62422235de90e"
+      },
+      "research": {
+        "parts": [
+          {
+            "speak": "some research.",
+            "keep": "research"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "e0ddcd7b66f717d8f612bb8fa0b9968943210f956888955cab89c67df276b683"
+      },
+      "experiment": {
+        "parts": [
+          {
+            "speak": "an experiment.",
+            "keep": "experiment"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "b8f7d7dd71b94600dea0abe85428d68e61483b48928619f5a92b391620fcbd51"
+      },
+      "progress": {
+        "parts": [
+          {
+            "speak": "some progress.",
+            "keep": "progress"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "4e98b568a46cfd8e1520691204bc634bc76cf26d5a6107998edb1d7c3bdb3466"
+      },
+      "do_perform_carry_out_an_experiment_on_sth": {
+        "parts": [
+          {
+            "speak": "do an experiment"
+          },
+          {
+            "speak": "perform an experiment"
+          },
+          {
+            "speak": "carry out an experiment on something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "57c54f03b1bc672425ca26ad2c27a92d072bbe4d1b6a20c8025da46664be8a62"
+      },
+      "make_receive_get_a_phone_call": {
+        "parts": [
+          {
+            "speak": "make a phone call"
+          },
+          {
+            "speak": "receive a phone call"
+          },
+          {
+            "speak": "get a phone call"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "db3df2b361cd432fb897dd66c88445d2fdba11cef3b414096d79102e70e1a106"
+      },
+      "carry_out_do_research_on_into_sth": {
+        "parts": [
+          {
+            "speak": "carry out research on something"
+          },
+          {
+            "speak": "do research into something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "875af6b0a0d38869d9d266271cf008903bed0a365e19fa65e842b101c606ca2b"
+      }
+    }
+  },
+  "B2-8": {
+    "folder": "audioB2U8",
+    "clips": {
+      "refuse": {
+        "parts": [
+          {
+            "speak": "to refuse.",
+            "keep": "refuse"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "ce0c0b1fe5856df8523f5c1d6342889b768e9ed4c7f5aaf67820c7cf910e9f45"
+      },
+      "there_s_no_some_little_difference_between": {
+        "parts": [
+          {
+            "speak": "there's no difference between them"
+          },
+          {
+            "speak": "there's some difference between them"
+          },
+          {
+            "speak": "there's little difference between them"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "af67d51559df48cd9f341bde2b02a7c34378b9eac336bcd4d573ee5775ba1ada"
+      },
+      "have_hold_take_a_view": {
+        "parts": [
+          {
+            "speak": "have a view"
+          },
+          {
+            "speak": "hold a view"
+          },
+          {
+            "speak": "take a view"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "d93ed61076bd8bb923ba92f0aecd41e3f8bd579ceaac8c0d56cc83b655023816"
+      }
+    }
+  },
+  "B2-10": {
+    "folder": "audioB2U10",
+    "clips": {
+      "close": {
+        "parts": [
+          {
+            "speak": "very close.",
+            "keep": "close"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1ce5215ed9fcbc5e41892b8df72010d206f63d8ae07b8cfe12674322ba2a916f"
+      },
+      "object_to_sth_doing": {
+        "parts": [
+          {
+            "speak": "to object to doing something.",
+            "keep": "object to doing something"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "714d507eab99611627f0c4257c3eec608c12bfcc0c0844319b4cdb13fef16867"
+      },
+      "make_become_be_stay_friends_with_sb": {
+        "parts": [
+          {
+            "speak": "make friends with someone"
+          },
+          {
+            "speak": "become friends with someone"
+          },
+          {
+            "speak": "be friends with someone"
+          },
+          {
+            "speak": "stay friends with someone"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "640ca8770b969c7435703ba88289e4c4a1c12307d98f19dca84332921faf5bcd"
+      },
+      "agree_with_on_to_sth": {
+        "parts": [
+          {
+            "speak": "agree with something"
+          },
+          {
+            "speak": "agree on something"
+          },
+          {
+            "speak": "agree to something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f88277c4c576e526e06bc238eb24c86d99429e941610ee705b47a3af07d387f1"
+      }
+    }
+  },
+  "B2-12": {
+    "folder": "audioB2U12",
+    "clips": {
+      "suspect": {
+        "parts": [
+          {
+            "speak": "a suspect.",
+            "keep": "suspect"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "a17413e8723a71ba795db5d33cfd81050181d39e7f30d0fe7eedceaa3b020f4f"
+      },
+      "suspect_verb": {
+        "parts": [
+          {
+            "speak": "to suspect.",
+            "keep": "suspect"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": null
+      },
+      "convict": {
+        "parts": [
+          {
+            "speak": "to convict.",
+            "keep": "convict"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "31e29264a29d0fec0d65bcb4a6d69ec46fa2baa50f66183787966bf17fa16bdc"
+      },
+      "addict": {
+        "parts": [
+          {
+            "speak": "an addict.",
+            "keep": "addict"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "e1446f2243ec814f6cbecf8d7b41313f855918320be0ad682fc6c38af9e27d96"
+      },
+      "have_the_no_intention_of_doing": {
+        "parts": [
+          {
+            "speak": "have the intention of doing something"
+          },
+          {
+            "speak": "have no intention of doing something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1a42639294d84b026b39411e1385dbf83581616c469ecf180ae5ee7b8bb38e84"
+      }
+    }
+  },
+  "B2-14": {
+    "folder": "audioB2U14",
+    "clips": {
+      "lead_to_sth_your_doing": {
+        "parts": [
+          {
+            "speak": "can lead to something.",
+            "keep": "lead to something"
+          },
+          {
+            "speak": "can lead to your doing something.",
+            "keep": "lead to your doing something"
+          }
+        ],
+        "reason": "lead as a verb, both variants",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "0dde5a4d6f2b981db4261e56179dd8a66ed9c4cb08156292ac3e4625abc72cfb"
+      },
+      "make_have_break_an_appointment": {
+        "parts": [
+          {
+            "speak": "make an appointment"
+          },
+          {
+            "speak": "have an appointment"
+          },
+          {
+            "speak": "break an appointment"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "934dd0f65c5099318d2b7e448c84d395fa81d2b4c6951366dd78d6ef469fdcd2"
+      },
+      "get_stay_keep_be_fit": {
+        "parts": [
+          {
+            "speak": "get fit"
+          },
+          {
+            "speak": "stay fit"
+          },
+          {
+            "speak": "keep fit"
+          },
+          {
+            "speak": "be fit"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "a464823d63cd689a567523a5bd36e2198ffb36f3b5dac3723e6b07fc7696a5a4"
+      }
+    }
+  },
+  "B2-16": {
+    "folder": "audioB2U16",
+    "clips": {
+      "content": {
+        "parts": [
+          {
+            "speak": "salt content.",
+            "keep": "content"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "618b3da0820ff33605f3472c97f8efd20f2cb83f20a5d89cb229589960591608"
+      },
+      "associate_sth_sb_with_sth_sb": {
+        "parts": [
+          {
+            "speak": "to associate something or someone with something or someone.",
+            "keep": "associate something or someone with something or someone"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "fee6e1e07b85afeecc15dc5620e50a45c61332ba44f053cb14d3a8316e0d0799"
+      },
+      "make_prepare_cook_serve_food": {
+        "parts": [
+          {
+            "speak": "make food"
+          },
+          {
+            "speak": "prepare food"
+          },
+          {
+            "speak": "cook food"
+          },
+          {
+            "speak": "serve food"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "613bbc5f36e3c2a32d9673d2d3c65a06c755c11010662b580dccbe55a5638f71"
+      },
+      "make_cook_have_a_meal": {
+        "parts": [
+          {
+            "speak": "make a meal"
+          },
+          {
+            "speak": "cook a meal"
+          },
+          {
+            "speak": "have a meal"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "bf24af3db30e7fc0a47eb8e29dd466b13b407f80b4979472d5b56606b487dd04"
+      },
+      "lay_set_clear_the_table": {
+        "parts": [
+          {
+            "speak": "lay the table"
+          },
+          {
+            "speak": "set the table"
+          },
+          {
+            "speak": "clear the table"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "7c1ac9850a4a39e42625932eb68a4634689adf78d38d753663caa79579e2fd07"
+      },
+      "careful_with_about_of_sth": {
+        "parts": [
+          {
+            "speak": "careful with something"
+          },
+          {
+            "speak": "careful about something"
+          },
+          {
+            "speak": "careful of something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "97415bb922bf9a4cf542361cb21f1bc938f6d2e01b213cd97e238ee32127fbab"
+      }
+    }
+  },
+  "B2-18": {
+    "folder": "audioB2U18",
+    "clips": {
+      "read": {
+        "parts": [
+          {
+            "speak": "please read the instructions.",
+            "keep": "read"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "7ae9d88c6ccec4f915aea2c3f67d6c315cc8547a564d4e8b95ff018ce9191b79"
+      },
+      "subject": {
+        "parts": [
+          {
+            "speak": "a school subject.",
+            "keep": "subject"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "b29447537c96b5cf6092d08fb352aec5da9376db83ea538aaefcb4caed38fc7c"
+      },
+      "certificate": {
+        "parts": [
+          {
+            "speak": "a certificate.",
+            "keep": "certificate"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "404b31480872a0f0c32380f733ec8e174d3df12282a9fe06986723a864418144"
+      },
+      "settle_for_on_sth": {
+        "parts": [
+          {
+            "speak": "settle for something"
+          },
+          {
+            "speak": "settle on something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "81989f8987a9a6ecfd60676684ca5541ee42e238c50f1caedf181718731644d7"
+      },
+      "see_the_point_in_of_sth_doing": {
+        "parts": [
+          {
+            "speak": "see the point in doing something"
+          },
+          {
+            "speak": "see the point of doing something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f16be4975c967054a93f239f56813936d43346a4aec999986194830b68b6ff43"
+      }
+    }
+  },
+  "B2-20": {
+    "folder": "audioB2U20",
+    "clips": {
+      "wind": {
+        "parts": [
+          {
+            "speak": "a strong wind.",
+            "keep": "wind"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "b204042d429be46f857856d04705f72c470be416e79312e01e760e227730f1a9"
+      },
+      "desert": {
+        "parts": [
+          {
+            "speak": "the desert.",
+            "keep": "desert"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "a90748ad3035a2b0ef2715ef7493b44933e3dda6b56633c04f405db6873dc84a"
+      },
+      "reuse": {
+        "parts": [
+          {
+            "speak": "to reuse.",
+            "keep": "reuse"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "d7c11c2afc5183d1eec7ce622517966e11f4acf740ec3c76731f7a1f3f1a8393"
+      },
+      "tear_down": {
+        "parts": [
+          {
+            "speak": "to tear down the building.",
+            "keep": "tear down"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "33396896bba100b28006f4062ce89ca10d0afb1747fb37b9d7d9d4903df46bf7"
+      },
+      "world_record": {
+        "parts": [
+          {
+            "speak": "a world record.",
+            "keep": "world record"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "77a70c4e9bcac59ad539a63548d7c221563b380ca548293793124f843684627d"
+      },
+      "lose_take_have_control_of_sth": {
+        "parts": [
+          {
+            "speak": "lose control of something"
+          },
+          {
+            "speak": "take control of something"
+          },
+          {
+            "speak": "have control of something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "8f62c04d5dac7a43d9174b2876fe4b97a85ba93247464c7a434eab4c4cc60e57"
+      }
+    }
+  },
+  "B2-22": {
+    "folder": "audioB2U22",
+    "clips": {
+      "refund": {
+        "parts": [
+          {
+            "speak": "a refund.",
+            "keep": "refund"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "a1dacfb4b57002bb87e89856d4bf07c6f1d755e4217fdc239178481ac5790a99"
+      },
+      "refund_verb": {
+        "parts": [
+          {
+            "speak": "to refund.",
+            "keep": "refund"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": null
+      },
+      "discount": {
+        "parts": [
+          {
+            "speak": "a discount.",
+            "keep": "discount"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "6a98e931e4e10fd894512dea823fd511c50ba95d8a88a0504e5b1a002d962e64"
+      },
+      "finance": {
+        "parts": [
+          {
+            "speak": "a course in finance.",
+            "keep": "finance"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "923dc902b7b3644281da39c5715a7916561dafd971a65bb574d8d6a6cb4008f9"
+      },
+      "live_on": {
+        "parts": [
+          {
+            "speak": "we live on one salary.",
+            "keep": "live on"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "d8e0104349a195e486e502e9853ea9bc946c4fa5d82275084970c06d4e1fc464"
+      }
+    }
+  },
+  "B2-24": {
+    "folder": "audioB2U24",
+    "clips": {
+      "converse": {
+        "parts": [
+          {
+            "speak": "to converse.",
+            "keep": "converse"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "f2c2f80310d49622ec2b8ea61694b76d94b394099c234f812d18aa0cbfb77b43"
+      },
+      "go_get_leave_home": {
+        "parts": [
+          {
+            "speak": "go home"
+          },
+          {
+            "speak": "get home"
+          },
+          {
+            "speak": "leave home"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "da130c301d2e30af97448c4c2f85f49024f3dcb8b21ad9d1c8f005888f803687"
+      },
+      "be_act_star_in_a_play": {
+        "parts": [
+          {
+            "speak": "be in a play"
+          },
+          {
+            "speak": "act in a play"
+          },
+          {
+            "speak": "star in a play"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "189334cacd5ca1cd229902225822e1b84cd605b9c6eb82675e8a57ae0283b940"
+      }
+    }
+  },
+  "B2-26": {
+    "folder": "audioB2U26",
+    "clips": {
+      "produce": {
+        "parts": [
+          {
+            "speak": "to produce.",
+            "keep": "produce"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "6c49918f2915a5ba7165e62af396afcb80e917757ebbd5dc8c8694b5cc5ddd18"
+      },
+      "use": {
+        "parts": [
+          {
+            "speak": "to use.",
+            "keep": "use"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "4d50c425f3691420e3656f779e78a29ec236d12ec9bce69b84efcb96a9c3d099"
+      },
+      "tear_up": {
+        "parts": [
+          {
+            "speak": "to tear up the paper.",
+            "keep": "tear up"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "1f8f0ea6dacaec2c85c8c6948afe97279bd63f3492ee2e38381de68c21bc4dd8"
+      },
+      "put_on_try_on_wear_take_off_clothes": {
+        "parts": [
+          {
+            "speak": "put on clothes"
+          },
+          {
+            "speak": "try on clothes"
+          },
+          {
+            "speak": "wear clothes"
+          },
+          {
+            "speak": "take off clothes"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "5fd50dddc7c09ed4c15016c93739640f4e519bf465d99785c318044fffafeea0"
+      }
+    }
+  },
+  "B2-28": {
+    "folder": "audioB2U28",
+    "clips": {
+      "close_down": {
+        "parts": [
+          {
+            "speak": "to close down the shop.",
+            "keep": "close down"
+          }
+        ],
+        "reason": "pronunciation in context",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "44e3d3efc89c7acbf2990e28cee1e1fad7ee325179628494c8c273529c834264"
+      },
+      "work_as_at_in_sth": {
+        "parts": [
+          {
+            "speak": "work as a teacher"
+          },
+          {
+            "speak": "work at a school"
+          },
+          {
+            "speak": "work in education"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "0d7e638aca38ea3e87047af91dcba261f24d65e8776c4e9877959bca6955b6e9"
+      },
+      "come_to_reach_make_a_decision_about_sth": {
+        "parts": [
+          {
+            "speak": "come to a decision"
+          },
+          {
+            "speak": "reach a decision"
+          },
+          {
+            "speak": "make a decision about something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "390f9f3825e1154d876814aacf886e560afbae2a5707cbfeeb1ca7536ff57b23"
+      },
+      "have_take_get_a_day_off": {
+        "parts": [
+          {
+            "speak": "have a day off"
+          },
+          {
+            "speak": "take a day off"
+          },
+          {
+            "speak": "get a day off"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "2136ab8c64c602086d98a13492d6cc343b5ae2bd765f283d6e50bc2de8c46e28"
+      },
+      "have_go_to_attend_an_interview": {
+        "parts": [
+          {
+            "speak": "have an interview"
+          },
+          {
+            "speak": "go to an interview"
+          },
+          {
+            "speak": "attend an interview"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "faa0015cd7452b9eb20954c62932f2fd24a25b6b3fa0007ff6b1378ab6768c12"
+      },
+      "earn_get_pay_interest": {
+        "parts": [
+          {
+            "speak": "earn interest"
+          },
+          {
+            "speak": "get interest"
+          },
+          {
+            "speak": "pay interest"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "c53b0ef2315150d1d08411e5b7eebc170adadde5cbc2e55f0ab9a9ecdab782f7"
+      },
+      "have_gain_get_experience_in_of_sth_doing": {
+        "parts": [
+          {
+            "speak": "have experience of doing something"
+          },
+          {
+            "speak": "gain experience in doing something"
+          },
+          {
+            "speak": "get experience in something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "e4a0667c295a91223fcb98cd23c65f7eaee2691469d69f91176e143223e9c932"
+      },
+      "have_take_express_an_interest_in_sth_doing": {
+        "parts": [
+          {
+            "speak": "have an interest in something"
+          },
+          {
+            "speak": "take an interest in something"
+          },
+          {
+            "speak": "express an interest in something"
+          }
+        ],
+        "reason": "complete collocation",
+        "voice": "en-GB-SoniaNeural",
+        "old_sha256": "21bc1e29acb0dceae32bc71d0c97cd7cf17698efe9d704299e1d50a6db9c7621"
+      }
+    }
+  },
+  "UKUS-18": {
+    "folder": "audioB2U18",
+    "clips": {
+      "ukus_us_recess": {
+        "parts": [
+          {
+            "speak": "school recess.",
+            "keep": "recess"
+          }
+        ],
+        "reason": "regional context",
+        "voice": "en-US-JennyNeural",
+        "old_sha256": "3db4e408cccdc5493e9b1571486c4dfe77b190009f30806a0c4103689aeb8e02"
+      },
+      "ukus_us_principal": {
+        "parts": [
+          {
+            "speak": "the school principal.",
+            "keep": "principal"
+          }
+        ],
+        "reason": "regional context",
+        "voice": "en-US-JennyNeural",
+        "old_sha256": "4cfa41458245248c83bdeb5b1129c1e735d086f4e5fdff76e915d847bfba8434"
+      }
+    }
+  },
+  "UKUS-28": {
+    "folder": "audioB2U28",
+    "clips": {
+      "ukus_us_raise": {
+        "parts": [
+          {
+            "speak": "a pay raise.",
+            "keep": "raise"
+          }
+        ],
+        "reason": "regional context",
+        "voice": "en-US-JennyNeural",
+        "old_sha256": "340b33caf6f90aab2650005b4f0fa530a2284044b7a926d80fbd53224e887d6d"
+      }
+    }
+  },
+  "UKUS-16": {
+    "folder": "audioB2U16",
+    "clips": {
+      "ukus_us_take_out": {
+        "parts": [
+          {
+            "speak": "takeout"
+          }
+        ],
+        "reason": "food noun as American compound",
+        "voice": "en-US-JennyNeural",
+        "old_sha256": "3a1f5be1343f9cbab80ea278fde760e228cab9a4671cfc9f8c4baf954d2c4160"
+      }
+    }
+  }
+}

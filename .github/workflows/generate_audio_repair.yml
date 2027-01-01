@@ -1,0 +1,140 @@
+name: Repair Vocabulary Audio
+
+on:
+  workflow_dispatch:
+    inputs:
+      unit:
+        description: "All books, B1, B2 incl. UK / US, UKUS, or one unit"
+        type: choice
+        required: true
+        default: "all"
+        options:
+          - "all"
+          - "B1"
+          - "B2"
+          - "UKUS"
+          - "B1-3"
+          - "B1-6"
+          - "B1-9"
+          - "B1-12"
+          - "B1-15"
+          - "B1-18"
+          - "B1-21"
+          - "B1-24"
+          - "B1-27"
+          - "B1-30"
+          - "B1-33"
+          - "B1-36"
+          - "B1-39"
+          - "B1-42"
+          - "B2-2"
+          - "B2-4"
+          - "B2-6"
+          - "B2-8"
+          - "B2-10"
+          - "B2-12"
+          - "B2-14"
+          - "B2-16"
+          - "B2-18"
+          - "B2-20"
+          - "B2-22"
+          - "B2-24"
+          - "B2-26"
+          - "B2-28"
+          - "UKUS-16"
+          - "UKUS-18"
+          - "UKUS-28"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: destination-b2-audio
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    env:
+      UNIT: ${{ inputs.unit }}
+      SCRIPT: vocabulary/repair_vocabulary_audio.py
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Validate repair plan and page bindings
+        run: python "$SCRIPT" --check --unit "$UNIT"
+
+      - name: Install Edge TTS and check FFmpeg
+        run: |
+          python -m pip install "edge-tts>=7.2,<8"
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          ffmpeg -version
+
+      - name: Repair recordings and save each unit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          plan="$(python "$SCRIPT" --list --unit "$UNIT")"
+          echo "## Vocabulary pronunciation repair" >> "$GITHUB_STEP_SUMMARY"
+          while read -r unit folder; do
+            n="${unit#*-}"
+            if [[ "$unit" == B1-* ]]; then page="vocabulary/DB1U${n}voc.html"; else page="vocabulary/DB2U${n}voc.html"; fi
+            folder="vocabulary/$folder"
+            echo "::group::$unit"
+            status=0
+            python -u "$SCRIPT" --generate --unit "$unit" || status=$?
+            echo "::endgroup::"
+            shopt -s nullglob
+            tracks=("$folder"/*.mp3)
+            staged=()
+            for track in "${tracks[@]}"; do
+              [[ "$track" == *.repair.mp3 ]] && continue
+              staged+=("$track")
+            done
+            if (( ${#staged[@]} )); then git add -- "${staged[@]}"; fi
+            if [[ -f "$folder/audio-pronunciation-fixes.json" ]]; then
+              git add -- "$folder/audio-pronunciation-fixes.json"
+            fi
+            if (( status == 0 )); then
+              git add -- "$page"
+              if [[ "$unit" == B1-* ]]; then git add -- assets/snug.js; fi
+            fi
+            if ! git diff --cached --quiet; then
+              git commit -m "Repair $unit vocabulary pronunciation"
+              git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+            fi
+            if (( status != 0 )); then
+              echo "- $unit interrupted; run again to resume." >> "$GITHUB_STEP_SUMMARY"
+              exit "$status"
+            fi
+            echo "- $unit checked and repaired" >> "$GITHUB_STEP_SUMMARY"
+          done <<< "$plan"
+
+      - name: Refresh GitHub Pages when publishing from this branch
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/pages"
+          if ! settings=$(gh api "$endpoint" --jq '[.build_type, .source.branch] | join(":")'); then
+            echo "::warning::Could not read the Pages publishing source."
+            exit 0
+          fi
+          if [[ "$settings" == "legacy:$GITHUB_REF_NAME" ]]; then
+            gh api --method POST "$endpoint/builds" --silent || echo "::warning::Check the Pages deployment separately."
+          fi
+
+
