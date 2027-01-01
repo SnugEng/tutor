@@ -1,0 +1,30 @@
+{
+  "associate": {
+    "plan": "26fdbf2fe20e98dec8b98971ca4a4ef481196c576f984d81047bc99c5db4ecfb",
+    "sha256": "9f6c12d01901583e7c93896b1fa67bed53eb88c71d092bae91f64f7c159ca1fe"
+  },
+  "compete_for_in_sth": {
+    "plan": "2edaaf17bf2a6335b9fc17cd55b688806b49c74c7e18c5d79d4c3db3d22281f6",
+    "sha256": "226773b75a818103428f6d84de6cf8ed9d95ed512e540ed47010d4b34e2dc355"
+  },
+  "disassociate": {
+    "plan": "f34036bb88ee57a8ff5ad1c64fdd9dd1f46a55f53794d3f927e0e8d1359a43c7",
+    "sha256": "fd972db436e49dc2e57f653b8cc426d307736ac2f4c65bb19b96d7da748fd87d"
+  },
+  "free_spare_leisure_time": {
+    "plan": "8d6798b6bad6884f2f9a781676466b83138196115b2c717c28ab8061519e0476",
+    "sha256": "dd29cdd0ff764e77f37aeab974011213f38944819b4bb9fa3e14ca14eb21eece"
+  },
+  "high_about_time": {
+    "plan": "434de5085ae28ea5a30a4ab9fd0a808b2a0a3c0817576a161a98e4523fa63ec9",
+    "sha256": "ef1f58fca48c2acf77cc940494b884e3dd54f83be424dc9bbebf799eea4e9e87"
+  },
+  "some_little_etc_chance_of_your_doing": {
+    "plan": "0c76f9d9530d2ed0f8048ceb06c9b7cc0f012f60f06e76610c3acbb656d45ff9",
+    "sha256": "29107deb43356ce84ec3f5ed2ad8b7e41642f7e926d10299865222431259bfda"
+  },
+  "spend_time_on": {
+    "plan": "4b773b3f29cd733032843be7b7e1318e90762f08adf70bc5e6fdf7073be8601f",
+    "sha256": "907df1930331719b76d0eefd91b2f9eaee65cb77425458229cb3333482504bf3"
+  }
+}
