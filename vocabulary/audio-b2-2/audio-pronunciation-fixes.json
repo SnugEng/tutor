@@ -1,0 +1,30 @@
+{
+  "entrance": {
+    "plan": "de0440618fcc2fa10d1f15a241034177cad5037fb58f22a28213fa89468753eb",
+    "sha256": "cfd28fee63f000346996a5641d6c6ab39797e153b4036adbfe1cf49ef323c5db"
+  },
+  "lead": {
+    "plan": "c5b8856f6aeda57ee24e6ff360800a1210e08f04df2d7bbcb4089b8c086bb0d5",
+    "sha256": "6693e361a9b29d94c46a05abab4ae1b643ba56992a0678937a1d58c755c900f0"
+  },
+  "live": {
+    "plan": "05cf07563ae0bbd0d2bcc64eeb7b3f66e1d26e0a6c184323219fe71e571854bf",
+    "sha256": "d61cd7f9ab35396b080649cd7de9384d1076db697e2fec8b828ac4f22a599c4a"
+  },
+  "live_for_sth": {
+    "plan": "bfbd6e722285cf9e7ef54a9ab78177add315899db3ecac210132eb6544a792d8",
+    "sha256": "9bba2def6ade486e2bfe3cd0ef1b64bfedc17b12075b5814ea6c79d3a5b54996"
+  },
+  "live_here_there": {
+    "plan": "081bdfaa52eb362f0f9d9197f8c5ea8eb3cae9beb98e80ea13c80734c0519dff",
+    "sha256": "dd274cc00e7bb8520681a349edbe2aca1f38d4f5a8e1c9fa0168b526a2f76c35"
+  },
+  "live_in_at_a_place": {
+    "plan": "4aa13cbf6be44ca9a020fcccf5a4feb9ed6f27ef1534a5bb91cfa6454a5517b1",
+    "sha256": "a8373dedee20d50c6a81bb8503817cfea1fe681ceeffe19ffc9ca5e0c69bb5c3"
+  },
+  "live_on_sth": {
+    "plan": "b0e0f0ae7851fec2591c86a81e8526f709cd886615fdd3f615d43b7a7c1e469c",
+    "sha256": "e56ccf609954441e9a7518953b3c18afd17601489ccb92ab95ec10d70a4a6480"
+  }
+}
