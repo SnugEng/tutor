@@ -1,0 +1,46 @@
+{
+  "admire_sb_for": {
+    "plan": "56b4aa7d3d2b20dd03dceaa97df6b597302cfb6a75a26d1d131192d43806cf71",
+    "sha256": "833c9cb01ddd9d5f79f4dfca1fd507b9eff199f0d54cbf579ccb76ad0f402024"
+  },
+  "an_argument_with_sb_about": {
+    "plan": "10783339b0ce5af8e7cf7524703bb03d9432a82488cf841c97d1b8412196fbc1",
+    "sha256": "8361a88552c27e60cef3e8772bee40d47cc0a940ccb15f4304a77dd549da69c6"
+  },
+  "apologise_to_sb_for": {
+    "plan": "049f1b90071e68e65127bd4798a11e73684160831f145f9c52d028581511bbe2",
+    "sha256": "50e70486a572437038cad92cab21f210aabff730871854381df4f6c6092dde5f"
+  },
+  "argue_with_sb_about": {
+    "plan": "8280d795b71ee4d80f8eea26628fe50bf3ae86db67cb5646fda7fc2da98bca75",
+    "sha256": "4f0761d1ba7de7881522e0d8e775ce32287d84e646744bef04d2681ad2e469fa"
+  },
+  "chat_to_sb_about": {
+    "plan": "138d947ea54fcbfa798979a1068f7855031835c8f85ab509bb730ad7c143982a",
+    "sha256": "c4435b82027bc17ae8dc87abd41c83e84e8f6f154b65f203f1c026e141e27a34"
+  },
+  "close": {
+    "plan": "74f3680b7e2525f8e9c2cbc2648208ad772a7c4c4c2b4ed22c2f8725eed3f6cc",
+    "sha256": "26d401c9d1b5383666e6ddc2dc6685b9a6f4ac039963cb81605093bf82075502"
+  },
+  "fall_out_with": {
+    "plan": "e139ab9a6445b03ff3b3bf03ed75b19488ea53418d489f3e97f1164d86110fab",
+    "sha256": "27ad7a9a8862c5418a942a406f0a12fd9ff71c8df2e6744c3671f87d748f7ad9"
+  },
+  "get_on_with": {
+    "plan": "104281f2190fd1fafb8f8336740d0438bf3b756cb241f7e2f30248925c536a3f",
+    "sha256": "ac384df1ac95195f4b0372f6d6cf3217b364c36a19777a855713b600a5b02e48"
+  },
+  "in_common_with": {
+    "plan": "a44f1ffa160f9a1918f2b0ceec43a532f076d6d266ee1b89bfea5059267657a2",
+    "sha256": "5f7f073585305eaadd5ca93874dc70c16946dfdced07276c973017c4fa638fb9"
+  },
+  "in_contact_with": {
+    "plan": "c34691b288c185095352c93a5d146082beb60abe8f5b655263dc5b1b09204955",
+    "sha256": "693d4e1e1cd0be71fa5d5b3a3d1134b9321e7bebb676c26a5904a998c5e76e62"
+  },
+  "in_love_with": {
+    "plan": "7f17037bb92791a3db9f7008af45f8aa2e96d0f51e01ea81eea89f8f1bc2b0cd",
+    "sha256": "5b358dc74ec7ffd999c355a6182cb5fe8be6b10e3ddf6366d36b2420418d4f8f"
+  }
+}
