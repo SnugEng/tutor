@@ -22,5 +22,9 @@
   "make_prepare_cook_serve_food": {
     "plan": "9dd947308c845350ae2e83aac4eed63bdf050cfa33f3bf7f7bacf2022325d734",
     "sha256": "1eba3237e1e15cfaeb56dc66537332964742307ea7da98969a523b2a32aef621"
+  },
+  "ukus_us_take_out": {
+    "plan": "bbceedfa4d832378e2f81eb580434b2f11bf0b98354b37946ff8d5fb7963340e",
+    "sha256": "4f000d24b431726bac1172db6b5c9597342ed7591bd7b909f59f2e0051eeedbf"
   }
 }
