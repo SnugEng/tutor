@@ -9,6 +9,53 @@
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="stylesheet" href="../assets/snug.css">
 <script src="../assets/snug.js"></script>
+<style id="snug-vocab-list-preview">
+/* Vocabulary list only; sample unit override */
+#dict .group { padding-top: 30px; }
+#dict .group + .group { margin-top: 12px; }
+#dict .group__title {
+  font-size: clamp(24px, 3.2vw, 29px);
+  font-weight: 750;
+  line-height: 1.22;
+  color: var(--accent-ink);
+  padding: 0 0 10px 12px;
+  border-bottom: 1px solid var(--line-strong);
+  border-left: 3px solid var(--gold);
+  margin: 0 0 5px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  row-gap: 4px;
+}
+#dict .group__title span {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+#dict .entry__word, #families .entry__word {
+  font-family: var(--font-ui);
+  font-size: clamp(18px, 2.4vw, 21px);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+#dict .set > h3 {
+  font-family: var(--font-ui);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0;
+  padding: 9px 0 3px;
+  color: var(--accent-ink);
+}
+#families .form-chip { font-family: var(--font-ui); }
+@media (max-width: 759px) {
+  #dict .group { padding-top: 24px; }
+  #dict .group__title { padding-left: 10px; padding-bottom: 8px; }
+  #dict .entry__word, #families .entry__word { font-size: 18px; }
+}
+</style>
 </head>
 <body translate="no">
 <script>
