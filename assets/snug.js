@@ -67,7 +67,7 @@ const Snug = (() => {
      Several words separated by "|" play one after another: "begin|began|begun".
      No file → nothing plays (no browser voice).
      Returns a promise that settles when the sound has finished (or failed, or was cut off).  */
-  let current = null, audioDir = '', seq = 0, settleCurrent = null;
+  let current = null, audioDir = '', seq = 0, settleCurrent = null, pronunciationRev = '';
   const slug = t => t.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '');
   function speak(text, btn) {
     const id = ++seq;
@@ -82,7 +82,7 @@ const Snug = (() => {
       const play = i => {
         if (id !== seq) return done();
         if (i >= list.length) { btn?.classList.remove('is-playing'); settleCurrent = null; return done(); }
-        const a = new Audio(audioDir + slug(list[i]) + '.mp3');
+        const a = new Audio(audioDir + slug(list[i]) + '.mp3' + (pronunciationRev ? '?pron=' + pronunciationRev : ''));
         let moved = false;
         const go = () => { if (moved) return; moved = true; setTimeout(() => play(i + 1), 160); };
         current = a;
@@ -663,7 +663,7 @@ const Snug = (() => {
 
   /* ---------- page init ---------- */
   function init(opts = {}) {
-    audioDir = opts.audioDir || '';
+    audioDir = opts.audioDir || ''; pronunciationRev = opts.pronunciationRev || '';
     $$('[data-icon]').forEach(el => { el.outerHTML = icon(el.dataset.icon, el.dataset.cls || ''); });
     initTheme();
   }
@@ -698,6 +698,8 @@ const Snug = (() => {
   /* ---------------- vocabulary unit ---------------- */
   Snug.vocab = function (cfg) {
     const DATA = cfg.data || [], WORD_FORM_DATA = cfg.wordForms || [];
+    /* vocabulary-pronunciation-v3 */
+    const voiceKey = d => d?.pos === 'v' && (cfg.pronunciationSplit || []).includes(d.w) ? d.w + ' verb' : d?.w;
     const UNIT = {
       id: cfg.id || `db1-u${cfg.unit}-voc`,
       audioDir: cfg.audioDir !== undefined ? cfg.audioDir : `audio${cfg.unit}/`,
@@ -785,7 +787,7 @@ const Snug = (() => {
   <button type="button" data-tab="practice"><span class="pill"><i data-icon="pencil"></i></span>Practice</button>
 </nav>
 `);
-    Snug.init({ audioDir: UNIT.audioDir });
+    Snug.init({ audioDir: UNIT.audioDir, pronunciationRev: cfg.pronunciationRev });
 
     /* ----- words ----- */
     let cat = 'all', query = '';
@@ -818,7 +820,7 @@ const Snug = (() => {
               <div class="entry__head">
                 <h3 class="entry__word">${highlight(d.w, q)}</h3>
                 <span class="pos" title="${esc(posName(d.pos))}">${esc(d.pos)}</span>
-                ${speakBtn(d.w)}
+                ${speakBtn(voiceKey(d))}
               </div>
               <p class="entry__def">${highlight(d.def, q)}</p>
               <p class="entry__ex">${esc(d.ex)}</p>
@@ -858,11 +860,11 @@ const Snug = (() => {
         ...UNIT.categories.map(c => ({ label: c.label, filter: d => d.category === c.id })),
         { label: 'Random', random: true }
       ],
-      sayFront: d => d.w,
+      sayFront: d => voiceKey(d),
       front: d => `
         <div class="fc__word">${esc(d.w)}</div>
         <div class="fc__sub">${esc(posName(d.pos))}</div>
-        <button class="fc__listen" type="button" data-say="${esc(d.w)}">${icon('speak', 'ico--s')} Listen</button>`,
+        <button class="fc__listen" type="button" data-say="${esc(voiceKey(d))}">${icon('speak', 'ico--s')} Listen</button>`,
       back: d => `
         <p class="fc__mini">${esc(d.w)}</p>
         <p class="fc__def">${esc(d.def)}</p>
@@ -880,7 +882,7 @@ const Snug = (() => {
         seen.add(d[key]); return true;
       }).slice(0, n).map(d => d[key]);
     }
-    const unique = [...new Map(DATA.map(d => [d.w, d])).values()];          // one entry per word
+    const unique = [...new Map(DATA.map(d => [voiceKey(d), d])).values()];          // one entry per word
     const plain = unique.filter(d => /^[a-z' -]+$/i.test(d.w));              // no brackets or slashes
     const letterOnly = plain.filter(d => /^[a-z ]+$/i.test(d.w) && d.w.replace(/ /g, '').length <= 13);
     const hint = d => `<p class="q__hint"><span class="pos">${esc(posName(d.pos))}</span> ${esc(d.def)}</p>`;
@@ -947,9 +949,9 @@ const Snug = (() => {
           size: '15 words', preview: PV.meaning,
           build: () => sample(DATA, 15).map(d => ({
             type: 'choice', label: 'What does it mean?',
-            prompt: `<div class="q__word-row"><span class="q__word">${esc(d.w)}</span><span class="pos">${esc(posName(d.pos))}</span>${speakBtn(d.w)}</div>`,
+            prompt: `<div class="q__word-row"><span class="q__word">${esc(d.w)}</span><span class="pos">${esc(posName(d.pos))}</span>${speakBtn(voiceKey(d))}</div>`,
             options: shuffle([d.def, ...distractors(d, 3, 'def')]),
-            answer: d.def, review: `${d.w} (${d.pos})`, say: d.w
+            answer: d.def, review: `${d.w} (${d.pos})`, say: voiceKey(d)
           }))
         },
         {
@@ -960,7 +962,7 @@ const Snug = (() => {
             type: 'choice', label: 'Which word or phrase is it?', grid: true,
             prompt: `<p class="q__text">${esc(d.def)}</p>`,
             options: shuffle([d.w, ...distractors(d, 3, 'w')]),
-            answer: d.w, review: d.def, say: d.w
+            answer: d.w, review: d.def, say: voiceKey(d)
           }))
         },
         {
@@ -971,7 +973,7 @@ const Snug = (() => {
             type: 'match', label: 'Tap a word, then it goes into the highlighted box',
             cols: [{ key: 'w', label: '' }],
             rows: set.map(d => ({ head: `<span class="match__def">${esc(d.def)}</span>`, name: d.def, w: d.w })),
-            tileSay: w => w
+            tileSay: w => voiceKey(set.find(d => d.w === w)) || w
           }))
         },
 
@@ -984,7 +986,7 @@ const Snug = (() => {
           build: () => sample(letterOnly, 12).map(d => ({
             type: 'scramble', label: 'Put the letters in order',
             prompt: `<p class="q__text">${esc(d.def)}</p><p class="q__hint"><span class="pos">${esc(posName(d.pos))}</span></p>`,
-            word: d.w.toLowerCase(), review: d.def, say: d.w
+            word: d.w.toLowerCase(), review: d.def, say: voiceKey(d)
           }))
         },
         {
@@ -994,11 +996,11 @@ const Snug = (() => {
           size: '12 words', preview: PV.listen,
           build: () => sample(plain, 12).map(d => ({
             type: 'gap', cls: 'q--center', label: 'Write what you hear',
-            html: `<button class="listen-big" type="button" data-say="${esc(d.w)}" aria-label="Play again">${icon('speak')}</button>
+            html: `<button class="listen-big" type="button" data-say="${esc(voiceKey(d))}" aria-label="Play again">${icon('speak')}</button>
               <p class="q__hint">Tap to hear it again</p>
               <div class="fields"><label class="field">{field}</label></div>`,
-            parts: [{ ans: d.w, ph: 'Type the word', review: `${d.def} (${d.pos})` }], say: d.w,
-            onShow: q => setTimeout(() => Snug.speak(d.w, q.querySelector('.listen-big')), 250)
+            parts: [{ ans: d.w, ph: 'Type the word', review: `${d.def} (${d.pos})` }], say: voiceKey(d),
+            onShow: q => setTimeout(() => Snug.speak(voiceKey(d), q.querySelector('.listen-big')), 250)
           }))
         },
 
@@ -1011,7 +1013,7 @@ const Snug = (() => {
           build: () => sample(DATA.map(d => ({ d, b: blankIn(d) })).filter(x => x.b), 12).map(({ d, b }) => ({
             type: 'gap', label: 'Write the missing word',
             html: `<p class="q__sentence">${esc(b.before)}{gap}${esc(b.after)}</p>${hint(d)}`,
-            parts: [{ ans: b.word, ph: b.word[0] + '…', review: b.before + '___' + b.after }], say: d.w
+            parts: [{ ans: b.word, ph: b.word[0] + '…', review: b.before + '___' + b.after }], say: voiceKey(d)
           }))
         },
         {
