@@ -1,0 +1,78 @@
+{
+  "accuse_sb_of": {
+    "plan": "479a409914f98da922f2a690367be476797d3601a1b2edc1f04da4e2d1a386be",
+    "sha256": "d313131343e99cd3f2e0cb937889385d6910e2899829b97c0128570178344864"
+  },
+  "angry_with_sb_about": {
+    "plan": "bd1180e4f9d1f18d2cc33a28c8af670f66bf0a55e642df9193472af0ae3c9919",
+    "sha256": "fc7c5a90d6d747ba4b33f5cc8cdccebc20082de0c9788e73bc00c378c85f3991"
+  },
+  "blame_sb_for": {
+    "plan": "631ca4007eb0d3c32ae2237bbf37df7014ecf297cb563a0970bdbed023e3b49f",
+    "sha256": "2fcfc64891c1663d66269fe9a2753984227d1a9e9ccbe20bae6d384553af6cfc"
+  },
+  "blame_sth_on": {
+    "plan": "ced2a5cf98ce905734a8f5129bbe0b32614f960c4a41cae1bed630d3edab4b20",
+    "sha256": "7bda67484739a8472618b9ebd98a874b1e10f97fe991d9e7879fd9fa0f6e31d7"
+  },
+  "break_in_to": {
+    "plan": "ad5a259dbf4ec4f8ac138c37b921d7aa52f825e8a49b170feb3025f3fc647a42",
+    "sha256": "9aa19320440669e28d8777a846886ed3492bff1114aa563675aa0cd9a7cce46d"
+  },
+  "catch_up_with": {
+    "plan": "9756b885a28f6d9a2003ffd27b4a308fd140538ad0268803af4b3426d87a1288",
+    "sha256": "16fb7475a157d069a034a3df977bc29422dea40f5596a25810e5a543d17cb63d"
+  },
+  "criticise_sb_for": {
+    "plan": "1616d24753945d3ff32e7447c9fae68d48d93437117d7bda1c5011bcd1f55acc",
+    "sha256": "60f8e414560ee49cca3890e0677afdb57cc616ec3e1380c03582886b362a4b0d"
+  },
+  "forgive_sb_for": {
+    "plan": "53123a295ab49fc0500cdb548cccb319c1d3cfd8ab97e582b944e00bb6720f7f",
+    "sha256": "789f49b8971f08a7802c10aeabdb01bd6ff6eb4e2241da64c4277e6d0a83a0e3"
+  },
+  "in_touch_with": {
+    "plan": "47518b7861a5c470eca930609b2940b310154a449d32dda54a05d7e0204bc45b",
+    "sha256": "588cc7551afca1daad9a32503d0f240f21fb4e4276619236e1ab4efd8f829c50"
+  },
+  "in_your_teens_twenties_etc": {
+    "plan": "6848c3fe30fdd2c5b2a57d796103ed632fd0d5b3532ac46bc14c2a74472f8acf",
+    "sha256": "1121fc7fa1077a126b4b462e9b4bfd2da874e2c244108663aee16d15cb6bb24e"
+  },
+  "inter_national": {
+    "plan": "c38503483a3d087d885abfe1e20a8edd704586554ceb6b4caf4d629165bbef04",
+    "sha256": "0b0e4b85565b705354ef1f0af394b13df453d495756268c0d97486204a9b7062"
+  },
+  "invite_sb_to": {
+    "plan": "42b4d8e10c3f82e3975514aae9afc7e2afe765f8c50a8756551796c3e248cc8b",
+    "sha256": "7d4827e85e0bfd0f8d240af911b51b3934923977dd088c623a84b412c3ffbe4a"
+  },
+  "live": {
+    "plan": "05cf07563ae0bbd0d2bcc64eeb7b3f66e1d26e0a6c184323219fe71e571854bf",
+    "sha256": "554b42bcfc9299005cac109340c7fc6500a342ecc8103f55e3bfd84253ac6d5e"
+  },
+  "peaceful_ly": {
+    "plan": "56231960414e32acb324eafe05950e22e4aeb34c3bca1b06522fe4448472d978",
+    "sha256": "147130e3ee0a52bed657271fe41b95f688ea4f38ab81cf7c81147f4c795bcdf5"
+  },
+  "protest": {
+    "plan": "30b0d0b67f02dc2927555213c81a7e2bfeb833b33877bb334d857ab3e2d7755f",
+    "sha256": "f7ada0ff7d44592604838079ed57e0697f0a888a808bfea4513303ca22e6c9de"
+  },
+  "protest_verb": {
+    "plan": "3af20d711e538e709f8b6f61f3396a3b9a085b118f75960acbd079f6d3701851",
+    "sha256": "bb524ca0b00b0da51c622dcd587ac9ef6f234238e921f3bffda2959345b96ed9"
+  },
+  "punish_sb_for": {
+    "plan": "d76c231edd7d3ec751193f5f877501d89659de9bcf061f05a099fd780ace8784",
+    "sha256": "b7949a6eeac59b13eca311bd59cb9f798d8f4fd64cb78cdafa517f3965f06b19"
+  },
+  "share_sth_with": {
+    "plan": "887da95a271aa32a5c46ae2237c1278b08165495e1457f403486ea999bc6d393",
+    "sha256": "7f6e8beb1c69b1200e916f886a99d5fdd4657c5f3981c24e9408637e27a7a9b1"
+  },
+  "un_believable": {
+    "plan": "9ad237df7bfd8ad1291f902d12ea7613819dc36e078718f0a98c155e198839ce",
+    "sha256": "a6f29d3747e91a592c37f7feffca9c407ff1ac055fe89a220dfb724c8496ec01"
+  }
+}
