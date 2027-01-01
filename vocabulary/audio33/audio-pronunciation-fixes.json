@@ -1,0 +1,62 @@
+{
+  "amazed_at_by": {
+    "plan": "55e929cb90c52d3e44437bab6dc878313388e563c44346f9e046f73e115d2bdf",
+    "sha256": "e0f254556c6f96283206d0c257594c48bcdf3784f6f65c0e798ab7cd770b8b0d"
+  },
+  "at_the_back_of": {
+    "plan": "4eab33e1d0911cb12163d778c90cf79b0f731bbe9a069657598021cbfd96e096",
+    "sha256": "c6d5fea74eab5047ed0bf81150c9b57c0a0429ef74c90dc06152250d6844bb9e"
+  },
+  "at_the_end_of": {
+    "plan": "115cd509e4e61f6df668cf06c5dbd24d1064cd0d446063b1c4b8f320b3158953",
+    "sha256": "397a03aec8c2e69c2973f52bf76ccd0341eadda9b718a3abc7deafbd121a47d9"
+  },
+  "change_sth_from_sth_into": {
+    "plan": "4f14f4c7b6fb9a2714b6c97bcae11d841b6c378e32e8ec95aa94ef37d31797f1",
+    "sha256": "47415cff6d83b269ea63791691d461c30a2a46383dab84c7342f4b87a46139bb"
+  },
+  "describe_sth_as": {
+    "plan": "7fb7c0dcbf3eb7b9e8a303278d9f7b713e7370a71819f239c9b7ab8ae5ad9f41",
+    "sha256": "acaa17280d46fa71be746b6c07999ad4ce713af2dbfeb5b8fe54a9ff651fa949"
+  },
+  "explain_sth_to": {
+    "plan": "6b4cf5acdabb6b09590013397dca9a372aae77424b3abe4754b244edeaac79eb",
+    "sha256": "1b21eff8b78be4fa1433c1244a44ff5939600edc80a0cbec7ae3887fcf7fe3fe"
+  },
+  "in_fashion_style": {
+    "plan": "19a080c360b5a48fa2ca3fcd23b8299781effc502ea2e622173afbe39ac9386e",
+    "sha256": "758a80c7cbfef4867abe7ea8e17e3373ac829d0df789b9aff3c37af2b88e6806"
+  },
+  "in_front_of": {
+    "plan": "d0279e451f57d2d8e95f9b46658d14484dd1ec79a208fb69c2ea95a44e275117",
+    "sha256": "336d3394c048f8225ce015ba11ddc9334b78bb1bfec8a72362c333cbb168aa45"
+  },
+  "in_the_corner_of": {
+    "plan": "806af1154c49ee436fa76a6743e86b5c3f26045cbf35949bbc1683c4dfb0bb3e",
+    "sha256": "565335150a9d3f6b0e554b28bbf8604bdc00207aadec9b1b65a8f59f1161cafb"
+  },
+  "out_of_fashion_style": {
+    "plan": "0ef984c61c2bb2cf45d77117fa01e0a98762b62b994a28182ec89354879a8fff",
+    "sha256": "654a9b38b6f1c8b35826a0786864c7a2f03e0802c7b3b41c6fa2a28865c875e6"
+  },
+  "perfect": {
+    "plan": "c3250f03894dc3f1ee6807ce2f354e86d54230a01c35c9f5d3da2e0cb290aba9",
+    "sha256": "da98e0ad3e50b625e48f9e427e189cfe265aa1668381635aef4dbf16638f856a"
+  },
+  "remind_sb_of": {
+    "plan": "248f97ef25d33a4fc49426f7173da670aeacb317bda0ac2c02182c0019e65123",
+    "sha256": "a98cb52fa199bf5568e30ce00c72710e48153abff3f2edd8593f8c27332d5470"
+  },
+  "remove_sth_from": {
+    "plan": "7fadfe8ad3417824913fa4b346077e17e301b4409820b6e94a4b2927a48fada0",
+    "sha256": "d223a626dea5f531f59b7682a7b3d3f7a83ee6d2c529467442f67ebe59f613f7"
+  },
+  "tear": {
+    "plan": "2ab64c509f84673eb5bc3c65d182771b2793043e1500f0f05198b628bdbbcf54",
+    "sha256": "5d79283289cecfbaef13997ce6c972ed87a7ccd879e70a213aeb23c2f5620fe0"
+  },
+  "un_breakable": {
+    "plan": "6ff0eecbb01a80437a9fb668f73301eda4c68bc1a147b93ae640ca1aa92852f8",
+    "sha256": "6f04c042c0c7b7bdde7a8229f07a3d1c9308702eeee52a1674fd88e89e935db0"
+  }
+}
