@@ -1,0 +1,22 @@
+{
+  "addict": {
+    "plan": "95b9c6b9e048cdac21b87c9cd1e7962efc688651b83a0a70aeb87c379e44b643",
+    "sha256": "b734254602a234c7b39868d6e320184df91cfabaa342138159d05a63cbe28b9d"
+  },
+  "convict": {
+    "plan": "1935c8a136b2feeb895f2697073e18b3ea78cfba7e44c99ceacca02f3a15a7fc",
+    "sha256": "cbfabb1d61987943b8bcfbf579caa29fdbd326188f4907c0b5513a09b11eb6f2"
+  },
+  "have_the_no_intention_of_doing": {
+    "plan": "4258ee0e829819f6b74b66fb3cd9a8e111da1e651941cd1b5d73c9c72dbb4905",
+    "sha256": "eac1033d5b0259cdba3a464a6b6bc8ad2b4527fe4537655c14ed3d9871eda3aa"
+  },
+  "suspect": {
+    "plan": "4d304e0f57987f3c86b3068841a748c674145f85f6131705c921ddb02d6cb1b7",
+    "sha256": "1e2b17d8c148c1fa5868dcfbfa41dab21fca8b74965c8c9eaf01de51d7fdde9f"
+  },
+  "suspect_verb": {
+    "plan": "81ac0d32e406f8d98624c14ea8f7b4c83367d99c3a7fd489e41e43ff3b591ca2",
+    "sha256": "42fac8a99d82f8dd5f2b902c3cc37aab5a5bcc0ce9469b1a320751c666ab0d8f"
+  }
+}
