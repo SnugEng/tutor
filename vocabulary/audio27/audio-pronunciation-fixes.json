@@ -1,0 +1,30 @@
+{
+  "contract": {
+    "plan": "a8240b25ccca50723cfa27ccffb0f0e5ec079ccad42cb471b98bdeb482cdc8c0",
+    "sha256": "5c153992f1b2ecc3ca52b14cd842d2cdce3cbe798be148d69eb954c704938d45"
+  },
+  "in_charge_of": {
+    "plan": "ed42d70df8d4fb43c7e8124d8897750a4e3c56c08ac1482263cbb5ab2ae50a6f",
+    "sha256": "0181f2c8f4a447f1f0f77b35b2ef1e081adbbb10abc37b513d73cb2457abdb07"
+  },
+  "inform_sb_about": {
+    "plan": "5f7f05f233827f7a15eec9216d6fc5a6c2039d9a29ec13cd65dfc24afaae11a5",
+    "sha256": "a1124a2df766d1d4ebd9bdbd7bae37466f3da219d92e712a576e77da1af20a09"
+  },
+  "on_off_duty": {
+    "plan": "7264c6cb4ef6f2630e8454b1c4a1ffdf0f21b03f3d11631891d362d1a3f628e0",
+    "sha256": "f6b2899c67e598b5e397ec15b8b795300d2647247c5f90a6022137302098eee1"
+  },
+  "un_employment": {
+    "plan": "e7afffb8838247a0bc268129e242f96b44cf469a8d0fd8b11a592d9c886f0c59",
+    "sha256": "133216ea8e120fc2a476fc326200f2a8bcf0fd6585a55ac584dd8fafa67b2c82"
+  },
+  "un_official": {
+    "plan": "f444fc53e4ca93cb6e3641b31017db3fb6aa478f571dc0759b2c7bf4b7c7733d",
+    "sha256": "60a799cf4396dd59cc9f2b90ca5813788f87e36ad1b7ae3b4f9e083dab529950"
+  },
+  "un_successful": {
+    "plan": "43e6abd43833ea29e2d38d355f3a4a4774fb4fafbceea2c25ce8e4e6adf69788",
+    "sha256": "e5c8682677401ab39b6c8a40b42b426ee38c973ef535003d740b9839871cbb46"
+  }
+}
