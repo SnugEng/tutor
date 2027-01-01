@@ -1,0 +1,70 @@
+name: Generate Irregular Verbs B2 Audio
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: destination-b2-audio
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Validate B2 audio plan
+        run: python grammar/gen_irr_audio_b2.py --check
+
+      - name: Install Edge TTS and FFmpeg
+        run: |
+          python -m pip install "edge-tts>=7.2,<8"
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Generate and commit only missing recordings
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=0
+          python -u grammar/gen_irr_audio_b2.py --generate || status=$?
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- grammar/audio_irr/ grammar/irrverpastb2.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Destination B2 irregular verb audio"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+          echo "## Destination B2 irregular verbs" >> "$GITHUB_STEP_SUMMARY"
+          python grammar/gen_irr_audio_b2.py --check >> "$GITHUB_STEP_SUMMARY"
+          if (( status != 0 )); then
+            echo "Some recordings are not ready. Existing files are preserved; run again to resume." >> "$GITHUB_STEP_SUMMARY"
+            exit "$status"
+          fi
+
+      - name: Refresh GitHub Pages when publishing from this branch
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/pages"
+          if ! settings=$(gh api "$endpoint" --jq '[.build_type, .source.branch] | join(":")'); then
+            echo "::warning::Could not read the Pages publishing source."
+            exit 0
+          fi
+          if [[ "$settings" == "legacy:$GITHUB_REF_NAME" ]]; then
+            gh api --method POST "$endpoint/builds" --silent || echo "::warning::Pages build not started; check Pages deployments."
+          fi
