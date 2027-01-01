@@ -901,7 +901,7 @@ const Snug = (() => {
       const play = i => {
         if (id !== seq) return done();
         if (i >= list.length) { btn?.classList.remove('is-playing'); settleCurrent = null; return done(); }
-        const a = new Audio(audioDir + slug(list[i]) + '.mp3');
+        /* vocabulary-pronunciation-v3 */ const a = new Audio(audioDir + slug(list[i]) + '.mp3?pron=3');
         let moved = false;
         const go = () => { if (moved) return; moved = true; setTimeout(() => play(i + 1), 160); };
         current = a;

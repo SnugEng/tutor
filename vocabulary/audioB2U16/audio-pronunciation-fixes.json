@@ -1,0 +1,26 @@
+{
+  "associate_sth_sb_with_sth_sb": {
+    "plan": "a39a5dbb190c0e4ba69e88d6b9c07d49e28af061624770fc47d89352cd309ca4",
+    "sha256": "1e637057f6b321e0410c53342ac593f7e5ae70a8ffe657e94f73a4eb383960e7"
+  },
+  "careful_with_about_of_sth": {
+    "plan": "d6fbd81f6bc0430ddad8181db55b00b9d9a3984f4bc480a36f0101dff5344e26",
+    "sha256": "6ceae4c6722481a06d063b57230286d53ec75510bd215a50c639b5878808b612"
+  },
+  "content": {
+    "plan": "cc1eda2ab963c28772bcca1c39acbed4d2615faf0c5390152c91ad854a8846e7",
+    "sha256": "ebb9a95d1b287667034418f8700357d9fa204ec8b48c8a71da7963493490f376"
+  },
+  "lay_set_clear_the_table": {
+    "plan": "2222c0d6243bd8e9c3f8804199cfb5a96f0b2b952bdc966cb4a6915c913c26a0",
+    "sha256": "7db4e97c9f7b39dee4bbd6c0d079ba1561b9a859f35440e9ddae7abd0055115e"
+  },
+  "make_cook_have_a_meal": {
+    "plan": "167cedb282a8dee5f05f6d65356dc9501e02c23fc57642d5c10972b7c62b70db",
+    "sha256": "6ed90036d78908ac892499887d54c186ec1165650eefabb82f282af7cd47b540"
+  },
+  "make_prepare_cook_serve_food": {
+    "plan": "9dd947308c845350ae2e83aac4eed63bdf050cfa33f3bf7f7bacf2022325d734",
+    "sha256": "1eba3237e1e15cfaeb56dc66537332964742307ea7da98969a523b2a32aef621"
+  }
+}
