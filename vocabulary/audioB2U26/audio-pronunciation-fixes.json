@@ -1,0 +1,18 @@
+{
+  "produce": {
+    "plan": "36a11813177f6e69d400b35459c36180305bc3df081ae69a1b4b615cbf805369",
+    "sha256": "2b886f8d2a97dadc5e55f2a0f7e2292b07a90092d680a94da929b8746f166ec7"
+  },
+  "put_on_try_on_wear_take_off_clothes": {
+    "plan": "78f2b01b4aacbafbe0e17b4a0ff81cb067e60f9633a0b8a277bf633f25a8da4e",
+    "sha256": "fd155be8ad9d287de4d24db29af48c4179da16b4974323e2249abaea04fcd54a"
+  },
+  "tear_up": {
+    "plan": "2375e94cbfe19689b0bb55c484eecce6dbb66dcd4ea97ff7a17bea4658bd62b2",
+    "sha256": "56eda693d6a9d427e52d0defe9a6c46ad449d25088bcfa576fa710a9a5d8c073"
+  },
+  "use": {
+    "plan": "349132db51788dced6b9bdada14c45d842df60d9442aa08e9ce3b89ba71ceedc",
+    "sha256": "75ffb49b48257192c223dc3be16a0ec1e7798d36a6f1e9c64094a1959f53cb1d"
+  }
+}
