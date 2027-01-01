@@ -1,0 +1,14 @@
+{
+  "get_stay_keep_be_fit": {
+    "plan": "d24190000c78a5a20c249e8ca163b75676f1afff396de096d2224f28d77810c0",
+    "sha256": "0408c43a4c47978c01dd81f8c8b96c7d195f93c4e487ca967ef2b79d79ec10d1"
+  },
+  "lead_to_sth_your_doing": {
+    "plan": "0a84d1194f2139904282c473c38b7a9bacaabfef00e7fe4a3aa23a2e3fa4cc59",
+    "sha256": "cb32eef546a0b1957de3b1a61399b8f0043fc1b9caa3b41006e1b1e94a7e7d01"
+  },
+  "make_have_break_an_appointment": {
+    "plan": "585172a83072c6475f9f927e52d6890154b804baf0486a56bfbc2e840e1d11b7",
+    "sha256": "b3d78998bb90f42e2fc492d8f587d285fda1934bbe1743074b287321f7d118dd"
+  }
+}
