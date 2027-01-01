@@ -1,0 +1,30 @@
+{
+  "an_opinion_about_of": {
+    "plan": "6e7513ef63d9223458cf689511710c5a3eb26b89773c35730863d113259a70ec",
+    "sha256": "3dda9edd8078658ce47eaefbcf6f320bd10d5b21ddf82f6221042775d13c45bf"
+  },
+  "cheat_at_in": {
+    "plan": "389bd29c656e93c088092f0d8e9fa61a93e4895a0cb57518b42cf91a830dbfc1",
+    "sha256": "16f2af17f614c82ec461089eb32d84dde271686f9b68661828e2fa3f97e89a01"
+  },
+  "confuse_sth_with": {
+    "plan": "85cdef77b4d3a3fd510bd07c60f1dc8d3990561a02068350eec6a29d4f997b30",
+    "sha256": "914d7027be9a8a752b71c72b806bb33cbfc75a1f99aaff38f887e8734dd6b39d"
+  },
+  "help_sb_with": {
+    "plan": "fb131cf74108904b7138c734c52f811f1448b31746b451904b9795fbad911b34",
+    "sha256": "614bc486b841db64c9316e42307e0edaa127b795b2b8d7c8cbab92aadeedd862"
+  },
+  "in_favour_of": {
+    "plan": "ca3d649a5b96ede80ab01667023979fd28d205f7939600e352b8bf4dc0bad89a",
+    "sha256": "e40babb47748fdf73a322db7a425d755333864fc2fe0eccbd0fb6c5d15ffe325"
+  },
+  "read_out": {
+    "plan": "c2eec972a57b4fa975307a5a9d57ebb9fc23f5555a05438314512f7e152c707e",
+    "sha256": "76f713db7fb2ffeb72a96957897798b7f18e95d7276af9fd09b66f0cfad578fc"
+  },
+  "subject": {
+    "plan": "f7cd52753b2c90fa0f2bd4e2bf68e1a8d381dd556a23c5b0131105e3371e2dee",
+    "sha256": "6f0452899964aaa5d1a2d9062e20bb05e0979415c52f831ce7264dd921ff0e6c"
+  }
+}
