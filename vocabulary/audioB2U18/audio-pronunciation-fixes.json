@@ -18,5 +18,13 @@
   "subject": {
     "plan": "f7cd52753b2c90fa0f2bd4e2bf68e1a8d381dd556a23c5b0131105e3371e2dee",
     "sha256": "bfc5a6c97b6bb7a7e353afe3864aecc31453aeb4279cfe7b36131d5c679b0a3a"
+  },
+  "ukus_us_principal": {
+    "plan": "3c9eb1ba15bf071724aa1c14d9e17bc111581961e4e2e5faa8fec5db7f5af571",
+    "sha256": "c9b67988c9573434283b8eb525832441a1e27a6338eab4e846a130e044751ebf"
+  },
+  "ukus_us_recess": {
+    "plan": "2dd23afbcc66e6100ce9fced1170896c43f810f7048afa463cea327b68a99255",
+    "sha256": "1165442ccb64f39aa52b280356418a81b736a6e4a95390bfb23cf1abbc85b567"
   }
 }
